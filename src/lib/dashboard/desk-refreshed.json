@@ -1,24 +1,24 @@
 {
-  "refreshedAt": "2026-12-22T13:58:55.869Z",
+  "refreshedAt": "2026-12-23T13:47:23.993Z",
   "metrics": {
     "usM2": {
-      "bn": 23532.8,
-      "asOf": "2026-10",
+      "bn": 23623.4,
+      "asOf": "2026-11",
       "source": "FRED M2SL",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "cpi": {
       "value": 337.196,
       "asOf": "2026-11",
       "yoyPct": 3.7,
       "source": "FRED CPIAUCSL",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "eurM3": {
       "value": 17732466623364.17,
       "asOf": "2026-10",
       "source": "ECB BSI M3",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "fx": {
       "eurUsd": 1.0693,
@@ -26,7 +26,7 @@
       "jpyUsd": 161.67,
       "asOf": "2026-12-18",
       "source": "FRED DEXUSEU / DEXCHUS / DEXJPUS",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "lbma": {
       "history": [
@@ -628,12 +628,12 @@
       "staleSince": "2026-10-01"
     },
     "usDebt": {
-      "totalUsd": 40858694366824.34,
-      "publicUsd": 33077443155335.1,
-      "intragovUsd": 7781251211489.24,
-      "asOf": "2026-12-18",
+      "totalUsd": 40866811799353.39,
+      "publicUsd": 33078249092256.75,
+      "intragovUsd": 7788562707096.64,
+      "asOf": "2026-12-21",
       "source": "US Treasury Fiscal Data, Debt to the Penny",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "usInterest": {
       "ttmGrossUsd": 1404943602574,
@@ -642,14 +642,14 @@
       "fiscalYear": 2027,
       "asOf": "2026-11-30",
       "source": "US Treasury Fiscal Data, Interest Expense on the Public Debt Outstanding",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "usTreasuryGold": {
       "oz": 261498926.241,
       "bookUsd": 11041059957.9,
       "asOf": "2026-11-30",
       "source": "US Treasury Fiscal Data, U.S. Treasury-Owned Gold",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "usDebtHistory": {
       "debtGdpPct": 121.5,
@@ -712,7 +712,7 @@
         "2025": 38514009000000
       },
       "source": "FRED GFDEGDQ188S / GFDEBTN",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "imfGovDebt": {
       "year": 2025,
@@ -727,7 +727,7 @@
         }
       },
       "source": "IMF World Economic Outlook (DataMapper GGXWDG_NGDP × NGDPD)",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     },
     "comexOpenInterest": {
       "gold": {
@@ -741,7 +741,7 @@
         "asOf": "2026-12-16"
       },
       "source": "CFTC Commitments of Traders (futures only), COMEX",
-      "lastGoodAt": "2026-12-22"
+      "lastGoodAt": "2026-12-23"
     }
   },
   "manual": [
