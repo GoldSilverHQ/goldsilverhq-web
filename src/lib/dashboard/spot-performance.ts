@@ -61,7 +61,10 @@ export function computePerformance(series: DailyClose[]): MetalPerformance | nul
 
 async function yahooDailyCloses(symbol: string): Promise<DailyClose[]> {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=5y&interval=1d`;
-  const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+  const res = await fetch(url, {
+    signal: AbortSignal.timeout(4500),
+    headers: { "User-Agent": "Mozilla/5.0" },
+  });
   if (!res.ok) throw new Error(`yahoo ${symbol} ${res.status}`);
   const json = (await res.json()) as {
     chart: {

@@ -100,8 +100,9 @@ export function ArticleSections({
 
         return (
           <section
+            id={"part-"+(i+1)}
             key={block.heading || i}
-            className={`mb-10${block.figure?.layout?.startsWith("float-") ? " after:clear-both after:table after:content-['']" : ""}`}
+            className={`mb-10 scroll-mt-24${block.figure?.layout?.startsWith("float-") ? " after:clear-both after:table after:content-['']" : ""}`}
           >
             {block.heading ? (
               <h2 className={`mb-4 ${faceClass(face)} text-3xl text-fg`}>{block.heading}</h2>

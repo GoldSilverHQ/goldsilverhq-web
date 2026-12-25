@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks } from "@/components/Article";
+import { ReadingGuide, readingHead } from "@/components/ReadingGuide";
+import { guides } from "@/lib/content/reading";
 import { SiteShell } from "@/components/SiteShell";
 import { soundMoneyHubBody } from "@/lib/content/bodies";
 import { ideaPages, seoTitle, soundMoneyHub } from "@/lib/content/map";
@@ -7,10 +9,10 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 
 export const Route = createFileRoute("/sound-money/")({
   head: () => ({
+    ...readingHead("/sound-money", soundMoneyHub.titleTag, guides["/sound-money"].answer),
     meta: pageShareMeta({
-      title: seoTitle(soundMoneyHub.titleTag),
-      description:
-        "Whether the issuer can create more of the unit by decision alone: hard money, fiat, what the unit buys, and a vault you can or cannot claim.",
+      title: seoTitle(guides["/sound-money"].title),
+      description: guides["/sound-money"].answer,
       path: "/sound-money",
     }),
   }),
@@ -20,10 +22,12 @@ export const Route = createFileRoute("/sound-money/")({
 function IdeaHub() {
   return (
     <SiteShell>
-      <div className="mx-auto max-w-6xl px-4 py-12">
+      <div className="mx-auto max-w-6xl px-4 py-12 [overflow-wrap:anywhere]">
         <Breadcrumb items={[{ href: "/", label: "Home" }, { label: "Sound Money" }]} />
         <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">The idea</p>
         <h1 className="mt-2 font-display text-4xl">Sound Money</h1>
+        <p className="mt-4 max-w-prose text-lg text-muted">{guides["/sound-money"].answer}</p>
+        <ReadingGuide path="/sound-money" />
         <div className="mt-8">
           <ArticleSections sections={soundMoneyHubBody} />
         </div>

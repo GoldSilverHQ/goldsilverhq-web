@@ -26,7 +26,9 @@ export const ROBOTS_TXT = [
   "",
 ].join("\n");
 
-export function sitemapXml(paths: readonly string[] = PHASE1_SITEMAP_PATHS): string {
+export function sitemapXml(
+  paths: readonly string[] = ["/", "/markets/gold-price-history", ...PHASE1_SITEMAP_PATHS],
+): string {
   const urls = paths
     .map((path) => `  <url>\n    <loc>${CANONICAL_ORIGIN}${path}</loc>\n  </url>`)
     .join("\n");

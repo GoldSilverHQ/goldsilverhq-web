@@ -391,7 +391,7 @@ export function SiteShell({
               <PriceTicker />
             </div>
             <div className="flex items-center gap-0.5 xl:border-l xl:border-line xl:pl-5">
-              <SocialLinks compact />
+              <div className="max-[399px]:[&_a:not(:first-child)]:hidden"><SocialLinks compact /></div>
               <button
                 type="button"
                 className="grid size-11 place-items-center text-fg xl:hidden"

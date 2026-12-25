@@ -2343,7 +2343,7 @@ const silverIndustry: Section[] = [
     heading: "",
     paragraphs: [
       "A vault ounce and a paste ounce carry the same chemical symbol and answer different questions. Silver is still money in memory — coins, bars, a hedge people name in the same breath as gold — and it is also an industrial input, photography for a long twentieth century, then electronics, then photovoltaics. Those two jobs pull the metal in different directions.",
-      "Mine supply is ounces leaving the ground, a flow that feeds both the monetary stock and the factories. The pace of that flow against gold’s is tracked on the [gold–silver ratio](/markets/gold-silver-ratio) page and the desk’s [Stocks & flows](/desk) tab, and where the bar-and-coin ounces go, country by country, is the separate count in [physical silver demand by country](/markets/physical-silver-demand-by-country).",
+      "Mine supply is ounces leaving the ground, a flow that feeds both the monetary stock and the factories. The pace of that flow against gold’s is tracked on the [gold–silver ratio](/markets/gold-silver-ratio) page and the desk’s [Stocks & flows](/desk) tab, and where the bar-and-coin ounces go, country by country, is the separate count in [physical silver demand by country](/markets/physical-silver-demand-by-country). These numbers describe metal flows, not a list of companies to buy.",
     ],
   },
   {

@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
+import { listBlogPostsByTag } from "@/lib/content/blog";
 import type { OnThisDayEvent } from "@/lib/content/on-this-day";
 import { fmtSignedPct, pctToneClass } from "@/lib/dashboard/pct";
-import type { SilverMovers } from "@/lib/dashboard/silver-movers";
+import { isOlderSnapshot, type SilverMovers } from "@/lib/dashboard/silver-movers";
 
 function Box({
   kicker,
@@ -47,22 +48,27 @@ function Box({
 }
 
 export function HomeSidebar({
+  today,
   dayLabel,
   events,
   movers,
 }: {
+  today: string;
   dayLabel: string;
   events: OnThisDayEvent[];
   movers: SilverMovers | null;
 }) {
+  const archive = movers && isOlderSnapshot(movers.asOf, today);
+  const stories = listBlogPostsByTag("History");
+  const story = stories[Math.floor(Date.parse(today) / 86400000) % Math.max(1, stories.length)];
   return (
     <aside
-      aria-label="On this day and silver producers"
+      aria-label="Monetary history and silver producers"
       className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1 xl:content-start"
     >
       <Box
-        kicker={dayLabel}
-        title="On this day in Sound Money History"
+        kicker={events.length ? dayLabel : "From the archive"}
+        title={events.length ? "On this day in monetary history" : "Monetary history"}
         centered
         footer={
           <Link to="/history" className="text-gold hover:text-gold-soft">
@@ -92,12 +98,29 @@ export function HomeSidebar({
             ))}
           </ul>
         ) : (
-          <p className="text-sm text-faint">No dated entry for today yet.</p>
+          <a
+            className="group block"
+            href={story ? `/blog/${story.slug}` : "/sound-money/what-is-sound-money"}
+          >
+            <span className="block font-medium group-hover:text-gold">
+              {story?.title ?? "What is sound money?"}
+            </span>
+            <span className="mt-2 block text-sm leading-relaxed text-muted">
+              {story?.summary ?? "Explore how money holds its value over time."}
+            </span>
+            <span className="mt-3 block text-sm text-gold">Read the story →</span>
+          </a>
         )}
       </Box>
 
       <Box
-        title="Top 5 Silver Producers 2026 (YTD)"
+        title={
+          archive
+            ? "Silver stocks archive"
+            : movers
+              ? `Top ${Math.min(5, movers.rows.length)} Silver Producers · ${movers.asOf.slice(0, 4)} YTD`
+              : "Silver producers"
+        }
         titleClassName="w-fit max-w-full text-silver-shine"
         footer={
           <Link
@@ -108,10 +131,15 @@ export function HomeSidebar({
           </Link>
         }
       >
-        {movers ? (
+        {archive && movers ? (
+          <p className="text-sm text-muted">
+            Compare {movers.rows.length} producers in the last available report, dated{" "}
+            <time dateTime={movers.asOf}>{movers.asOf}</time>. Updated prices are pending.
+          </p>
+        ) : movers ? (
           <table className="mx-auto w-fit max-w-full text-left text-sm">
             <caption className="caption-bottom pt-2 text-center text-xs text-faint">
-              Year-to-date change, producers only.
+              As of · {movers.asOf}
             </caption>
             <thead className="sr-only">
               <tr>
@@ -120,7 +148,7 @@ export function HomeSidebar({
               </tr>
             </thead>
             <tbody>
-              {movers.rows.map((r) => (
+              {movers.rows.slice(0, 5).map((r) => (
                 <tr key={r.ticker} className="border-b border-line last:border-0">
                   <td className="py-1.5 pr-2 leading-tight">{r.name}</td>
                   <td
