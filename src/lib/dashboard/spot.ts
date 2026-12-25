@@ -26,6 +26,7 @@ type SpotPair = { gold: number; silver: number; asOf?: string; source: string };
 async function yahooCloses(symbol: string, range = "5y", interval = "1d"): Promise<PricePoint[]> {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=${range}&interval=${interval}`;
   const res = await fetch(url, {
+    signal: AbortSignal.timeout(7500),
     headers: { "User-Agent": "Mozilla/5.0" },
   });
   if (!res.ok) throw new Error(`yahoo ${symbol} ${res.status}`);
@@ -85,7 +86,7 @@ export function parseSpotAsOf(asOf: string): Date {
 
 /** Optional cache from goldenagestocks — only if as_of is fresh (Marketstack feed is gone). */
 async function spotFromGasFresh(): Promise<SpotPair | null> {
-  const { gas, gasConfigured } = await import("@/lib/data/rest");
+  const { gas, gasConfigured } = await import("../data/rest.ts");
   if (!gasConfigured()) return null;
   const maxAgeMs = 36 * 60 * 60 * 1000;
 
@@ -102,7 +103,15 @@ async function spotFromGasFresh(): Promise<SpotPair | null> {
     const gold = rows.find((r) => r.ticker === "XAU");
     const silver = rows.find((r) => r.ticker === "XAG");
     const asOf = gold?.as_of_date || silver?.as_of_date;
-    if (gold?.close && silver?.close && gold.close > 0 && silver.close > 0 && freshEnough(asOf)) {
+    if (
+      gold?.close &&
+      silver?.close &&
+      gold.close > 0 &&
+      silver.close > 0 &&
+      asOf === silver.as_of_date &&
+      asOf === gold.as_of_date &&
+      freshEnough(asOf)
+    ) {
       return { gold: gold.close, silver: silver.close, asOf, source: "gas-metrics" };
     }
   } catch {
@@ -130,11 +139,11 @@ async function spotFromGasFresh(): Promise<SpotPair | null> {
 
 async function spotFromGoldApi(): Promise<SpotPair> {
   const [gold, silver] = await Promise.all([
-    fetch("https://api.gold-api.com/price/XAU").then((r) => {
+    fetch("https://api.gold-api.com/price/XAU", { signal: AbortSignal.timeout(7500) }).then((r) => {
       if (!r.ok) throw new Error("spot gold");
       return r.json() as Promise<{ price: number; updatedAt?: string }>;
     }),
-    fetch("https://api.gold-api.com/price/XAG").then((r) => {
+    fetch("https://api.gold-api.com/price/XAG", { signal: AbortSignal.timeout(7500) }).then((r) => {
       if (!r.ok) throw new Error("spot silver");
       return r.json() as Promise<{ price: number; updatedAt?: string }>;
     }),
@@ -167,16 +176,18 @@ export async function resolveSpot(): Promise<SpotPair> {
   throw new Error("all spot sources failed");
 }
 
-export const getSpotLite = createServerFn({ method: "GET" }).handler(async (): Promise<SpotLite> => {
-  const spot = await resolveSpot();
-  return {
-    gold: spot.gold,
-    silver: spot.silver,
-    ratio: spot.silver ? spot.gold / spot.silver : 0,
-    asOf: spot.asOf,
-    source: spot.source,
-  };
-});
+export const getSpotLite = createServerFn({ method: "GET" }).handler(
+  async (): Promise<SpotLite> => {
+    const spot = await resolveSpot();
+    return {
+      gold: spot.gold,
+      silver: spot.silver,
+      ratio: spot.silver ? spot.gold / spot.silver : 0,
+      asOf: spot.asOf,
+      source: spot.source,
+    };
+  },
+);
 
 export const getSpotDesk = createServerFn({ method: "GET" }).handler(async () => {
   const [spot, goldSeries, silverSeries] = await Promise.all([

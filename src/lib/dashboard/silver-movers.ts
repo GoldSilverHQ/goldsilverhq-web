@@ -42,18 +42,30 @@ export function rankSilverMovers(rows: MetricRow[], limit = 5): SilverMovers | n
   return ranked.length ? { asOf, rows: ranked } : null;
 }
 
+export function isOlderSnapshot(asOf: string, today: string): boolean {
+  const age = Date.parse(today.slice(0, 10)) - Date.parse(asOf.slice(0, 10));
+  return !Number.isFinite(age) || age > 7 * 86400000;
+}
+
 const TTL_MS = 15 * 60 * 1000;
 let cache: { at: number; value: SilverMovers | null } | null = null;
 
 export const getSilverMovers = createServerFn({ method: "GET" }).handler(
   async (): Promise<SilverMovers | null> => {
     if (cache && Date.now() - cache.at < TTL_MS) return cache.value;
-    const { gas, gasConfigured } = await import("@/lib/data/rest");
+    const { gas, gasConfigured } = await import("../data/rest.ts");
     if (!gasConfigured()) return null;
     try {
-      const rows = await gas<MetricRow[]>(
-        "metrics?category=eq.producers&select=ticker,name,as_of_date,ytd_pct&limit=200",
-      );
+      const rows = await Promise.race([
+        gas<MetricRow[]>(
+          "metrics?category=eq.producers&select=ticker,name,as_of_date,ytd_pct&limit=200",
+        ),
+        new Promise<null>((resolve) => {
+          const timer = setTimeout(() => resolve(null), 4500);
+          timer.unref?.();
+        }),
+      ]);
+      if (!rows) return cache?.value ?? null;
       const value = rankSilverMovers(rows);
       cache = { at: Date.now(), value };
       return value;

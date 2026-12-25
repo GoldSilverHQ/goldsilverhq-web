@@ -1,5 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArticleLead, Breadcrumb, EpisodeBody } from "@/components/Article";
+import { guides } from "@/lib/content/reading";
+import { ReadingGuide, readingHead } from "@/components/ReadingGuide";
 import { SiteShell } from "@/components/SiteShell";
 import { articleHeroForPath } from "@/lib/content/article-media";
 import { getCluster, getEpisode, seoTitle } from "@/lib/content/map";
@@ -21,9 +23,10 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
     const path = `/history/${params.cluster}/${params.episode}`;
     const hero = loaderData?.hero ?? articleHeroForPath(path);
     return {
+      ...readingHead(path, title, description, hero?.ogSrc),
       meta: pageShareMeta({
-        title,
-        description,
+        title: guides[path] ? seoTitle(guides[path].title) : title,
+        description: guides[path]?.answer ?? description,
         path,
         imagePath: hero?.ogSrc,
       }),
@@ -33,7 +36,7 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
 });
 
 function EpisodePage() {
-  const { cluster, episode, hero } = Route.useLoaderData();
+  const { cluster, episode, hero, path } = Route.useLoaderData();
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-12">
@@ -48,9 +51,10 @@ function EpisodePage() {
         <ArticleLead
           kicker={cluster.title}
           title={episode.title}
-          teaser={episode.summary}
+          teaser={guides[path]?.answer ?? episode.summary}
           hero={hero}
         />
+        <ReadingGuide path={path} />
         <div className="mt-10">
           <EpisodeBody episode={episode} clusterSlug={cluster.slug} />
         </div>

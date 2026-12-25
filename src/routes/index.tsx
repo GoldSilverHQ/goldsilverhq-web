@@ -38,18 +38,33 @@ function Home() {
     <SiteShell>
       <header className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-4 px-4 pt-7">
         <div>
-          <p className="text-xs font-semibold tracking-[0.16em] text-gold uppercase">GoldSilverHQ</p>
-          <h1 className="mt-2 font-display text-3xl leading-tight sm:text-4xl">Gold &amp; silver prices</h1>
+          <p className="text-xs font-semibold tracking-[0.16em] text-gold uppercase">
+            GoldSilverHQ
+          </p>
+          <h1 className="mt-2 font-display text-3xl leading-tight sm:text-4xl">
+            Gold &amp; silver prices
+          </h1>
         </div>
-        <nav aria-label="Explore GoldSilverHQ" className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gold">
-          <a className="hover:underline" href="#history">Monetary history ↓</a>
-          <a className="hover:underline" href="/silver-stocks">Silver stocks →</a>
-          <a className="hover:underline" href="/blog">Latest articles →</a>
+        <nav
+          aria-label="Explore GoldSilverHQ"
+          className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gold"
+        >
+          <a className="hover:underline" href="/history#timeline">
+            History timeline →
+          </a>
+          <a className="hover:underline" href="/silver-stocks">
+            Silver stocks →
+          </a>
+          <a className="hover:underline" href="/blog">
+            Latest articles →
+          </a>
         </nav>
       </header>
       <HomeDashboard
         performance={performance}
-        sidebar={<HomeSidebar today={today} dayLabel={day.label} events={day.events} movers={movers} />}
+        sidebar={
+          <HomeSidebar today={today} dayLabel={day.label} events={day.events} movers={movers} />
+        }
       />
       <HomeEditorial />
     </SiteShell>

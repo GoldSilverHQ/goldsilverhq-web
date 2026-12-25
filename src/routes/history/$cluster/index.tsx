@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks, RichText } from "@/components/Article";
 import { HistoryYearPage } from "@/components/HistoryYearPage";
 import { SiteShell } from "@/components/SiteShell";
+import { CANONICAL_ORIGIN } from "@/lib/seo/phase1-sitemap-paths.mjs";
 import { getHistoryYear } from "@/lib/content/history-years";
 import { getCluster, seoTitle } from "@/lib/content/map";
 import { pageShareMeta } from "@/lib/seo/share-meta";
@@ -18,6 +19,7 @@ export const Route = createFileRoute("/history/$cluster/")({
     if (loaderData?.kind === "year") {
       const year = loaderData.year;
       return {
+        links: [{ rel: "canonical", href: CANONICAL_ORIGIN + "/history/" + params.cluster }],
         meta: pageShareMeta({
           title: seoTitle(`${year.year}: ${year.title}`),
           description: year.summary,
@@ -26,9 +28,12 @@ export const Route = createFileRoute("/history/$cluster/")({
         }),
       };
     }
-    const title = seoTitle(loaderData?.cluster?.seo?.titleTag ?? loaderData?.cluster?.title ?? "History");
+    const title = seoTitle(
+      loaderData?.cluster?.seo?.titleTag ?? loaderData?.cluster?.title ?? "History",
+    );
     const description = loaderData?.cluster?.summary ?? "";
     return {
+      links: [{ rel: "canonical", href: CANONICAL_ORIGIN + "/history/" + params.cluster }],
       meta: pageShareMeta({
         title,
         description,

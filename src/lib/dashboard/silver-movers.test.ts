@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { rankSilverMovers, type MetricRow } from "./silver-movers.ts";
+import { isOlderSnapshot, rankSilverMovers, type MetricRow } from "./silver-movers.ts";
 
 const row = (ticker: string, as_of_date: string | null, ytd_pct: number | null): MetricRow => ({
   ticker,
@@ -10,6 +10,11 @@ const row = (ticker: string, as_of_date: string | null, ytd_pct: number | null):
 });
 
 describe("rankSilverMovers", () => {
+  it("labels snapshots older than a week, including across New Year", () => {
+    assert.equal(isOlderSnapshot("2026-12-27", "2027-01-03"), false);
+    assert.equal(isOlderSnapshot("2026-12-26", "2027-01-03"), true);
+    assert.equal(isOlderSnapshot("invalid", "2027-01-03"), true);
+  });
   it("ranks only the dominant session, best year-to-date change first", () => {
     const out = rankSilverMovers([
       row("A", "2026-09-29", 1),

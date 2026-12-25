@@ -114,9 +114,9 @@ describe("phase-1 robots and sitemap", () => {
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     assert.deepEqual(
       locs,
-      PHASE1_SITEMAP_PATHS.map((path) => `${CANONICAL_ORIGIN}${path}`),
+      ["/", ...PHASE1_SITEMAP_PATHS].map((path) => `${CANONICAL_ORIGIN}${path}`),
     );
-    assert.equal(locs.length, 297);
+    assert.equal(locs.length, 298);
     assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
     assert.match(xml, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
     assert.deepEqual(

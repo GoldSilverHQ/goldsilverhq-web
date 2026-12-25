@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks } from "@/components/Article";
+import { HistoryTimeline } from "@/components/HistoryTimeline";
+import { CANONICAL_ORIGIN } from "@/lib/seo/phase1-sitemap-paths.mjs";
 import { HistorySubnav } from "@/components/HistorySubnav";
 import { HistoryYearCards } from "@/components/HistoryYearCards";
 import { SiteShell } from "@/components/SiteShell";
@@ -10,10 +12,11 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 
 export const Route = createFileRoute("/history/")({
   head: () => ({
+    links: [{ rel: "canonical", href: CANONICAL_ORIGIN + "/history" }],
     meta: pageShareMeta({
-      title: seoTitle(historyHub.titleTag),
+      title: seoTitle("History of Money | Gold and Silver Timeline"),
       description:
-        "What happened when money was metal, paper, or both — from clipped coins and warehouse receipts to Weimar, Bretton Woods, and the 1971 gold-window close.",
+        "Explore 12 turning points in monetary history, from the first coins to Silver Thursday. Browse the people, laws and currencies behind each change.",
       path: "/history",
     }),
   }),
@@ -26,7 +29,18 @@ function HistoryHub() {
       <div className="mx-auto max-w-6xl px-4 py-12">
         <Breadcrumb items={[{ href: "/", label: "Home" }, { label: "History" }]} />
         <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">History</p>
-        <h1 className="mt-2 font-display text-4xl sm:text-5xl">A short history of sound money</h1>
+        <h1 className="mt-2 font-display text-4xl sm:text-5xl">A history of sound money</h1>
+        <p className="mt-4 max-w-prose text-lg text-muted">
+          From the first stamped coins to Silver Thursday. Choose a date to explore how money
+          changed hands.
+        </p>
+        <HistoryTimeline />
+        <a
+          className="mb-6 inline-block rounded-full border border-line px-5 py-3 text-sm text-gold hover:bg-surface"
+          href="/history/year"
+        >
+          Search the archive by year or topic →
+        </a>
         <HistorySubnav className="mt-6" />
         <div className="mt-8">
           <ArticleSections sections={historyHubBody} />
@@ -34,7 +48,8 @@ function HistoryHub() {
 
         <h2 className="mt-16 font-display text-3xl">Where the story continues</h2>
         <p className="mt-2 max-w-prose text-muted">
-          Coinage before paper, paper before fiat, statutes that redefined the dollar, and the century that closed the gold window.
+          Coinage before paper, paper before fiat, statutes that redefined the dollar, and the
+          century that closed the gold window.
         </p>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {historyClusters.map((cluster) => (
@@ -66,7 +81,10 @@ function HistoryHub() {
               {person.name}
             </Link>
           ))}
-          <Link to="/history/vip" className="rounded-full px-5 py-2.5 text-base text-muted hover:text-fg">
+          <Link
+            to="/history/vip"
+            className="rounded-full px-5 py-2.5 text-base text-muted hover:text-fg"
+          >
             All people →
           </Link>
         </p>

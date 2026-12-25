@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { listBlogPostsByTag } from "@/lib/content/blog";
 import type { OnThisDayEvent } from "@/lib/content/on-this-day";
 import { fmtSignedPct, pctToneClass } from "@/lib/dashboard/pct";
-import type { SilverMovers } from "@/lib/dashboard/silver-movers";
+import { isOlderSnapshot, type SilverMovers } from "@/lib/dashboard/silver-movers";
 
 function Box({
   kicker,
@@ -97,16 +97,27 @@ export function HomeSidebar({
             ))}
           </ul>
         ) : (
-          <a className="group block" href={story ? `/blog/${story.slug}` : "/sound-money/what-is-sound-money"}>
-            <span className="block font-medium group-hover:text-gold">{story?.title ?? "What is sound money?"}</span>
-            <span className="mt-2 block text-sm leading-relaxed text-muted">{story?.summary ?? "Explore how money holds its value over time."}</span>
+          <a
+            className="group block"
+            href={story ? `/blog/${story.slug}` : "/sound-money/what-is-sound-money"}
+          >
+            <span className="block font-medium group-hover:text-gold">
+              {story?.title ?? "What is sound money?"}
+            </span>
+            <span className="mt-2 block text-sm leading-relaxed text-muted">
+              {story?.summary ?? "Explore how money holds its value over time."}
+            </span>
             <span className="mt-3 block text-sm text-gold">Read the story →</span>
           </a>
         )}
       </Box>
 
       <Box
-        title={movers ? `Top 5 Silver Producers · ${movers.asOf.slice(0, 4)} YTD` : "Silver producers"}
+        title={
+          movers
+            ? `Top ${movers.rows.length} Silver Producers · ${movers.asOf.slice(0, 4)} YTD`
+            : "Silver producers"
+        }
         titleClassName="w-fit max-w-full text-silver-shine"
         footer={
           <Link
@@ -120,7 +131,7 @@ export function HomeSidebar({
         {movers ? (
           <table className="mx-auto w-fit max-w-full text-left text-sm">
             <caption className="caption-bottom pt-2 text-center text-xs text-faint">
-              {Date.parse(today) - Date.parse(movers.asOf) > 7 * 86400000 ? "Archived data" : "As of"} · {movers.asOf}
+              {isOlderSnapshot(movers.asOf, today) ? "Archived data" : "As of"} · {movers.asOf}
             </caption>
             <thead className="sr-only">
               <tr>

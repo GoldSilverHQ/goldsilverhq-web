@@ -11,7 +11,7 @@ import {
 } from "@/lib/dashboard/spot-performance";
 import { SILVER_2025, WGC_STOCK } from "@/lib/dashboard/stocks";
 
-type Spot = { gold: number; silver: number; ratio: number; asOf?: string };
+type Spot = { gold: number; silver: number; ratio: number; source?: string; asOf?: string };
 
 function fmtMoney(n: number, d: number) {
   return n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
@@ -123,6 +123,7 @@ export function HomeDashboard({
   sidebar?: ReactNode;
   performance?: SpotPerformance | null;
 }) {
+  const [failed, setFailed] = useState(false);
   const [spot, setSpot] = useState<Spot | null>(null);
 
   useEffect(() => {
@@ -131,7 +132,9 @@ export function HomeDashboard({
       .then((s) => {
         if (on) setSpot(s);
       })
-      .catch(() => undefined);
+      .catch(() => {
+        if (on) setFailed(true);
+      });
     return () => {
       on = false;
     };
@@ -142,7 +145,7 @@ export function HomeDashboard({
       <div className="min-w-0">
         <section className="grid gap-3 sm:grid-cols-3">
           <PriceCard
-            label="Gold spot"
+            label={spot?.source === "yahoo-15m" ? "Gold futures" : "Gold"}
             tone="gold"
             unit="USD / oz"
             value={spot ? `$${fmtMoney(spot.gold, 0)}` : undefined}
@@ -150,7 +153,7 @@ export function HomeDashboard({
             <PerfRow perf={performance?.gold} label="Gold" />
           </PriceCard>
           <PriceCard
-            label="Silver spot"
+            label={spot?.source === "yahoo-15m" ? "Silver futures" : "Silver"}
             tone="silver"
             unit="USD / oz"
             value={spot ? `$${fmtMoney(spot.silver, 2)}` : undefined}
@@ -165,6 +168,36 @@ export function HomeDashboard({
           />
         </section>
 
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
+          <span role="status">
+            {failed
+              ? "Metal prices unavailable"
+              : spot
+                ? [
+                    spot.source === "yahoo-15m"
+                      ? "COMEX · Yahoo Finance"
+                      : spot.source === "gold-api"
+                        ? "Gold API"
+                        : "Cached quote",
+                    spot.asOf?.slice(0, 10),
+                  ]
+                    .filter(Boolean)
+                    .join(" · ")
+                : "Loading metal prices…"}
+          </span>
+          <a
+            href="/markets/gold-silver-ratio#calculator"
+            className="py-1 text-sm text-gold hover:underline"
+          >
+            Gold–silver ratio calculator →
+          </a>
+        </div>
+        {performance?.gold || performance?.silver ? (
+          <p className="text-xs text-muted">
+            Changes use futures closes · Gold {performance.gold?.asOf ?? "unavailable"} · Silver{" "}
+            {performance.silver?.asOf ?? "unavailable"}
+          </p>
+        ) : null}
         <div className="mt-3">
           <MinePaceTicker />
         </div>
