@@ -138,8 +138,7 @@ export function HomeDashboard({
   }, []);
 
   return (
-    <div className="data-ui mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:py-10 xl:grid-cols-[minmax(0,1fr)_17rem]">
-      <h1 className="sr-only">GoldSilverHQ</h1>
+    <div className="data-ui mx-auto grid max-w-6xl gap-6 px-4 pt-5 pb-9 xl:grid-cols-[minmax(0,1fr)_17rem]">
       <div className="min-w-0">
         <section className="grid gap-3 sm:grid-cols-3">
           <PriceCard
