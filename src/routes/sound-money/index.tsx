@@ -22,7 +22,7 @@ export const Route = createFileRoute("/sound-money/")({
 function IdeaHub() {
   return (
     <SiteShell>
-      <div className="mx-auto max-w-6xl px-4 py-12">
+      <div className="mx-auto max-w-6xl px-4 py-12 [overflow-wrap:anywhere]">
         <Breadcrumb items={[{ href: "/", label: "Home" }, { label: "Sound Money" }]} />
         <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">The idea</p>
         <h1 className="mt-2 font-display text-4xl">Sound Money</h1>

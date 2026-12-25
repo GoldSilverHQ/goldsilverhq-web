@@ -7,7 +7,7 @@ import { metalRatio } from "../dashboard/ratio.ts";
 test("timeline and further reading use published routes", () => {
   assert.equal(new Set(timeline.map((x) => x.path)).size, 12);
   for (const item of timeline) assert.ok(paths.includes(item.path), item.path);
-  assert.equal(Object.keys(guides).length, 7);
+  assert.equal(Object.keys(guides).length, 10);
   for (const [path, guide] of Object.entries(guides)) {
     assert.ok(paths.includes(path));
     assert.equal(new URL(guide.url).protocol, "https:");
@@ -22,4 +22,11 @@ test("ratio accepts decimal commas and rejects invalid prices", () => {
     assert.equal(metalRatio("40", invalid), null);
     assert.equal(metalRatio(invalid, "40"), null);
   }
+});
+
+test("the 35-year cash example rounds correctly in both directions", () => {
+  const factor = 1.02 ** 35;
+  const detail = guides["/sound-money/hard-money-vs-fiat"].detail;
+  for (const value of [100 * factor, 100 / factor])
+    assert.ok(detail.includes("$" + value.toFixed(2)));
 });

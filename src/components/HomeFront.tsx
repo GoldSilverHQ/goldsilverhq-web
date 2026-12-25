@@ -19,6 +19,16 @@ export function HomeFront() {
             <br />
             history of money
           </h1>
+          <p className="mt-4 max-w-md text-base leading-relaxed text-stone-100 sm:text-lg">
+            The Fed calls 2% inflation price stability. How much of your dollar survives 35 years of
+            it?{" "}
+            <a
+              className="text-gold-soft underline underline-offset-4"
+              href="/sound-money/hard-money-vs-fiat"
+            >
+              Do the math →
+            </a>
+          </p>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
             <a
               href="/history#timeline"

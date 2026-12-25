@@ -50,19 +50,19 @@ export const timeline = [
   [
     "1923",
     "The paper mark collapses",
-    "How did Germans put a price on bread as the mark lost value?",
+    "What was a payday worth if prices rose before you reached the shops?",
     "20th-century/weimar-1923",
   ],
   [
     "1933",
-    "The US gold recall",
+    "Washington calls in the gold",
     "Who had to surrender gold, and what could they keep?",
     "20th-century/1933-gold-recall",
   ],
   [
     "1944–71",
     "The last gold window",
-    "Why could a central bank exchange dollars for gold when a US citizen could not?",
+    "Why could the Bank of France demand gold for dollars when an American saver couldn’t?",
     "20th-century/bretton-woods-nixon-1971",
   ],
   [
@@ -90,12 +90,12 @@ type Guide = {
 };
 export const guides: Record<string, Guide> = {
   [nixon]: {
-    title: "Why Nixon closed the gold window in 1971",
+    title: "1971: Nixon’s “temporary” end to dollar convertibility",
     answer:
-      "On August 15, 1971, Nixon suspended gold payments to foreign monetary authorities. Overseas dollar claims had grown far beyond US gold reserves at $35 an ounce.",
-    question: "Did currencies start floating that night?",
+      "On August 15, 1971, Nixon broke the US promise to let foreign monetary authorities redeem dollars for gold at $35 an ounce. He called the suspension temporary. The window never reopened.",
+    question: "Who got to change the terms?",
     detail:
-      "No. Governments tried to preserve fixed exchange rates with the Smithsonian Agreement in December 1971. The major currencies moved to floating rates in 1973.",
+      "A foreign central bank could accumulate dollars for years. Washington could shut the gold window in a single evening. By 1971, overseas dollar claims far exceeded the gold the US held at the promised price. When the two came into conflict, Washington kept the gold.",
     source: "Federal Reserve History · The end of convertibility",
     url: "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
     next: [
@@ -134,8 +134,8 @@ export const guides: Record<string, Guide> = {
   [france]: {
     title: "Why France exchanged US dollars for gold in 1965",
     answer:
-      "France wanted less of its reserves tied to the dollar. Under Bretton Woods it could present official dollar balances to the US Treasury for gold at $35 per fine troy ounce.",
-    question: "What did the conversion cost the US in gold?",
+      "Washington could issue dollars. It had to part with real gold when France cashed them in. In 1965, Paris put the US promise of $35 an ounce to the test.",
+    question: "How much gold was Washington prepared to hand over?",
     detail:
       "A US memorandum dated March 17, 1965, describes $232 million in planned gold sales to France. At $35 an ounce that represents about 6.63 million fine troy ounces, before fees.",
     source: "US State Department · 1965 memorandum on gold purchases",
@@ -159,27 +159,69 @@ export const guides: Record<string, Guide> = {
       [ratio + "#calculator", "Try a gold–silver ratio"],
     ],
   },
-  "/sound-money": {
-    title: "Sound money, fiat and gold standards explained",
+  [timeline[9].path]: {
+    title: "The 1933 gold recall: Who had to surrender gold?",
     answer:
-      "Compare how gold coins, redeemable notes and fiat currencies work. Follow a unit of money from the mint or issuer to the goods it can buy.",
-    question: "How do you compare two monetary systems?",
+      "In April 1933, Roosevelt ordered Americans to hand over most gold coin, bullion and gold certificates. The government paid in dollars. It also reserved the power to decide how much gold those dollars would buy.",
+    question: "Was every gold coin illegal?",
     detail:
-      "Look at who can issue more money and what a holder can claim. Then check purchasing power over the same period. A promise to redeem a note in gold tells you its gold value, but bread prices can still change.",
-    source: "Bank of England · Measuring inflation",
+      "No. Executive Order 6102 allowed each person to keep up to $100 in gold coin and gold certificates combined. It also exempted certain rare coins. A saver with five ordinary $20 gold pieces could keep them under that allowance. A sixth fell outside it unless another exemption applied.",
+    source: "Executive Order 6102 · Section 2",
+    url: "https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates",
+    next: [
+      ["/blog/collected-gold-1933-revalued", "Who gained from the revaluation?"],
+      [nixon, "The last gold window"],
+    ],
+  },
+  "/sound-money": {
+    title: "Sound money: Who gets to change the rules?",
+    answer:
+      "You deposit gold at a bank. Can Washington decide whether you ever get it back? Americans found out in 1933.",
+    question: "Who pocketed the rise in the official gold price?",
+    detail:
+      "In 1933, Washington required Americans to turn in most monetary gold, with exemptions, at the old rate of about $20.67 an ounce. In 1934 it raised the official price to $35. Anyone who surrendered an ounce had the dollars. The Treasury had the gold and booked the gain.",
+    source: "Federal Reserve History · Gold Reserve Act of 1934",
     url: bank,
     next: [
-      [idea, "What makes money sound?"],
+      [idea, "https://www.federalreservehistory.org/essays/gold-reserve-act"],
       ["/sound-money/backed-money", "What backs a banknote?"],
     ],
   },
-  [idea]: {
-    title: "What is sound money? A definition and examples",
+  "/sound-money/hard-money-vs-fiat": {
+    title: "Hard money vs fiat: What 2% inflation costs you",
     answer:
-      "Sound money is money people expect to hold its purchasing power over time. Advocates often look for limits on new issuance, such as the cost of mining gold or rules governing a currency.",
-    question: "Does a fixed gold weight guarantee stable prices?",
+      "The Fed aims for 2% inflation over the longer run. Give it exactly 2% every year for 35 years and a $100 bill buys about $50 worth of today’s goods. That’s success by the Fed’s own yardstick.",
+    question: "How does a dollar lose half its purchasing power?",
     detail:
-      "No. A coin can contain the same weight of gold while buying less grain after a poor harvest. To judge purchasing power, compare a basket of goods over time.",
+      "At 2% a year, a $100 basket costs $199.99 after 35 years. Divide $100 by 1.02 raised to the 35th power and you get $50.00 in starting dollars. This example assumes cash earning no interest. The Fed targets the PCE price index. Our historical calculator uses CPI-U.",
+    source: "Federal Reserve · Why the Fed targets 2% inflation",
+    url: "https://www.federalreserve.gov/faqs/economy_14400.htm",
+    next: [
+      ["/sound-money/inflation-purchasing-power", "Check the dollar’s actual record"],
+      [nixon, "Who closed the gold window?"],
+    ],
+  },
+  "/sound-money/backed-money": {
+    title: "What backs the dollar? Ask what you can redeem it for",
+    answer:
+      "A central bank can own gold while you have no claim on a single ounce. Before you call a currency gold-backed, ask who can walk up to the counter and demand the metal.",
+    question: "What does the Fed owe you for a $100 bill?",
+    detail:
+      "Federal Reserve Banks must post collateral against the notes they issue. Try asking for your share of that collateral. Your bill gives you no right to take home a Treasury security, a gold bar or a bag of silver. That distinction gets lost whenever someone points to the assets on the Fed’s balance sheet.",
+    source: "Federal Reserve · Is US currency still backed by gold?",
+    url: "https://www.federalreserve.gov/faqs/currency_12770.htm",
+    next: [
+      [timeline[9].path, "Washington calls in the gold of 1933"],
+      [france, "When France could still demand gold"],
+    ],
+  },
+  [idea]: {
+    title: "What is sound money? The saver’s test",
+    answer:
+      "Sound money should hold its purchasing power over time. For us, the first test is simple. How hard is it for the people who issue the money to dilute the savings of everyone who holds it?",
+    question: "What can a gold coin actually guarantee?",
+    detail:
+      "A one-ounce gold coin can buy less wheat after a bad harvest. But a central bank cannot vote on Wednesday to turn the ounce in your hand into nine-tenths of an ounce. That limit on monetary power is why we care about gold.",
     source: "Bank of England · How a basket measures inflation",
     url: bank,
     next: [

@@ -16,7 +16,7 @@ export const Route = createFileRoute("/")({
     meta: pageShareMeta({
       title: "Gold & Silver Prices and Monetary History | GoldSilverHQ",
       description:
-        "Track gold and silver prices, the gold-to-silver ratio and mine production. Explore monetary history from the Mississippi Bubble to the end of dollar convertibility.",
+        "Track gold and silver prices, the gold-to-silver ratio and mine production. Who controls the dollar? Follow the money from the US gold recall to the Fed’s inflation target.",
       path: "/",
       imagePath: "/og.jpg",
     }),
