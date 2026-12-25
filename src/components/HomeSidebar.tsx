@@ -58,6 +58,7 @@ export function HomeSidebar({
   events: OnThisDayEvent[];
   movers: SilverMovers | null;
 }) {
+  const archive = movers && isOlderSnapshot(movers.asOf, today);
   const stories = listBlogPostsByTag("History");
   const story = stories[Math.floor(Date.parse(today) / 86400000) % Math.max(1, stories.length)];
   return (
@@ -114,9 +115,11 @@ export function HomeSidebar({
 
       <Box
         title={
-          movers
-            ? `Top ${movers.rows.length} Silver Producers · ${movers.asOf.slice(0, 4)} YTD`
-            : "Silver producers"
+          archive
+            ? "Silver stocks archive"
+            : movers
+              ? `Top ${Math.min(5, movers.rows.length)} Silver Producers · ${movers.asOf.slice(0, 4)} YTD`
+              : "Silver producers"
         }
         titleClassName="w-fit max-w-full text-silver-shine"
         footer={
@@ -128,10 +131,15 @@ export function HomeSidebar({
           </Link>
         }
       >
-        {movers ? (
+        {archive && movers ? (
+          <p className="text-sm text-muted">
+            Compare {movers.rows.length} producers in the last available report, dated{" "}
+            <time dateTime={movers.asOf}>{movers.asOf}</time>. Updated prices are pending.
+          </p>
+        ) : movers ? (
           <table className="mx-auto w-fit max-w-full text-left text-sm">
             <caption className="caption-bottom pt-2 text-center text-xs text-faint">
-              {isOlderSnapshot(movers.asOf, today) ? "Archived data" : "As of"} · {movers.asOf}
+              As of · {movers.asOf}
             </caption>
             <thead className="sr-only">
               <tr>
@@ -140,7 +148,7 @@ export function HomeSidebar({
               </tr>
             </thead>
             <tbody>
-              {movers.rows.map((r) => (
+              {movers.rows.slice(0, 5).map((r) => (
                 <tr key={r.ticker} className="border-b border-line last:border-0">
                   <td className="py-1.5 pr-2 leading-tight">{r.name}</td>
                   <td

@@ -1,3 +1,4 @@
+import { ledger } from "./ledger.ts";
 import { priceStories } from "./price-stories.ts";
 import { archiveNotes } from "./archive-notes.ts";
 import { articleHeroForPath } from "./article-media.ts";
@@ -562,7 +563,7 @@ function buildHistoryYears(): readonly HistoryYear[] {
     );
   }
   return pages.map((row) => {
-    const price = priceStories.get(row.year);
+    const price = priceStories.get(row.year) ?? ledger.get(row.year);
     if (price)
       return { ...row, title: price.title, summary: price.summary, paragraphs: price.paragraphs };
     const note = archiveNotes.get(row.year);

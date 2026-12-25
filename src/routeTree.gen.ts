@@ -29,6 +29,7 @@ import { Route as HistoryIndexRouteImport } from './routes/history/index'
 import { Route as HistoryYearRouteImport } from './routes/history/year'
 import { Route as MarketsIndexRouteImport } from './routes/markets/index'
 import { Route as MarketsSlugRouteImport } from './routes/markets/$slug'
+import { Route as MarketsGoldPriceHistoryRouteImport } from './routes/markets/gold-price-history'
 import { Route as SoundMoneyIndexRouteImport } from './routes/sound-money/index'
 import { Route as SoundMoneySlugRouteImport } from './routes/sound-money/$slug'
 import { Route as HistoryClusterIndexRouteImport } from './routes/history/$cluster/index'
@@ -137,6 +138,11 @@ const MarketsSlugRoute = MarketsSlugRouteImport.update({
   path: '/markets/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MarketsGoldPriceHistoryRoute = MarketsGoldPriceHistoryRouteImport.update({
+  id: '/markets/gold-price-history',
+  path: '/markets/gold-price-history',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SoundMoneyIndexRoute = SoundMoneyIndexRouteImport.update({
   id: '/sound-money/',
   path: '/sound-money/',
@@ -185,6 +191,7 @@ export interface FileRoutesByFullPath {
   '/gold-silver/$slug': typeof GoldSilverSlugRoute
   '/history/year': typeof HistoryYearRoute
   '/markets/$slug': typeof MarketsSlugRoute
+  '/markets/gold-price-history': typeof MarketsGoldPriceHistoryRoute
   '/sound-money/$slug': typeof SoundMoneySlugRoute
   '/blog/': typeof BlogIndexRoute
   '/gold-silver/': typeof GoldSilverIndexRoute
@@ -213,6 +220,7 @@ export interface FileRoutesByTo {
   '/gold-silver/$slug': typeof GoldSilverSlugRoute
   '/history/year': typeof HistoryYearRoute
   '/markets/$slug': typeof MarketsSlugRoute
+  '/markets/gold-price-history': typeof MarketsGoldPriceHistoryRoute
   '/sound-money/$slug': typeof SoundMoneySlugRoute
   '/blog': typeof BlogIndexRoute
   '/gold-silver': typeof GoldSilverIndexRoute
@@ -242,6 +250,7 @@ export interface FileRoutesById {
   '/gold-silver/$slug': typeof GoldSilverSlugRoute
   '/history/year': typeof HistoryYearRoute
   '/markets/$slug': typeof MarketsSlugRoute
+  '/markets/gold-price-history': typeof MarketsGoldPriceHistoryRoute
   '/sound-money/$slug': typeof SoundMoneySlugRoute
   '/blog/': typeof BlogIndexRoute
   '/gold-silver/': typeof GoldSilverIndexRoute
@@ -272,6 +281,7 @@ export interface FileRouteTypes {
     | '/gold-silver/$slug'
     | '/history/year'
     | '/markets/$slug'
+    | '/markets/gold-price-history'
     | '/sound-money/$slug'
     | '/blog/'
     | '/gold-silver/'
@@ -300,6 +310,7 @@ export interface FileRouteTypes {
     | '/gold-silver/$slug'
     | '/history/year'
     | '/markets/$slug'
+    | '/markets/gold-price-history'
     | '/sound-money/$slug'
     | '/blog'
     | '/gold-silver'
@@ -328,6 +339,7 @@ export interface FileRouteTypes {
     | '/gold-silver/$slug'
     | '/history/year'
     | '/markets/$slug'
+    | '/markets/gold-price-history'
     | '/sound-money/$slug'
     | '/blog/'
     | '/gold-silver/'
@@ -357,6 +369,7 @@ export interface RootRouteChildren {
   GoldSilverSlugRoute: typeof GoldSilverSlugRoute
   HistoryYearRoute: typeof HistoryYearRoute
   MarketsSlugRoute: typeof MarketsSlugRoute
+  MarketsGoldPriceHistoryRoute: typeof MarketsGoldPriceHistoryRoute
   SoundMoneySlugRoute: typeof SoundMoneySlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   GoldSilverIndexRoute: typeof GoldSilverIndexRoute
@@ -511,6 +524,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MarketsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/markets/gold-price-history': {
+      id: '/markets/gold-price-history'
+      path: '/markets/gold-price-history'
+      fullPath: '/markets/gold-price-history'
+      preLoaderRoute: typeof MarketsGoldPriceHistoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sound-money/': {
       id: '/sound-money/'
       path: '/sound-money'
@@ -573,6 +593,7 @@ const rootRouteChildren: RootRouteChildren = {
   GoldSilverSlugRoute: GoldSilverSlugRoute,
   HistoryYearRoute: HistoryYearRoute,
   MarketsSlugRoute: MarketsSlugRoute,
+  MarketsGoldPriceHistoryRoute: MarketsGoldPriceHistoryRoute,
   SoundMoneySlugRoute: SoundMoneySlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   GoldSilverIndexRoute: GoldSilverIndexRoute,

@@ -37,7 +37,7 @@ export function HomeFront() {
       </div>
       <nav
         aria-label="Tools and archive"
-        className="mt-4 grid divide-y divide-line border-y border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0"
+        className="mt-4 grid divide-y divide-line border-y border-line sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-y-0"
       >
         <a href={calculatorPath + "#calculator"} className="group py-4 sm:pr-5">
           <span className="block text-xs text-muted">US inflation calculator</span>
@@ -49,6 +49,10 @@ export function HomeFront() {
             </span>{" "}
             in {lastYear} ↗
           </span>
+        </a>
+        <a href="/markets/gold-price-history" className="py-4 hover:text-gold sm:px-6">
+          <span className="block text-xs text-muted">Gold vs. inflation · 1960–2025</span>
+          <span className="mt-1 block">Did gold keep its purchasing power? →</span>
         </a>
         <a href="/markets/gold-silver-ratio#calculator" className="py-4 hover:text-gold sm:px-6">
           <span className="block text-xs text-muted">Gold–silver ratio calculator</span>

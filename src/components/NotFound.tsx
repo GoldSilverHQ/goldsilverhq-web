@@ -19,11 +19,6 @@ export function NotFound() {
         </h1>
         {year ? (
           <nav className="my-6 grid gap-4 text-gold" aria-label="Monetary history archive">
-            {year === 1717 && (
-              <a className="underline" href="/blog/newton-1717-guinea">
-                Newton’s 1717 Mint report →
-              </a>
-            )}
             <p className="text-muted">Explore nearby years</p>
             <div className="flex justify-center gap-4">
               {nearby.map((y) => (

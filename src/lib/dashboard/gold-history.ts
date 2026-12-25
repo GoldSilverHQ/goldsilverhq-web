@@ -1,0 +1,91 @@
+import { indexAt } from "./cpi.ts";
+export const goldSource =
+  "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Annual.xlsx";
+export const prices = new Map<number, number>([
+  [1960, 35],
+  [1961, 35],
+  [1962, 35],
+  [1963, 35],
+  [1964, 35],
+  [1965, 35],
+  [1966, 35],
+  [1967, 35],
+  [1968, 39],
+  [1969, 41],
+  [1970, 36],
+  [1971, 41],
+  [1972, 58],
+  [1973, 97],
+  [1974, 159],
+  [1975, 161],
+  [1976, 125],
+  [1977, 148],
+  [1978, 193],
+  [1979, 307],
+  [1980, 608],
+  [1981, 460],
+  [1982, 376],
+  [1983, 423],
+  [1984, 360],
+  [1985, 318],
+  [1986, 368],
+  [1987, 446],
+  [1988, 437],
+  [1989, 381],
+  [1990, 383],
+  [1991, 362],
+  [1992, 344],
+  [1993, 360],
+  [1994, 384],
+  [1995, 384],
+  [1996, 388],
+  [1997, 331],
+  [1998, 294],
+  [1999, 279],
+  [2000, 279],
+  [2001, 271],
+  [2002, 310],
+  [2003, 364],
+  [2004, 409],
+  [2005, 445],
+  [2006, 604],
+  [2007, 697],
+  [2008, 872],
+  [2009, 973],
+  [2010, 1225],
+  [2011, 1569],
+  [2012, 1670],
+  [2013, 1411],
+  [2014, 1266],
+  [2015, 1161],
+  [2016, 1249],
+  [2017, 1258],
+  [2018, 1269],
+  [2019, 1392],
+  [2020, 1770],
+  [2021, 1800],
+  [2022, 1801],
+  [2023, 1943],
+  [2024, 2388],
+  [2025, 3442],
+]);
+export function goldHistory(from: number, to: number, oz: number) {
+  const start = prices.get(from),
+    end = prices.get(to);
+  if (!start || !end || from >= to || !Number.isFinite(oz) || oz <= 0 || oz > 1000000) return null;
+  const series = Array.from({ length: to - from + 1 }, (_, i) => {
+    const year = from + i;
+    return {
+      year,
+      gold: prices.get(year)! * oz,
+      basket: start * oz * (indexAt(year) / indexAt(from)),
+    };
+  });
+  const last = series.at(-1)!;
+  return {
+    series,
+    nominal: (end / start - 1) * 100,
+    real: (last.gold / last.basket - 1) * 100,
+    last,
+  };
+}

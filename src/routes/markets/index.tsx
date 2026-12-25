@@ -24,6 +24,13 @@ function MarketsHub() {
         <Breadcrumb items={[{ href: "/", label: "Home" }, { label: "Markets" }]} />
         <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">Markets</p>
         <h1 className="mt-2 font-sans text-4xl sm:text-5xl">Gold &amp; silver markets</h1>
+        <a
+          href="/markets/gold-price-history"
+          className="mt-6 block rounded-xl border border-line bg-surface p-5 hover:border-gold"
+        >
+          <span className="block text-xs text-gold">Calculator · 1960–2025</span>Compare gold prices
+          with US inflation →
+        </a>
         <div className="mt-8">
           <ArticleSections sections={marketsHubBody} face="sans" />
         </div>

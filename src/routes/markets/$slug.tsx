@@ -63,6 +63,11 @@ function MarketPage() {
           face="sans"
         />
         {page.slug === "gold-silver-ratio" && <RatioCalculator />}
+        {page.slug === "official-gold-book-value" && (
+          <a className="mt-5 block text-gold hover:underline" href="/markets/gold-price-history">
+            Explore annual gold prices and purchasing power since 1960 →
+          </a>
+        )}
         <div className="mt-10">
           <EpisodeBody episode={page} clusterSlug="markets" />
         </div>

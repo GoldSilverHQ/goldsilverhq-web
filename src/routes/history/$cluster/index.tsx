@@ -1,6 +1,8 @@
 import { priceStories } from "@/lib/content/price-stories";
 import { archiveNotes } from "@/lib/content/archive-notes";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { legacyYears } from "@/lib/content/legacy-years";
+import { ledger } from "@/lib/content/ledger";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks, RichText } from "@/components/Article";
 import { HistoryYearPage } from "@/components/HistoryYearPage";
 import { SiteShell } from "@/components/SiteShell";
@@ -13,6 +15,8 @@ export const Route = createFileRoute("/history/$cluster/")({
   loader: ({ params }) => {
     const year = getHistoryYear(params.cluster);
     if (year) return { kind: "year" as const, year };
+    const target = legacyYears.get(params.cluster);
+    if (target) throw redirect({ href: target, statusCode: 301 });
     const cluster = getCluster(params.cluster);
     if (!cluster) throw notFound();
     return { kind: "cluster" as const, cluster };
@@ -27,7 +31,7 @@ export const Route = createFileRoute("/history/$cluster/")({
           description: year.summary,
           path: `/history/${year.year}`,
           imagePath:
-            archiveNotes.has(year.year) || priceStories.has(year.year)
+            ledger.has(year.year) || archiveNotes.has(year.year) || priceStories.has(year.year)
               ? "/og.jpg"
               : year.image.ogSrc,
         }),

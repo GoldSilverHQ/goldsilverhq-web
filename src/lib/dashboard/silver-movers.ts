@@ -44,33 +44,51 @@ export function rankSilverMovers(rows: MetricRow[], limit = 5): SilverMovers | n
 
 export function isOlderSnapshot(asOf: string, today: string): boolean {
   const age = Date.parse(today.slice(0, 10)) - Date.parse(asOf.slice(0, 10));
-  return !Number.isFinite(age) || age > 7 * 86400000;
+  return !Number.isFinite(age) || age < 0 || age > 7 * 86400000;
 }
 
 const TTL_MS = 15 * 60 * 1000;
 let cache: { at: number; value: SilverMovers | null } | null = null;
 
+let pending: Promise<SilverMovers | null> | undefined;
+async function loadReport() {
+  const { gas, gasConfigured } = await import("../data/rest.ts");
+  if (!gasConfigured()) return null;
+  const rows = await gas<MetricRow[]>(
+    "metrics?category=eq.producers&select=ticker,name,as_of_date,ytd_pct&limit=200",
+  );
+  const value = rankSilverMovers(rows, rows.length);
+  if (value && (!cache?.value || value.asOf >= cache.value.asOf)) cache = { at: Date.now(), value };
+  return cache?.value ?? null;
+}
 export const getSilverMovers = createServerFn({ method: "GET" }).handler(
   async (): Promise<SilverMovers | null> => {
     if (cache && Date.now() - cache.at < TTL_MS) return cache.value;
-    const { gas, gasConfigured } = await import("../data/rest.ts");
-    if (!gasConfigured()) return null;
+    // Allow a late response to populate the cache without blocking the homepage.
+    if (!pending) {
+      const request = loadReport().catch(() => cache?.value ?? null);
+      pending = request;
+      const expiry = setTimeout(() => {
+        if (pending === request) pending = undefined;
+      }, 30000);
+      expiry.unref?.();
+      void request.finally(() => {
+        clearTimeout(expiry);
+        if (pending === request) pending = undefined;
+      });
+    }
+    if (cache) return cache.value;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     try {
-      const rows = await Promise.race([
-        gas<MetricRow[]>(
-          "metrics?category=eq.producers&select=ticker,name,as_of_date,ytd_pct&limit=200",
-        ),
+      return await Promise.race([
+        pending,
         new Promise<null>((resolve) => {
-          const timer = setTimeout(() => resolve(null), 4500);
+          timer = setTimeout(() => resolve(null), 4500);
           timer.unref?.();
         }),
       ]);
-      if (!rows) return cache?.value ?? null;
-      const value = rankSilverMovers(rows);
-      cache = { at: Date.now(), value };
-      return value;
-    } catch {
-      return cache?.value ?? null;
+    } finally {
+      clearTimeout(timer);
     }
   },
 );

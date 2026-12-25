@@ -38,3 +38,8 @@ describe("rankSilverMovers", () => {
     assert.equal(rankSilverMovers([row("X", null, 1), row("Y", "2026-09-29", null)]), null);
   });
 });
+it("can return the full universe for the report without mixing sessions", () => {
+  const rows = Array.from({ length: 30 }, (_, i) => row("X" + i, "2026-10-23", i));
+  assert.equal(rankSilverMovers([...rows, row("Y", "2026-10-22", 123)], 31)?.rows.length, 30);
+  assert.equal(isOlderSnapshot("2026-10-23", "2026-12-25"), true);
+});

@@ -60,6 +60,9 @@ function IdeaPage() {
           <>
             <h1 className="font-brand text-4xl sm:text-5xl">US inflation calculator</h1>
             <PurchasingPower />
+            <a className="mb-6 block text-gold hover:underline" href="/markets/gold-price-history">
+              Compare gold with US inflation →
+            </a>
             <nav aria-label="Dollar history" className="mb-9 grid gap-2 sm:grid-cols-3">
               {[
                 [1920, "When prices doubled"],

@@ -1,3 +1,4 @@
+import { ledger } from "@/lib/content/ledger";
 import { priceStories } from "@/lib/content/price-stories";
 import { calculatorPath, cpiSource } from "@/lib/dashboard/cpi";
 import { archiveNotes } from "@/lib/content/archive-notes";
@@ -9,7 +10,8 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
   const period = sharedPeriod(year.year);
   const note = archiveNotes.get(year.year);
   const price = priceStories.get(year.year);
-  const display = price ?? note;
+  const entry = ledger.get(year.year);
+  const display = price ?? note ?? entry;
   const { prev, next } = adjacentHistoryYears(year.year);
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
@@ -67,6 +69,20 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
             {paragraph}
           </p>
         ))}
+        {entry && (
+          <aside className="mt-6 border-y border-line py-5 text-sm">
+            {year.year >= 1812 && (
+              <p className="mb-2 text-muted">
+                Amounts are in nominal US dollars. Each figure is rounded independently. The balance
+                measures outstanding debt on the date shown, not annual spending or the money
+                supply.
+              </p>
+            )}
+            <a className="text-gold hover:underline" href={entry.source}>
+              {entry.credit} ↗
+            </a>
+          </aside>
+        )}
         {price && (
           <aside className="mt-6 border-y border-line py-5 text-sm">
             <h2 className="mb-3 text-xs tracking-widest text-muted uppercase">
