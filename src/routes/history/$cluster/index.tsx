@@ -1,3 +1,4 @@
+import { archiveNotes } from "@/lib/content/archive-notes";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks, RichText } from "@/components/Article";
 import { HistoryYearPage } from "@/components/HistoryYearPage";
@@ -24,7 +25,7 @@ export const Route = createFileRoute("/history/$cluster/")({
           title: seoTitle(`${year.year}: ${year.title}`),
           description: year.summary,
           path: `/history/${year.year}`,
-          imagePath: year.image.ogSrc,
+          imagePath: archiveNotes.has(year.year) ? "/og.jpg" : year.image.ogSrc,
         }),
       };
     }

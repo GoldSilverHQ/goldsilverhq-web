@@ -1,7 +1,8 @@
+import { StoryLayout } from "@/components/StoryLayout";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArticleLead, ArticleSections, Breadcrumb, RelatedLinks } from "@/components/Article";
 import { guides } from "@/lib/content/reading";
-import { ReadingGuide, readingHead } from "@/components/ReadingGuide";
+import { readingHead } from "@/components/ReadingGuide";
 import { SiteShell } from "@/components/SiteShell";
 import { articleHeroForPath } from "@/lib/content/article-media";
 import { blogPostSections, getBlogPost } from "@/lib/content/blog";
@@ -53,20 +54,22 @@ function BlogPostPage() {
             { label: post.title },
           ]}
         />
-        <ArticleLead
-          kicker={`Blog · ${post.date} · ${post.tags.join(" · ")}`}
-          title={post.title}
-          teaser={guides[path]?.answer ?? post.summary}
-          hero={hero}
-          face="sans"
-        />
-        <ReadingGuide path={path} />
-        <div className="mt-10">
-          <article className="max-w-prose font-sans">
-            <ArticleSections sections={sections} face="sans" />
-            <RelatedLinks links={post.related} face="sans" />
-          </article>
-        </div>
+        <StoryLayout path={path} sections={sections}>
+          <ArticleLead
+            kicker={`Blog · ${post.date} · ${post.tags.join(" · ")}`}
+            title={post.title}
+            teaser={guides[path]?.answer ?? post.summary}
+            hero={hero}
+            face="sans"
+          />
+
+          <div className="mt-10">
+            <article className="max-w-prose font-sans">
+              <ArticleSections sections={sections} face="sans" />
+              <RelatedLinks links={post.related} face="sans" />
+            </article>
+          </div>
+        </StoryLayout>
       </div>
     </SiteShell>
   );

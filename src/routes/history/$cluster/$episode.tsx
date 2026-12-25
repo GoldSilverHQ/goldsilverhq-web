@@ -1,7 +1,9 @@
+import { StoryLayout } from "@/components/StoryLayout";
+import { getBody } from "@/lib/content/bodies";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArticleLead, Breadcrumb, EpisodeBody } from "@/components/Article";
 import { guides } from "@/lib/content/reading";
-import { ReadingGuide, readingHead } from "@/components/ReadingGuide";
+import { readingHead } from "@/components/ReadingGuide";
 import { SiteShell } from "@/components/SiteShell";
 import { articleHeroForPath } from "@/lib/content/article-media";
 import { getCluster, getEpisode, seoTitle } from "@/lib/content/map";
@@ -48,16 +50,18 @@ function EpisodePage() {
             { label: episode.title },
           ]}
         />
-        <ArticleLead
-          kicker={cluster.title}
-          title={episode.title}
-          teaser={guides[path]?.answer ?? episode.summary}
-          hero={hero}
-        />
-        <ReadingGuide path={path} />
-        <div className="mt-10">
-          <EpisodeBody episode={episode} clusterSlug={cluster.slug} />
-        </div>
+        <StoryLayout path={path} sections={getBody(cluster.slug, episode.slug) ?? []}>
+          <ArticleLead
+            kicker={cluster.title}
+            title={episode.title}
+            teaser={guides[path]?.answer ?? episode.summary}
+            hero={hero}
+          />
+
+          <div className="mt-10">
+            <EpisodeBody episode={episode} clusterSlug={cluster.slug} />
+          </div>
+        </StoryLayout>
       </div>
     </SiteShell>
   );

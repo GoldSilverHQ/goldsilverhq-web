@@ -1,3 +1,4 @@
+import { archiveNotes } from "./archive-notes.ts";
 import { articleHeroForPath } from "./article-media.ts";
 import { historyYearFill } from "./history-year-fill.ts";
 import { allHistoryYearNumbers } from "../seo/phase1-sitemap-paths.mjs";
@@ -73,12 +74,16 @@ function photoYear(
 const EXPLICIT_YEARS: readonly HistoryYear[] = [
   fromEpisode(312, "/history/ancient/solidus-continuity", {
     title: "Solidus",
-    summary: "In the 310s Constantine’s mint settles on a gold solidus of tightly held weight. Silver had already been washed thin.",
+    summary:
+      "In the 310s Constantine’s mint settles on a gold solidus of tightly held weight. Silver had already been washed thin.",
     paragraphs: [
       "After silver had been washed thin in the third century, pay tables still needed a piece strangers would trust. In the 310s Constantine’s minting settled on a gold solidus of tightly held weight and fineness — roughly one seventy-second of a Roman pound.",
       "The solidus outlasted the western empire as the Byzantine nomisma. The weight held; the romance of empire is beside the point. The longer page is that gold unit.",
     ],
-    more: { href: "/history/ancient/solidus-continuity", title: "Constantine’s solidus: gold that kept its weight" },
+    more: {
+      href: "/history/ancient/solidus-continuity",
+      title: "Constantine’s solidus: gold that kept its weight",
+    },
   }),
   fromEpisode(1545, "/history/silver/potosi", {
     title: "Potosí",
@@ -98,34 +103,50 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/banks-paper/bank-of-amsterdam", title: "Bank of Amsterdam" },
   }),
-  photoYear(1640, {
-    alt: "1771 Mexican pillar dollar of eight reales, obverse and reverse.",
-    caption:
-      "Pillar dollar of eight reales, Mexico, 1771. The 1640 fact is the seizure of bullion at the Tower mint, not this coin.",
-    credit: "Public domain.",
-  }, {
-    title: "Mint deposits seized",
-    summary: "Charles I seizes merchants’ bullion stored in the Tower mint. A royal warehouse is not a safe warehouse.",
-    paragraphs: [
-      "In 1640 the Crown took merchants’ bullion from the Tower mint. The stated need was cash for war. Depositors who thought the royal warehouse was safe learned that a sovereign can close a window.",
-      "These pages place London’s later shift toward goldsmith running-cash notes after the Restoration. The Stop of the Exchequer is 1672. Amsterdam’s Wisselbank is already open.",
-    ],
-    more: { href: "/history/banks-paper/warehouses-to-public-banks", title: "Warehouses to public banks" },
-  }),
-  photoYear(1672, {
-    alt: "1771 Mexican pillar dollar of eight reales, obverse and reverse.",
-    caption:
-      "Pillar dollar of eight reales, Mexico, 1771. The 1672 fact is the Stop of the Exchequer, not this coin.",
-    credit: "Public domain.",
-  }, {
-    title: "Stop of the Exchequer",
-    summary: "Payments stop on much of the royal debt that goldsmith-bankers had treated as a safe asset.",
-    paragraphs: [
-      "In 1672 the Stop of the Exchequer suspended payments on much of that debt. Goldsmith-bankers who had funded the Crown discovered that a sovereign borrower can close a window too.",
-      "Their notes had been claims on metal left with a private keeper, and also a loan book. The Bank of England’s charter is 1694. This page is the Stop.",
-    ],
-    more: { href: "/history/banks-paper/warehouses-to-public-banks", title: "Warehouses to public banks" },
-  }),
+  photoYear(
+    1640,
+    {
+      alt: "1771 Mexican pillar dollar of eight reales, obverse and reverse.",
+      caption:
+        "Pillar dollar of eight reales, Mexico, 1771. The 1640 fact is the seizure of bullion at the Tower mint, not this coin.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Mint deposits seized",
+      summary:
+        "Charles I seizes merchants’ bullion stored in the Tower mint. A royal warehouse is not a safe warehouse.",
+      paragraphs: [
+        "In 1640 the Crown took merchants’ bullion from the Tower mint. The stated need was cash for war. Depositors who thought the royal warehouse was safe learned that a sovereign can close a window.",
+        "These pages place London’s later shift toward goldsmith running-cash notes after the Restoration. The Stop of the Exchequer is 1672. Amsterdam’s Wisselbank is already open.",
+      ],
+      more: {
+        href: "/history/banks-paper/warehouses-to-public-banks",
+        title: "Warehouses to public banks",
+      },
+    },
+  ),
+  photoYear(
+    1672,
+    {
+      alt: "1771 Mexican pillar dollar of eight reales, obverse and reverse.",
+      caption:
+        "Pillar dollar of eight reales, Mexico, 1771. The 1672 fact is the Stop of the Exchequer, not this coin.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Stop of the Exchequer",
+      summary:
+        "Payments stop on much of the royal debt that goldsmith-bankers had treated as a safe asset.",
+      paragraphs: [
+        "In 1672 the Stop of the Exchequer suspended payments on much of that debt. Goldsmith-bankers who had funded the Crown discovered that a sovereign borrower can close a window too.",
+        "Their notes had been claims on metal left with a private keeper, and also a loan book. The Bank of England’s charter is 1694. This page is the Stop.",
+      ],
+      more: {
+        href: "/history/banks-paper/warehouses-to-public-banks",
+        title: "Warehouses to public banks",
+      },
+    },
+  ),
   fromEpisode(1694, "/history/banks-paper/bank-of-england", {
     title: "Bank of England",
     summary: "A war loan and a note issue. Not a copy of Amsterdam’s giro.",
@@ -135,19 +156,25 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/banks-paper/bank-of-england", title: "Bank of England" },
   }),
-  photoYear(1716, {
-    alt: "Portrait of John Law.",
-    caption: "Portrait of John Law. The Banque Générale is 1716. The collapse is 1720. This is not a picture of the bust.",
-    credit: "Public domain.",
-  }, {
-    title: "Banque Générale",
-    summary: "Law founds a bank whose notes are payable in coin under stated rules. The Mississippi collapse is 1720.",
-    paragraphs: [
-      "In 1716 John Law founded the Banque Générale. The notes were a convenient claim on metal, not metal itself. The crown later takes a closer grip, and the bank is reorganized as the Banque Royale.",
-      "The share mania and the break belong to 1719 and 1720, not to this founding year.",
-    ],
-    more: { href: "/history/banks-paper/john-law", title: "John Law and the Mississippi Bubble" },
-  }),
+  photoYear(
+    1716,
+    {
+      alt: "Portrait of John Law.",
+      caption:
+        "Portrait of John Law. The Banque Générale is 1716. The collapse is 1720. This is not a picture of the bust.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Banque Générale",
+      summary:
+        "Law founds a bank whose notes are payable in coin under stated rules. The Mississippi collapse is 1720.",
+      paragraphs: [
+        "In 1716 John Law founded the Banque Générale. The notes were a convenient claim on metal, not metal itself. The crown later takes a closer grip, and the bank is reorganized as the Banque Royale.",
+        "The share mania and the break belong to 1719 and 1720, not to this founding year.",
+      ],
+      more: { href: "/history/banks-paper/john-law", title: "John Law and the Mississippi Bubble" },
+    },
+  ),
   fromEpisode(1720, "/history/banks-paper/john-law", {
     title: "Mississippi Bubble",
     summary: "John Law’s notes and Mississippi shares break in the same year.",
@@ -157,24 +184,30 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/banks-paper/john-law", title: "John Law and the Mississippi Bubble" },
   }),
-  photoYear(1775, {
-    alt: "Obverse of a two-dollar Continental currency note dated February 17, 1776.",
-    caption:
-      "Two-dollar Continental note, emission of 17 February 1776. Authorization is 1775. This note is not a 1775 printing.",
-    credit: "Public domain.",
-  }, {
-    title: "Continental paper authorized",
-    summary: "Continental currency is first authorized this year. The two-dollar note that promises Spanish milled dollars, or gold or silver, is dated 17 February 1776.",
-    paragraphs: [
-      "The war is already being paid in part with Continental paper. Authorization is this year. The printed promise on the two-dollar note — two Spanish milled dollars, or the value in gold or silver — is the emission of 17 February 1776.",
-      "Spanish dollars are still the familiar silver piece of Atlantic trade. The United States coinage statute is 1792. England has not stopped gold payout. That stop is 1797.",
-    ],
-    more: { href: "/history/silver/piece-of-eight", title: "The piece of eight" },
-  }),
+  photoYear(
+    1775,
+    {
+      alt: "Obverse of a two-dollar Continental currency note dated February 17, 1776.",
+      caption:
+        "Two-dollar Continental note, emission of 17 February 1776. Authorization is 1775. This note is not a 1775 printing.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Continental paper authorized",
+      summary:
+        "Continental currency is first authorized this year. The two-dollar note that promises Spanish milled dollars, or gold or silver, is dated 17 February 1776.",
+      paragraphs: [
+        "The war is already being paid in part with Continental paper. Authorization is this year. The printed promise on the two-dollar note — two Spanish milled dollars, or the value in gold or silver — is the emission of 17 February 1776.",
+        "Spanish dollars are still the familiar silver piece of Atlantic trade. The United States coinage statute is 1792. England has not stopped gold payout. That stop is 1797.",
+      ],
+      more: { href: "/history/silver/piece-of-eight", title: "The piece of eight" },
+    },
+  ),
   {
     year: 1776,
     title: "Continental paper",
-    summary: "Independence, new Continental notes, and a book that still treated gold and silver as money.",
+    summary:
+      "Independence, new Continental notes, and a book that still treated gold and silver as money.",
     paragraphs: [
       "On 4 July 1776 the Continental Congress declared independence. The war was already being paid in part with Continental currency, first authorized in 1775. The two-dollar note of 17 February 1776 promises the bearer two Spanish milled dollars, or the value in gold or silver. The promise is printed. The metal is not the paper.",
       "Silver and gold coin, including the Spanish dollar, remained the metal people could test. The later saying “not worth a continental” names the paper’s collapse in the years after this one. It is not a 1776 price. The same year, Adam Smith’s Wealth of Nations (9 March) still described gold and silver as the money trade had selected.",
@@ -188,19 +221,24 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
       credit: "Public domain. Colonial Currency collection, University of Notre Dame.",
     },
   },
-  photoYear(1790, {
-    alt: "Assignat of 100 livres dated 29 September 1790.",
-    caption: "Assignat of 100 livres, 29 September 1790.",
-    credit: "CC0.",
-  }, {
-    title: "Assignats",
-    summary: "Revolutionary France recasts land-tied paper as everyday money. A September issue is called a ceiling. It does not hold.",
-    paragraphs: [
-      "In April 1790 the assignats were recast as circulating money. Interest was cut, then removed. Smaller notes followed, until the paper could pay wages and buy bread. What had been a fiscal instrument became the everyday unit.",
-      "In September 1790 the Assembly added a large new issue and called the total a ceiling. The ceiling did not hold. Later years added more paper against the same land story, then against war.",
-    ],
-    more: { href: "/history/banks-paper/assignats", title: "Assignats" },
-  }),
+  photoYear(
+    1790,
+    {
+      alt: "Assignat of 100 livres dated 29 September 1790.",
+      caption: "Assignat of 100 livres, 29 September 1790.",
+      credit: "CC0.",
+    },
+    {
+      title: "Assignats",
+      summary:
+        "Revolutionary France recasts land-tied paper as everyday money. A September issue is called a ceiling. It does not hold.",
+      paragraphs: [
+        "In April 1790 the assignats were recast as circulating money. Interest was cut, then removed. Smaller notes followed, until the paper could pay wages and buy bread. What had been a fiscal instrument became the everyday unit.",
+        "In September 1790 the Assembly added a large new issue and called the total a ceiling. The ceiling did not hold. Later years added more paper against the same land story, then against war.",
+      ],
+      more: { href: "/history/banks-paper/assignats", title: "Assignats" },
+    },
+  ),
   fromEpisode(1792, "/history/america/early-us-coinage", {
     title: "Coinage Act",
     summary: "Congress writes gold and silver into the dollar at a fixed mint ratio.",
@@ -210,32 +248,40 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/america/early-us-coinage", title: "Early U.S. coinage" },
   }),
-  photoYear(1797, {
-    alt: "Print of 1797 showing the Bank turning metal into paper.",
-    caption: "Print of 1797: the Bank turns gold into paper.",
-    credit: "CC0.",
-  }, {
-    title: "Bank Restriction",
-    summary: "The Bank of England stops paying gold for its notes. The pound keeps its name.",
-    paragraphs: [
-      "In February 1797 an Order in Council told the Bank of England to stop paying gold for its notes. The Bank Restriction Act made that suspension statute. Notes stayed in London’s tills. Holders could no longer test the pound in coin at Threadneedle Street.",
-      "Gold went to a premium against paper. Full gold payout resumed in 1821, after Peel’s Act of 1819. England suspended the window and later brought it back.",
-    ],
-    more: { href: "/history/banks-paper/bank-of-england", title: "Bank of England" },
-  }),
-  photoYear(1821, {
-    alt: "Gold sovereign of George IV.",
-    caption: "Gold sovereign of George IV, the reign in which the Bank resumed gold payout.",
-    credit: "CC0.",
-  }, {
-    title: "Gold payout resumes",
-    summary: "The Bank of England pays gold for its notes again. Restriction ends.",
-    paragraphs: [
-      "Peel’s Act of 1819 set a path back to convertibility. In 1821 the Bank of England resumed full gold payout on its notes. The wartime stop of 1797 was over.",
-      "The pound could be tested in coin again. That is resumption of a window, not a new kind of money. Britain’s later return in 1925, and the exit in 1931, are a different century.",
-    ],
-    more: { href: "/history/banks-paper/bank-of-england", title: "Bank of England" },
-  }),
+  photoYear(
+    1797,
+    {
+      alt: "Print of 1797 showing the Bank turning metal into paper.",
+      caption: "Print of 1797: the Bank turns gold into paper.",
+      credit: "CC0.",
+    },
+    {
+      title: "Bank Restriction",
+      summary: "The Bank of England stops paying gold for its notes. The pound keeps its name.",
+      paragraphs: [
+        "In February 1797 an Order in Council told the Bank of England to stop paying gold for its notes. The Bank Restriction Act made that suspension statute. Notes stayed in London’s tills. Holders could no longer test the pound in coin at Threadneedle Street.",
+        "Gold went to a premium against paper. Full gold payout resumed in 1821, after Peel’s Act of 1819. England suspended the window and later brought it back.",
+      ],
+      more: { href: "/history/banks-paper/bank-of-england", title: "Bank of England" },
+    },
+  ),
+  photoYear(
+    1821,
+    {
+      alt: "Gold sovereign of George IV.",
+      caption: "Gold sovereign of George IV, the reign in which the Bank resumed gold payout.",
+      credit: "CC0.",
+    },
+    {
+      title: "Gold payout resumes",
+      summary: "The Bank of England pays gold for its notes again. Restriction ends.",
+      paragraphs: [
+        "Peel’s Act of 1819 set a path back to convertibility. In 1821 the Bank of England resumed full gold payout on its notes. The wartime stop of 1797 was over.",
+        "The pound could be tested in coin again. That is resumption of a window, not a new kind of money. Britain’s later return in 1925, and the exit in 1931, are a different century.",
+      ],
+      more: { href: "/history/banks-paper/bank-of-england", title: "Bank of England" },
+    },
+  ),
   fromEpisode(1832, "/history/america/jackson-and-the-bank", {
     title: "Jackson vetoes the Bank",
     summary: "The President blocks a new charter for the Second Bank of the United States.",
@@ -245,19 +291,26 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/america/jackson-and-the-bank", title: "Jackson and the Bank" },
   }),
-  photoYear(1862, {
-    alt: "United States Note of 1862, a greenback.",
-    caption: "United States Note, 1862.",
-    credit: "Public domain.",
-  }, {
-    title: "Legal Tender Act",
-    summary: "Congress authorizes United States Notes. The paper dollar floats below gold.",
-    paragraphs: [
-      "In February 1862 the Legal Tender Act authorized United States Notes — greenbacks — as legal tender. The Union paid for the war in paper the Treasury would not redeem in gold on demand.",
-      "In New York that paper traded at a gold premium: the market’s measure of notes against metal. The date set to close that gap was 1 January 1879. This page is the authorization, not the resumption.",
-    ],
-    more: { href: "/history/america/greenbacks-civil-war", title: "Greenbacks and the Civil War" },
-  }),
+  photoYear(
+    1862,
+    {
+      alt: "United States Note of 1862, a greenback.",
+      caption: "United States Note, 1862.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Legal Tender Act",
+      summary: "Congress authorizes United States Notes. The paper dollar floats below gold.",
+      paragraphs: [
+        "In February 1862 the Legal Tender Act authorized United States Notes — greenbacks — as legal tender. The Union paid for the war in paper the Treasury would not redeem in gold on demand.",
+        "In New York that paper traded at a gold premium: the market’s measure of notes against metal. The date set to close that gap was 1 January 1879. This page is the authorization, not the resumption.",
+      ],
+      more: {
+        href: "/history/america/greenbacks-civil-war",
+        title: "Greenbacks and the Civil War",
+      },
+    },
+  ),
   fromEpisode(1873, "/history/america/crime-of-1873", {
     title: "Coinage Act",
     summary: "The standard silver dollar is dropped from the coinage list.",
@@ -267,32 +320,41 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/america/crime-of-1873", title: "The Crime of 1873" },
   }),
-  photoYear(1879, {
-    alt: "Ten-dollar refunding certificate, series of 1879.",
-    caption: "Ten-dollar refunding certificate, series of 1879. Paper of the resumption year, not the gold paid against United States Notes.",
-    credit: "Public domain.",
-  }, {
-    title: "Specie resumption",
-    summary: "On 1 January, United States Notes are again treated as gold at par in practice.",
-    paragraphs: [
-      "The Specie Payment Resumption Act of 1875 set the date: 1 January 1879. On that day the United States resumed specie payments. The wartime greenback premium had closed in practice.",
-      "Defining the dollar as a gold unit in statute waited until the Gold Standard Act of 1900. Resumption was the operational fact. The 1900 Act was the label.",
-    ],
-    more: { href: "/history/america/road-back-gold", title: "The road back to gold" },
-  }),
-  photoYear(1900, {
-    alt: "Ten-thousand-dollar gold certificate, series of 1900.",
-    caption: "Ten-thousand-dollar gold certificate, series of 1900.",
-    credit: "Public domain.",
-  }, {
-    title: "Gold Standard Act",
-    summary: "Statute defines the dollar in gold: 25.8 grains, nine-tenths fine.",
-    paragraphs: [
-      "The Gold Standard Act of 1900 defined the dollar in gold in statute: 25.8 grains, nine-tenths fine. Specie payments had already resumed on 1 January 1879. This Act was the legal label.",
-      "The country entered the twentieth century as a gold-standard country in law. The next American liquidity crisis, and the Federal Reserve, open with 1907.",
-    ],
-    more: { href: "/history/america/road-back-gold", title: "The road back to gold" },
-  }),
+  photoYear(
+    1879,
+    {
+      alt: "Ten-dollar refunding certificate, series of 1879.",
+      caption:
+        "Ten-dollar refunding certificate, series of 1879. Paper of the resumption year, not the gold paid against United States Notes.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Specie resumption",
+      summary: "On 1 January, United States Notes are again treated as gold at par in practice.",
+      paragraphs: [
+        "The Specie Payment Resumption Act of 1875 set the date: 1 January 1879. On that day the United States resumed specie payments. The wartime greenback premium had closed in practice.",
+        "Defining the dollar as a gold unit in statute waited until the Gold Standard Act of 1900. Resumption was the operational fact. The 1900 Act was the label.",
+      ],
+      more: { href: "/history/america/road-back-gold", title: "The road back to gold" },
+    },
+  ),
+  photoYear(
+    1900,
+    {
+      alt: "Ten-thousand-dollar gold certificate, series of 1900.",
+      caption: "Ten-thousand-dollar gold certificate, series of 1900.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Gold Standard Act",
+      summary: "Statute defines the dollar in gold: 25.8 grains, nine-tenths fine.",
+      paragraphs: [
+        "The Gold Standard Act of 1900 defined the dollar in gold in statute: 25.8 grains, nine-tenths fine. Specie payments had already resumed on 1 January 1879. This Act was the legal label.",
+        "The country entered the twentieth century as a gold-standard country in law. The next American liquidity crisis, and the Federal Reserve, open with 1907.",
+      ],
+      more: { href: "/history/america/road-back-gold", title: "The road back to gold" },
+    },
+  ),
   fromEpisode(1907, "/history/20th-century/panic-1907-fed", {
     title: "Panic of 1907",
     summary: "A New York scramble, a private rescue, and no public central bank yet.",
@@ -302,19 +364,25 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/20th-century/panic-1907-fed", title: "Panic of 1907 and the Fed" },
   }),
-  photoYear(1913, {
-    alt: "Twenty-dollar Federal Reserve note, series of 1914.",
-    caption: "Twenty-dollar Federal Reserve note, series of 1914. The Act is 23 December 1913. The note is not dated 1913.",
-    credit: "Public domain.",
-  }, {
-    title: "Federal Reserve Act",
-    summary: "Wilson signs the act on 23 December. A public central bank, after the 1907 scramble.",
-    paragraphs: [
-      "On 23 December 1913 Woodrow Wilson signed the Federal Reserve Act. It created regional Federal Reserve Banks and a federal board. Member banks could discount commercial paper and receive Reserve notes.",
-      "The public brief was elastic currency and a lender of last resort, so a scramble like 1907 would not depend on one private rescue. This statute is not the 1914 suspension of gold convertibility.",
-    ],
-    more: { href: "/history/20th-century/panic-1907-fed", title: "Panic of 1907 and the Fed" },
-  }),
+  photoYear(
+    1913,
+    {
+      alt: "Twenty-dollar Federal Reserve note, series of 1914.",
+      caption:
+        "Twenty-dollar Federal Reserve note, series of 1914. The Act is 23 December 1913. The note is not dated 1913.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Federal Reserve Act",
+      summary:
+        "Wilson signs the act on 23 December. A public central bank, after the 1907 scramble.",
+      paragraphs: [
+        "On 23 December 1913 Woodrow Wilson signed the Federal Reserve Act. It created regional Federal Reserve Banks and a federal board. Member banks could discount commercial paper and receive Reserve notes.",
+        "The public brief was elastic currency and a lender of last resort, so a scramble like 1907 would not depend on one private rescue. This statute is not the 1914 suspension of gold convertibility.",
+      ],
+      more: { href: "/history/20th-century/panic-1907-fed", title: "Panic of 1907 and the Fed" },
+    },
+  ),
   fromEpisode(1914, "/history/20th-century/classical-gold-standard-end", {
     title: "Gold standard breaks",
     summary: "War finance stops the peacetime rules: convertibility and gold shipment.",
@@ -322,7 +390,10 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
       "The classical gold standard was a set of practices, not a single treaty: convertibility, gold points, and London settlement. In 1914 war finance suspended that peacetime order.",
       "What followed was not the same system on pause. The longer page is that break.",
     ],
-    more: { href: "/history/20th-century/classical-gold-standard-end", title: "Classical gold standard’s wartime end" },
+    more: {
+      href: "/history/20th-century/classical-gold-standard-end",
+      title: "Classical gold standard’s wartime end",
+    },
   }),
   fromEpisode(1923, "/history/20th-century/weimar-1923", {
     title: "Weimar",
@@ -333,92 +404,128 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
     ],
     more: { href: "/history/20th-century/weimar-1923", title: "Weimar hyperinflation" },
   }),
-  photoYear(1925, {
-    alt: "Gold sovereign of George V.",
-    caption: "Gold sovereign of George V, the reign in which Britain restored a gold parity in 1925.",
-    credit: "CC0.",
-  }, {
-    title: "Sterling’s pre-war parity",
-    summary: "Britain restores gold convertibility at the pre-war sterling–dollar rate. The 1913 world does not come back.",
-    paragraphs: [
-      "In 1925 Britain returned to gold at the pre-war parity. The number was the old one. The machine was not: several centres, private convertibility, and gold that moved when the points were hit did not return with it.",
-      "The wartime end of the classical standard names this return, and the exit six years later. Reusing the pre-war rate is not the same system on pause.",
-    ],
-    more: { href: "/history/20th-century/classical-gold-standard-end", title: "Classical gold standard’s wartime end" },
-  }),
-  photoYear(1931, {
-    alt: "Bank of England five-pound note, 1931.",
-    caption: "Bank of England five-pound note, 1931.",
-    credit: "Public domain.",
-  }, {
-    title: "Britain leaves gold",
-    summary: "Six years after the 1925 return, sterling leaves the gold parity.",
-    paragraphs: [
-      "In 1931 Britain left gold. The 1925 restoration had reused the pre-war parity. It had not rebuilt the pre-1914 order. The exit is the other half of that interwar pair.",
-      "Other interwar “gold standards” were pegs, exchange controls, and official gold — a familiar name on a different architecture.",
-    ],
-    more: { href: "/history/20th-century/classical-gold-standard-end", title: "Classical gold standard’s wartime end" },
-  }),
+  photoYear(
+    1925,
+    {
+      alt: "Gold sovereign of George V.",
+      caption:
+        "Gold sovereign of George V, the reign in which Britain restored a gold parity in 1925.",
+      credit: "CC0.",
+    },
+    {
+      title: "Sterling’s pre-war parity",
+      summary:
+        "Britain restores gold convertibility at the pre-war sterling–dollar rate. The 1913 world does not come back.",
+      paragraphs: [
+        "In 1925 Britain returned to gold at the pre-war parity. The number was the old one. The machine was not: several centres, private convertibility, and gold that moved when the points were hit did not return with it.",
+        "The wartime end of the classical standard names this return, and the exit six years later. Reusing the pre-war rate is not the same system on pause.",
+      ],
+      more: {
+        href: "/history/20th-century/classical-gold-standard-end",
+        title: "Classical gold standard’s wartime end",
+      },
+    },
+  ),
+  photoYear(
+    1931,
+    {
+      alt: "Bank of England five-pound note, 1931.",
+      caption: "Bank of England five-pound note, 1931.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Britain leaves gold",
+      summary: "Six years after the 1925 return, sterling leaves the gold parity.",
+      paragraphs: [
+        "In 1931 Britain left gold. The 1925 restoration had reused the pre-war parity. It had not rebuilt the pre-1914 order. The exit is the other half of that interwar pair.",
+        "Other interwar “gold standards” were pegs, exchange controls, and official gold — a familiar name on a different architecture.",
+      ],
+      more: {
+        href: "/history/20th-century/classical-gold-standard-end",
+        title: "Classical gold standard’s wartime end",
+      },
+    },
+  ),
   fromEpisode(1933, "/history/20th-century/1933-gold-recall", {
     title: "Gold recall",
-    summary: "Order 6102 calls in most private monetary gold. The official price is reset the next year.",
+    summary:
+      "Order 6102 calls in most private monetary gold. The official price is reset the next year.",
     paragraphs: [
       "In 1933 the United States required most domestic gold coin, bullion, and gold certificates to be turned in. Executive Order 6102 is that order. The public claim on gold at the old mint price was removed.",
       "The Gold Reserve Act of 1934 then set the official price at $35, up from $20.67. Official gold became a Treasury asset, not circulating money the public could claim at a mint window.",
     ],
     more: { href: "/history/20th-century/1933-gold-recall", title: "1933 U.S. gold recall" },
   }),
-  photoYear(1934, {
-    alt: "One-hundred-dollar gold certificate, series of 1934.",
-    caption: "One-hundred-dollar gold certificate, series of 1934. Official paper after the Act. Not a note the public could redeem in gold.",
-    credit: "Public domain.",
-  }, {
-    title: "Gold Reserve Act",
-    summary: "30 January: title to monetary gold vests in the United States. The official price becomes $35.",
-    paragraphs: [
-      "The Gold Reserve Act of 30 January 1934 vested title to monetary gold in the United States. Federal Reserve Banks transferred their gold to the Treasury and received gold certificates. The Treasury was forbidden to redeem currency in gold for the public.",
-      "The official dollar price was set at $35 an ounce, up from $20.67. That was a statute, not a market print. The recall order itself is 1933.",
-    ],
-    more: { href: "/history/20th-century/1933-gold-recall", title: "1933 U.S. gold recall" },
-  }),
-  photoYear(1944, {
-    alt: "Opening of the Bretton Woods conference, 1944.",
-    caption: "Opening of the Bretton Woods conference, 1944.",
-    credit: "Public domain.",
-  }, {
-    title: "Bretton Woods",
-    summary: "The post-war dollar is defined against gold at $35 for official holders. Citizens do not get that window.",
-    paragraphs: [
-      "Bretton Woods was negotiated in 1944 at Bretton Woods, New Hampshire. Member currencies were pegged to the US dollar. The dollar was defined against gold at $35 a troy ounce for official convertibility.",
-      "Ordinary people in the United States did not redeem paper at the Treasury. The official window that remained was closed on 15 August 1971.",
-    ],
-    more: { href: "/history/20th-century/bretton-woods-nixon-1971", title: "Nixon shock 1971" },
-  }),
+  photoYear(
+    1934,
+    {
+      alt: "One-hundred-dollar gold certificate, series of 1934.",
+      caption:
+        "One-hundred-dollar gold certificate, series of 1934. Official paper after the Act. Not a note the public could redeem in gold.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Gold Reserve Act",
+      summary:
+        "30 January: title to monetary gold vests in the United States. The official price becomes $35.",
+      paragraphs: [
+        "The Gold Reserve Act of 30 January 1934 vested title to monetary gold in the United States. Federal Reserve Banks transferred their gold to the Treasury and received gold certificates. The Treasury was forbidden to redeem currency in gold for the public.",
+        "The official dollar price was set at $35 an ounce, up from $20.67. That was a statute, not a market print. The recall order itself is 1933.",
+      ],
+      more: { href: "/history/20th-century/1933-gold-recall", title: "1933 U.S. gold recall" },
+    },
+  ),
+  photoYear(
+    1944,
+    {
+      alt: "Opening of the Bretton Woods conference, 1944.",
+      caption: "Opening of the Bretton Woods conference, 1944.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Bretton Woods",
+      summary:
+        "The post-war dollar is defined against gold at $35 for official holders. Citizens do not get that window.",
+      paragraphs: [
+        "Bretton Woods was negotiated in 1944 at Bretton Woods, New Hampshire. Member currencies were pegged to the US dollar. The dollar was defined against gold at $35 a troy ounce for official convertibility.",
+        "Ordinary people in the United States did not redeem paper at the Treasury. The official window that remained was closed on 15 August 1971.",
+      ],
+      more: { href: "/history/20th-century/bretton-woods-nixon-1971", title: "Nixon shock 1971" },
+    },
+  ),
   fromEpisode(1971, "/history/20th-century/bretton-woods-nixon-1971", {
     title: "Gold window closes",
-    summary: "15 August: the Nixon shock suspends dollar–gold convertibility for foreign officials.",
+    summary:
+      "15 August: the Nixon shock suspends dollar–gold convertibility for foreign officials.",
     paragraphs: [
       "On 15 August 1971 — the Nixon shock — the United States stopped converting dollars into gold for foreign official holders. That closed the last official gold window on the postwar dollar.",
       "Private Americans had already been barred from monetary gold since the 1933 recall. Official dollar claims had outgrown the U.S. gold stock at $35 an ounce; that Sunday ended the remaining convertibility link.",
     ],
     more: { href: "/history/20th-century/bretton-woods-nixon-1971", title: "Nixon shock 1971" },
   }),
-  photoYear(1974, {
-    alt: "United States double eagle of 1907.",
-    caption: "United States double eagle, 1907. A pre-1933 gold coin of the kind private holders could keep again after 1974. The coin is not from 1974.",
-    credit: "Public domain.",
-  }, {
-    title: "Private gold holding returns",
-    summary: "Statute again allows Americans to hold gold bullion. Convertibility does not return.",
-    paragraphs: [
-      "Americans had been barred from holding monetary gold since the 1933 recall. Licenses covered industry, dentistry, and art. At the end of 1974, statute again allowed citizens to hold gold bullion.",
-      "That restored a private holding right. It did not restore a public convertibility contract. The official window for foreign treasuries had already closed in 1971.",
-    ],
-    more: { href: "/history/20th-century/1933-gold-recall", title: "1933 U.S. gold recall" },
-  }),
+  photoYear(
+    1974,
+    {
+      alt: "United States double eagle of 1907.",
+      caption:
+        "United States double eagle, 1907. A pre-1933 gold coin of the kind private holders could keep again after 1974. The coin is not from 1974.",
+      credit: "Public domain.",
+    },
+    {
+      title: "Private gold holding returns",
+      summary:
+        "Statute again allows Americans to hold gold bullion. Convertibility does not return.",
+      paragraphs: [
+        "Americans had been barred from holding monetary gold since the 1933 recall. Licenses covered industry, dentistry, and art. At the end of 1974, statute again allowed citizens to hold gold bullion.",
+        "That restored a private holding right. It did not restore a public convertibility contract. The official window for foreign treasuries had already closed in 1971.",
+      ],
+      more: { href: "/history/20th-century/1933-gold-recall", title: "1933 U.S. gold recall" },
+    },
+  ),
   fromEpisode(1980, "/history/silver/silver-thursday", {
     title: "Silver Thursday",
-    summary: "A concentrated silver position, a rule change, a March break. The record, not a lesson in what to hold.",
+    summary:
+      "A concentrated silver position, a rule change, a March break. The record, not a lesson in what to hold.",
     paragraphs: [
       "In March 1980 a large silver position met exchange rule changes. The price break that followed is called Silver Thursday. The page states that sequence.",
       "It is not a view on silver now, and it is not a reason to buy or sell.",
@@ -449,9 +556,30 @@ function buildHistoryYears(): readonly HistoryYear[] {
     );
   }
   if (explicit.size > 0) {
-    throw new Error(`explicit history years missing from the year list: ${[...explicit.keys()].join(", ")}`);
+    throw new Error(
+      `explicit history years missing from the year list: ${[...explicit.keys()].join(", ")}`,
+    );
   }
-  return pages;
+  return pages.map((row) => {
+    const note = archiveNotes.get(row.year);
+    if (!note) return row;
+    return {
+      ...row,
+      title: note.title,
+      summary: note.summary,
+      paragraphs: note.paragraphs,
+      more: {
+        href: note.href,
+        title: note.href.includes("early-us")
+          ? "Early US coinage"
+          : note.href.includes("1857")
+            ? "The 1857 law on foreign silver"
+            : note.href.includes("silver/")
+              ? "Silver in money and industry"
+              : "Bretton Woods and the dollar",
+      },
+    };
+  });
 }
 
 export const HISTORY_YEARS: readonly HistoryYear[] = buildHistoryYears();
@@ -475,4 +603,28 @@ export function adjacentHistoryYears(year: number): { prev?: HistoryYear; next?:
     prev: i > 0 ? HISTORY_YEARS[i - 1] : undefined,
     next: i < HISTORY_YEARS.length - 1 ? HISTORY_YEARS[i + 1] : undefined,
   };
+}
+
+// Keep links to every individual year even when adjacent entries share an essay.
+export function groupYears(rows: readonly HistoryYear[]) {
+  const groups: HistoryYear[][] = [];
+  for (const row of rows) {
+    const last = groups.at(-1)?.at(-1);
+    if (
+      last &&
+      last.year + 1 === row.year &&
+      last.paragraphs.join("\n") === row.paragraphs.join("\n")
+    )
+      groups[groups.length - 1].push(row);
+    else groups.push([row]);
+  }
+  return groups;
+}
+
+export function sharedPeriod(year: number) {
+  const group = groupYears(HISTORY_YEARS).find((g) => g.some((r) => r.year === year));
+  if (!group || group.length < 2) return null;
+  const first = group[0].year;
+  const last = group[group.length - 1].year;
+  return { first, last, following: adjacentHistoryYears(last).next };
 }

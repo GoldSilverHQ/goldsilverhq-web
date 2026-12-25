@@ -1,3 +1,4 @@
+import { HistoryTrails } from "@/components/HistoryTrails";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks } from "@/components/Article";
 import { HistoryTimeline } from "@/components/HistoryTimeline";
@@ -42,6 +43,7 @@ function HistoryHub() {
           Search the archive by year or topic →
         </a>
         <HistorySubnav className="mt-6" />
+        <HistoryTrails />
         <div className="mt-8">
           <ArticleSections sections={historyHubBody} />
         </div>
