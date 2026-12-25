@@ -60,6 +60,12 @@ function IdeaPage() {
           <>
             <h1 className="font-brand text-4xl sm:text-5xl">US inflation calculator</h1>
             <PurchasingPower />
+            <a
+              className="mb-3 block text-gold hover:underline"
+              href="/markets/silver-price-history"
+            >
+              Did silver beat US inflation? →
+            </a>
             <a className="mb-6 block text-gold hover:underline" href="/markets/gold-price-history">
               Compare gold with US inflation →
             </a>

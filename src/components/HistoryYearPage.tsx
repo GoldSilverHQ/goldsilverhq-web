@@ -1,3 +1,7 @@
+import { worldStories, worldPath } from "@/lib/content/silver-world";
+import { FreeSilver, SilverPurchase } from "./SilverPolicy";
+import { SilverNav } from "@/components/SilverNav";
+import { silverLaws } from "@/lib/content/silver-record";
 import { ledger } from "@/lib/content/ledger";
 import { priceStories } from "@/lib/content/price-stories";
 import { calculatorPath, cpiSource } from "@/lib/dashboard/cpi";
@@ -7,6 +11,20 @@ import { ArticleHeroImage, Breadcrumb } from "@/components/Article";
 import { sharedPeriod, adjacentHistoryYears, type HistoryYear } from "@/lib/content/history-years";
 
 export function HistoryYearPage({ year }: { year: HistoryYear }) {
+  const world = worldStories.find(
+    (s) =>
+      s.id ===
+      (
+        {
+          1865: "latin",
+          1871: "germany",
+          1873: "germany",
+          1893: "india",
+          1905: "mexico",
+        } as Record<number, string>
+      )[year.year],
+  );
+  const law = silverLaws.find((l) => l.year === year.year);
   const period = sharedPeriod(year.year);
   const note = archiveNotes.get(year.year);
   const price = priceStories.get(year.year);
@@ -64,11 +82,70 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
         )}
       </header>
       <div className="mt-8 max-w-prose">
+        {[1971, 1980].includes(year.year) && (
+          <a
+            className="block text-gold hover:underline"
+            href={
+              year.year === 1971 ? "/markets/gold-price-history" : "/markets/silver-price-history"
+            }
+          >
+            Compare gold, silver and the dollar from {year.year} →
+          </a>
+        )}
+        {[1913, 1933, 1971].includes(year.year) && (
+          <a
+            className="mt-3 block text-gold hover:underline"
+            href={calculatorPath + "?year=" + year.year + "#dollar-history"}
+          >
+            See what a dollar bought in {year.year} →
+          </a>
+        )}
+        {[1965, 1980].includes(year.year) && (
+          <a
+            className="mt-3 block text-gold hover:underline"
+            href={"/markets/gold-silver-ratio?year=" + year.year + "#ratio-history"}
+          >
+            How much silver bought an ounce of gold in {year.year}? →
+          </a>
+        )}
+        {[1878, 1890, 1893].includes(year.year) && (
+          <a className="mt-4 block text-gold" href="/history/silver#silver-laws">
+            Compare the 1878 and 1890 laws at different silver prices →
+          </a>
+        )}
+        {[1964, 1965, 1968].includes(year.year) && (
+          <a className="mt-4 block text-gold" href="/history/silver#silver-certificates">
+            When did a silver certificate stop buying silver at the Treasury? →
+          </a>
+        )}
         {year.paragraphs.map((paragraph) => (
           <p key={paragraph.slice(0, 48)} className="mt-4 text-lg leading-relaxed text-fg/90">
             {paragraph}
           </p>
         ))}
+        {world && (
+          <a
+            href={worldPath(world)}
+            className="my-6 block border-l-2 border-gold pl-4 text-gold hover:underline"
+          >
+            Elsewhere in {year.year} · {world.title} →
+          </a>
+        )}
+        {law && (
+          <a href={law.source} className="mt-5 block text-sm text-gold">
+            Original statute · {law.title} (PDF) ↗
+          </a>
+        )}
+        {year.year === 1934 && (
+          <a
+            href="https://www.presidency.ucsb.edu/documents/white-house-statement-proclamation-2072"
+            className="mt-5 block text-sm text-gold"
+          >
+            White House statement on Proclamation 2072 ↗
+          </a>
+        )}
+        {year.year === 1896 && <FreeSilver />}
+        {year.year === 1934 && <SilverPurchase />}
         {entry && (
           <aside className="mt-6 border-y border-line py-5 text-sm">
             {year.year >= 1812 && (
@@ -142,6 +219,7 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
           </p>
         ) : null}
       </div>
+      <SilverNav path={"/history/" + year.year} />
       <nav className="mt-12 flex flex-wrap gap-4 text-sm" aria-label="Other years">
         {prev ? (
           <Link

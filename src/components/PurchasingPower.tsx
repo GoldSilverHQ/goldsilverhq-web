@@ -1,3 +1,6 @@
+import { HistoryChart } from "./HistoryChart";
+import { ShareResult } from "./ShareResult";
+import { readPositive } from "@/lib/dashboard/history-charts";
 import { useEffect, useState } from "react";
 import {
   annualCpi,
@@ -83,6 +86,8 @@ export function PurchasingPower() {
   useEffect(() => {
     const year = Number(new URLSearchParams(location.search).get("from"));
     const end = Number(new URLSearchParams(location.search).get("to"));
+    const value = readPositive(new URLSearchParams(location.search), "amount");
+    if (value && /^\d+(?:\.\d{1,2})?$/.test(value)) setRaw(value);
     if (indexAt(year)) setFrom(year);
     if (indexAt(end)) setTo(end);
   }, []);
@@ -92,112 +97,127 @@ export function PurchasingPower() {
     "mt-2 block w-full min-w-0 rounded-lg border border-line bg-bg p-3 text-base tabular-nums text-fg focus:border-gold";
   const options = annualCpi.map((_, i) => <option key={i}>{lastYear - i}</option>);
   return (
-    <section
-      id="calculator"
-      aria-labelledby="calcTitle"
-      className="my-7 max-w-3xl scroll-mt-24 rounded-xl border border-line bg-surface p-5 sm:p-8"
-    >
-      <div className="flex flex-wrap justify-between gap-2 text-xs font-semibold tracking-widest text-gold uppercase">
-        <span>US dollar</span>
-        <span>
-          {firstYear} – {lastYear}
-        </span>
-      </div>
-      <h2 className="mt-3 text-2xl sm:text-3xl" id="calcTitle">
-        Purchasing power calculator
-      </h2>
-      <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-end gap-3 text-sm text-muted sm:grid-cols-[1.4fr_1fr_auto_1fr]">
-        <label className="col-span-3 min-w-0 sm:col-span-1">
-          Amount (USD)
-          <input
-            className={field}
-            inputMode="decimal"
-            maxLength={14}
-            value={raw}
-            onChange={(e) => setRaw(e.target.value)}
-          />
-        </label>
-        <label className="min-w-0">
-          From
-          <select className={field} value={from} onChange={(e) => setFrom(+e.target.value)}>
-            {options}
-          </select>
-        </label>
-        <button
-          type="button"
-          aria-label="Swap years"
-          title="Swap years"
-          onClick={() => {
-            setFrom(to);
-            setTo(from);
-          }}
-          className="size-11 cursor-pointer text-xl text-gold"
-        >
-          ⇄
-        </button>
-        <label className="min-w-0">
-          To
-          <select className={field} value={to} onChange={(e) => setTo(+e.target.value)}>
-            {options}
-          </select>
-        </label>
-      </div>
-      <div className="my-5 flex flex-wrap items-center gap-2 text-sm">
-        <span className="text-muted">Start in</span>
-        {[1913, 1933, 1971, 2000].map((y) => (
+    <>
+      <section
+        id="calculator"
+        aria-labelledby="calcTitle"
+        className="my-7 max-w-3xl scroll-mt-24 rounded-xl border border-line bg-surface p-5 sm:p-8"
+      >
+        <div className="flex flex-wrap justify-between gap-2 text-xs font-semibold tracking-widest text-gold uppercase">
+          <span>US dollar</span>
+          <span>
+            {firstYear} – {lastYear}
+          </span>
+        </div>
+        <h2 className="mt-3 text-2xl sm:text-3xl" id="calcTitle">
+          Purchasing power calculator
+        </h2>
+        <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-end gap-3 text-sm text-muted sm:grid-cols-[1.4fr_1fr_auto_1fr]">
+          <label className="col-span-3 min-w-0 sm:col-span-1">
+            Amount (USD)
+            <input
+              className={field}
+              inputMode="decimal"
+              maxLength={14}
+              value={raw}
+              onChange={(e) => setRaw(e.target.value)}
+            />
+          </label>
+          <label className="min-w-0">
+            From
+            <select className={field} value={from} onChange={(e) => setFrom(+e.target.value)}>
+              {options}
+            </select>
+          </label>
           <button
             type="button"
-            key={y}
-            className="cursor-pointer rounded-full border border-line px-3 py-2 hover:text-gold aria-pressed:border-gold aria-pressed:text-gold"
-            aria-pressed={from === y}
-            onClick={() => setFrom(y)}
+            aria-label="Swap years"
+            title="Swap years"
+            onClick={() => {
+              setFrom(to);
+              setTo(from);
+            }}
+            className="size-11 cursor-pointer text-xl text-gold"
           >
-            {y}
+            ⇄
           </button>
-        ))}
-      </div>
-      <div className="border-t border-line pt-5" aria-live="polite">
-        {result ? (
-          <>
-            <p className="text-sm text-muted">
-              Estimated cost in {to} of a {money(amount)} basket in {from}
-            </p>
-            <p className="my-2 break-all text-3xl tracking-tight text-gold-soft tabular-nums sm:text-5xl">
-              {result.value < 0.005 ? "Under $0.01" : money(result.value)}
-            </p>
-            <div className="mt-5 grid grid-cols-2 gap-3 text-sm text-muted">
-              <p>
-                Consumer prices
-                <span className="block text-xl text-fg">{change(result.priceChange)}</span>
+          <label className="min-w-0">
+            To
+            <select className={field} value={to} onChange={(e) => setTo(+e.target.value)}>
+              {options}
+            </select>
+          </label>
+        </div>
+        <div className="my-5 flex flex-wrap items-center gap-2 text-sm">
+          <span className="text-muted">Start in</span>
+          {[1913, 1933, 1971, 2000].map((y) => (
+            <button
+              type="button"
+              key={y}
+              className="cursor-pointer rounded-full border border-line px-3 py-2 hover:text-gold aria-pressed:border-gold aria-pressed:text-gold"
+              aria-pressed={from === y}
+              onClick={() => setFrom(y)}
+            >
+              {y}
+            </button>
+          ))}
+        </div>
+        <div className="border-t border-line pt-5" aria-live="polite">
+          {result ? (
+            <>
+              <p className="text-sm text-muted">
+                Estimated cost in {to} of a {money(amount)} basket in {from}
               </p>
-              <p>
-                Purchasing power of $1
-                <span className="block text-xl text-fg">{change(result.powerChange)}</span>
+              <p className="my-2 break-all text-3xl tracking-tight text-gold-soft tabular-nums sm:text-5xl">
+                {result.value < 0.005 ? "Under $0.01" : money(result.value)}
               </p>
-            </div>
-          </>
-        ) : (
-          <p>Enter a positive dollar amount with up to two decimals and no thousands separators.</p>
-        )}
-      </div>
-      {result && <PriceChart from={from} to={to} amount={amount} />}
-      <details className="mt-5 border-t border-line pt-4 text-sm leading-relaxed text-muted">
-        <summary className="cursor-pointer text-gold">How the calculation works</summary>
-        <p className="my-3">
-          Multiply the amount by the destination CPI ({indexAt(to).toFixed(1)}) and divide by the
-          starting CPI ({indexAt(from).toFixed(1)}). Buying power moves inversely. When prices
-          double, a dollar buys half as much.
+              <div className="mt-5 grid grid-cols-2 gap-3 text-sm text-muted">
+                <p>
+                  Consumer prices
+                  <span className="block text-xl text-fg">{change(result.priceChange)}</span>
+                </p>
+                <p>
+                  Purchasing power of $1
+                  <span className="block text-xl text-fg">{change(result.powerChange)}</span>
+                </p>
+              </div>
+            </>
+          ) : (
+            <p>
+              Enter a positive dollar amount with up to two decimals and no thousands separators.
+            </p>
+          )}
+        </div>
+        {result && <PriceChart from={from} to={to} amount={amount} />}
+        <details className="mt-5 border-t border-line pt-4 text-sm leading-relaxed text-muted">
+          <summary className="cursor-pointer text-gold">How the calculation works</summary>
+          <p className="my-3">
+            Multiply the amount by the destination CPI ({indexAt(to).toFixed(1)}) and divide by the
+            starting CPI ({indexAt(from).toFixed(1)}). Buying power moves inversely. When prices
+            double, a dollar buys half as much.
+          </p>
+          Annual averages describe US urban consumers. Your own spending can differ. The index
+          values are rounded to one decimal, so results are approximate. The chart scales to the
+          selected period.
+        </details>
+        <p className="mt-4 text-xs text-muted">
+          Annual CPI-U ·{" "}
+          <a className="underline" href={cpiSource}>
+            Federal Reserve Bank of Minneapolis ↗
+          </a>
         </p>
-        Annual averages describe US urban consumers. Your own spending can differ. The index values
-        are rounded to one decimal, so results are approximate. The chart scales to the selected
-        period.
-      </details>
-      <p className="mt-4 text-xs text-muted">
-        Annual CPI-U ·{" "}
-        <a className="underline" href={cpiSource}>
-          Federal Reserve Bank of Minneapolis ↗
+        {result && (
+          <ShareResult
+            path="/sound-money/inflation-purchasing-power"
+            params={{ from, to, amount: raw.trim() }}
+            text={`A US dollar’s purchasing power changed by ${change(result.powerChange)} from ${from} to ${to} (CPI-U). What happened to your dollars?`}
+          />
+        )}
+        <a className="mt-4 block text-sm text-gold" href="#dollar-history">
+          See the dollar’s purchasing power since 1913 ↓
         </a>
-      </p>
-    </section>
+      </section>
+      <HistoryChart type="dollar" />
+    </>
   );
 }

@@ -90,9 +90,9 @@ type Guide = {
 };
 export const guides: Record<string, Guide> = {
   [nixon]: {
-    title: "1971: Nixon’s “temporary” end to dollar convertibility",
+    title: "Nixon Shock Explained: Why the Gold Window Closed in 1971",
     answer:
-      "On August 15, 1971, Nixon broke the US promise to let foreign monetary authorities redeem dollars for gold at $35 an ounce. He called the suspension temporary. The window never reopened.",
+      "Foreign dollar claims had outgrown America’s gold at $35 an ounce. On August 15, 1971, Nixon shut the gold window. He called it temporary. It never reopened.",
     question: "Who got to change the terms?",
     detail:
       "A foreign central bank could accumulate dollars for years. Washington could shut the gold window in a single evening. By 1971, overseas dollar claims far exceeded the gold the US held at the promised price. When the two came into conflict, Washington kept the gold.",
@@ -100,6 +100,7 @@ export const guides: Record<string, Guide> = {
     url: "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
     next: [
       [france, "Why France wanted gold"],
+      ["/history/silver#silver-certificates", "The silver window closed in 1968"],
       ["/history/1971", "The events of 1971"],
     ],
   },
@@ -134,10 +135,10 @@ export const guides: Record<string, Guide> = {
   [france]: {
     title: "Why France exchanged US dollars for gold in 1965",
     answer:
-      "Washington could issue dollars. It had to part with real gold when France cashed them in. In 1965, Paris put the US promise of $35 an ounce to the test.",
+      "France wanted fewer dollars in its reserves. In March 1965, the US Treasury outlined $232 million in gold sales to Paris. Washington had to deliver metal.",
     question: "How much gold was Washington prepared to hand over?",
     detail:
-      "A US memorandum dated March 17, 1965, describes $232 million in planned gold sales to France. At $35 an ounce that represents about 6.63 million fine troy ounces, before fees.",
+      "The March 17 memo separates two planned sales. The first $150 million completed an earlier reduction in dollar balances. Another $82 million covered France’s February payments surplus. At $35 an ounce, the combined amount works out to about 6.63 million fine troy ounces before fees.",
     source: "US State Department · 1965 memorandum on gold purchases",
     url: "https://history.state.gov/historicaldocuments/frus1964-68v08/d53",
     next: [
@@ -146,9 +147,9 @@ export const guides: Record<string, Guide> = {
     ],
   },
   [newton]: {
-    title: "Newton’s guinea and England’s silver drain in 1717",
+    title: "Newton’s 1717 Report: Why the Guinea Fell to 21 Shillings",
     answer:
-      "England valued gold more highly against silver than other markets did. Traders could profit by bringing in gold and exporting full-weight silver coins. Newton urged a lower value for the guinea.",
+      "A full-weight silver coin fetched more abroad than at home. In 1717 Isaac Newton urged a cut in the guinea’s value. Sixpence came off gold. Silver kept leaving.",
     question: "How large was the cut?",
     detail:
       "The guinea went from 21 shillings and sixpence to 21 shillings. Sixpence was half a shilling, so the change was about 2.33% of the old value. Silver still fetched more abroad.",

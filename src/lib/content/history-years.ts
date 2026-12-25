@@ -467,12 +467,12 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
       credit: "Public domain.",
     },
     {
-      title: "Gold Reserve Act",
+      title: "The Gold Reserve Act and the $35 ounce",
       summary:
-        "30 January: title to monetary gold vests in the United States. The official price becomes $35.",
+        "The Gold Reserve Act put monetary gold in Treasury hands. The Silver Purchase Act gave Roosevelt power to compel delivery of silver. Who was exempt?",
       paragraphs: [
         "The Gold Reserve Act of 30 January 1934 vested title to monetary gold in the United States. Federal Reserve Banks transferred their gold to the Treasury and received gold certificates. The Treasury was forbidden to redeem currency in gold for the public.",
-        "The official dollar price was set at $35 an ounce, up from $20.67. That was a statute, not a market print. The recall order itself is 1933.",
+        "The following day, Proclamation 2072 cut the gold weight of a dollar to about 59% of its old weight. The new official price worked out to $35 per fine troy ounce, up from about $20.67. The previous year’s surrender order had already put much of the metal beyond the reach of private holders.",
       ],
       more: { href: "/history/20th-century/1933-gold-recall", title: "1933 U.S. gold recall" },
     },

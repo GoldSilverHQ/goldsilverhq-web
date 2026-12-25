@@ -60,10 +60,15 @@ export function HomeFront() {
             in {lastYear} ↗
           </span>
         </a>
-        <a href="/markets/gold-price-history" className="py-4 hover:text-gold sm:px-6">
-          <span className="block text-xs text-muted">Gold vs. inflation · 1960–2025</span>
-          <span className="mt-1 block">Did gold keep its purchasing power? →</span>
-        </a>
+        <div className="py-4 sm:px-6">
+          <span className="block text-xs text-muted">Purchasing power · 1960–2025</span>
+          <a className="mt-1 block hover:text-gold" href="/markets/silver-price-history">
+            Silver vs. inflation →
+          </a>
+          <a className="block hover:text-gold" href="/markets/gold-price-history">
+            Gold vs. inflation →
+          </a>
+        </div>
         <a href="/markets/gold-silver-ratio#calculator" className="py-4 hover:text-gold sm:px-6">
           <span className="block text-xs text-muted">Gold–silver ratio calculator</span>
           <span className="mt-1 block">How much silver for an ounce of gold? →</span>

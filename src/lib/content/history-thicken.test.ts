@@ -357,7 +357,7 @@ describe("silver cluster thicken Wave C (no new URLs)", () => {
     const mapSrc = readFileSync(new URL("./map.ts", import.meta.url), "utf8");
     assert.match(mapSrc, /silverHubBody/);
     assert.match(mapSrc, /sections:\s*silverHubBody/);
-    assert.match(mapSrc, /titleTag:\s*"Silver in History: Potosí to 1980 and Industry"/);
+    assert.match(mapSrc, /titleTag:\s*"Silver as Money: Coins, Purchase Acts and Certificates"/);
     assert.match(mapSrc, /titleTag:\s*"Piece of Eight: The Spanish Dollar as Global Silver"/);
     assert.match(mapSrc, /titleTag:\s*"Silver Thursday 1980: Hunt Squeeze and the Break"/);
     assert.match(mapSrc, /titleTag:\s*"Bimetallism: Mint Ratio vs Market Ratio"/);

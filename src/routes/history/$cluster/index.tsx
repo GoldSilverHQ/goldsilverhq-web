@@ -1,3 +1,5 @@
+import { SilverPillar } from "@/components/SilverPillar";
+import { silverArticles, silverPath } from "@/lib/content/silver-trail";
 import { priceStories } from "@/lib/content/price-stories";
 import { archiveNotes } from "@/lib/content/archive-notes";
 import { legacyYears } from "@/lib/content/legacy-years";
@@ -41,12 +43,37 @@ export const Route = createFileRoute("/history/$cluster/")({
       loaderData?.cluster?.seo?.titleTag ?? loaderData?.cluster?.title ?? "History",
     );
     const description = loaderData?.cluster?.summary ?? "";
+    const silver = params.cluster === "silver";
     return {
       links: [{ rel: "canonical", href: CANONICAL_ORIGIN + "/history/" + params.cluster }],
+      scripts: silver
+        ? [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                name: "The rise and fall of silver as money",
+                description,
+                url: CANONICAL_ORIGIN + silverPath,
+                mainEntity: {
+                  "@type": "ItemList",
+                  itemListElement: silverArticles.map((a, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    name: a.title,
+                    url: CANONICAL_ORIGIN + a.path,
+                  })),
+                },
+              }).replace(/</g, "\\u003c"),
+            },
+          ]
+        : [],
       meta: pageShareMeta({
         title,
         description,
         path: `/history/${params.cluster}`,
+        imagePath: silver ? "/og/cards/history-silver-potosi.jpg" : undefined,
       }),
     };
   },
@@ -63,6 +90,12 @@ function ClusterOrYearPage() {
     );
   }
   const cluster = data.cluster;
+  if (cluster.slug === "silver")
+    return (
+      <SiteShell>
+        <SilverPillar />
+      </SiteShell>
+    );
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-12">

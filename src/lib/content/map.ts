@@ -808,8 +808,8 @@ export const historyClusters: Cluster[] = [
   },
   {
     slug: "silver",
-    title: "Silver in history",
-    summary: "Potosí, the piece of eight, bimetallism, 1980, and silver’s dual monetary and industrial role.",
+    title: "The history of silver as money",
+    summary: "How did silver go from global currency to a metal Americans could no longer claim for a dollar? Follow the coins, the purchase laws and the redemption deadlines.",
     sections: silverHubBody,
     related: [
       { title: "Sound Money History", href: "/history" },
@@ -819,7 +819,7 @@ export const historyClusters: Cluster[] = [
       { title: "Potosí", href: "/history/silver/potosi" },
     ],
     seo: {
-      titleTag: "Silver in History: Potosí to 1980 and Industry",
+      titleTag: "Silver as Money: Coins, Purchase Acts and Certificates",
     },
     episodes: [
       {

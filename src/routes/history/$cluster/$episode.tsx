@@ -1,3 +1,5 @@
+import { worldStories, worldPath } from "@/lib/content/silver-world";
+import { SilverWorld } from "@/components/SilverWorld";
 import { StoryLayout } from "@/components/StoryLayout";
 import { getBody } from "@/lib/content/bodies";
 import { createFileRoute, notFound } from "@tanstack/react-router";
@@ -11,13 +13,27 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 
 export const Route = createFileRoute("/history/$cluster/$episode")({
   loader: ({ params }) => {
+    const world =
+      params.cluster === "silver" ? worldStories.find((w) => w.slug === params.episode) : undefined;
+    if (world) return { kind: "world" as const, world };
     const cluster = getCluster(params.cluster);
     const episode = getEpisode(params.cluster, params.episode);
     if (!cluster || !episode) throw notFound();
     const path = `/history/${params.cluster}/${params.episode}`;
-    return { cluster, episode, path, hero: articleHeroForPath(path) };
+    return { kind: "standard" as const, cluster, episode, path, hero: articleHeroForPath(path) };
   },
   head: ({ loaderData, params }) => {
+    if (loaderData?.kind === "world") {
+      const w = loaderData.world;
+      const path = worldPath(w),
+        title = seoTitle(w.title),
+        description = w.summary;
+      const imagePath = "/og/cards/history-silver.jpg";
+      return {
+        ...readingHead(path, title, description, imagePath),
+        meta: pageShareMeta({ title, description, path, imagePath }),
+      };
+    }
     const title = seoTitle(
       loaderData?.episode?.seo?.titleTag ?? loaderData?.episode?.title ?? "History",
     );
@@ -38,7 +54,14 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
 });
 
 function EpisodePage() {
-  const { cluster, episode, hero, path } = Route.useLoaderData();
+  const data = Route.useLoaderData();
+  if (data.kind === "world")
+    return (
+      <SiteShell>
+        <SilverWorld story={data.world} />
+      </SiteShell>
+    );
+  const { cluster, episode, hero, path } = data;
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-12">
@@ -58,6 +81,42 @@ function EpisodePage() {
             hero={hero}
           />
 
+          {episode.slug === "bretton-woods-nixon-1971" && (
+            <section className="mt-7 max-w-prose rounded-xl border border-line bg-surface p-5">
+              <h2 className="font-display text-2xl">Did the US leave gold in 1933 or 1971?</h2>
+              <p className="my-3 leading-relaxed">
+                Ask who was holding the dollar. An American saver and a foreign central bank lost
+                the right to demand gold almost four decades apart.
+              </p>
+              <a
+                className="block border-t border-line py-3 text-gold"
+                href="/history/20th-century/1933-gold-recall"
+              >
+                1933–34 · The domestic break with gold →
+              </a>
+              <a
+                className="block border-t border-line py-3 text-gold"
+                href="/blog/france-traded-dollars-for-gold"
+              >
+                1965 · France still demanded gold for dollars →
+              </a>
+              <p className="border-t border-line py-3 leading-relaxed">
+                In 1971 Washington cut off foreign monetary authorities too. A government that could
+                issue dollars had finally removed the obligation to part with gold.
+              </p>
+              <a
+                className="text-sm text-gold"
+                href="/sound-money/inflation-purchasing-power?from=1971&to=2025#calculator"
+              >
+                What happened to the dollar’s purchasing power? →
+              </a>
+            </section>
+          )}
+          {["crime-of-1873", "bimetallism"].includes(episode.slug) && (
+            <a className="mt-6 block text-gold" href="/history/silver#silver-laws">
+              Compare Bland–Allison and Sherman with a silver price slider →
+            </a>
+          )}
           <div className="mt-10">
             <EpisodeBody episode={episode} clusterSlug={cluster.slug} />
           </div>

@@ -69,23 +69,108 @@ export const prices = new Map<number, number>([
   [2024, 2388],
   [2025, 3442],
 ]);
-export function goldHistory(from: number, to: number, oz: number) {
-  const start = prices.get(from),
-    end = prices.get(to);
-  if (!start || !end || from >= to || !Number.isFinite(oz) || oz <= 0 || oz > 1000000) return null;
+// Same annual Pink Sheet as gold, nominal USD per troy ounce, one decimal.
+export const silverPrices = new Map<number, number>([
+  [1960, 0.9],
+  [1961, 0.9],
+  [1962, 1.1],
+  [1963, 1.3],
+  [1964, 1.3],
+  [1965, 1.3],
+  [1966, 1.3],
+  [1967, 1.5],
+  [1968, 2.1],
+  [1969, 1.8],
+  [1970, 1.8],
+  [1971, 1.5],
+  [1972, 1.7],
+  [1973, 2.6],
+  [1974, 4.7],
+  [1975, 4.4],
+  [1976, 4.4],
+  [1977, 4.6],
+  [1978, 5.4],
+  [1979, 11.1],
+  [1980, 20.8],
+  [1981, 10.5],
+  [1982, 7.9],
+  [1983, 11.4],
+  [1984, 8.1],
+  [1985, 6.1],
+  [1986, 5.4],
+  [1987, 7],
+  [1988, 6.5],
+  [1989, 5.5],
+  [1990, 4.8],
+  [1991, 4.1],
+  [1992, 3.9],
+  [1993, 4.3],
+  [1994, 5.3],
+  [1995, 5.2],
+  [1996, 5.2],
+  [1997, 4.9],
+  [1998, 5.6],
+  [1999, 5.2],
+  [2000, 5],
+  [2001, 4.4],
+  [2002, 4.6],
+  [2003, 4.9],
+  [2004, 6.7],
+  [2005, 7.3],
+  [2006, 11.6],
+  [2007, 13.4],
+  [2008, 15],
+  [2009, 14.6],
+  [2010, 20.2],
+  [2011, 35.2],
+  [2012, 31.1],
+  [2013, 23.8],
+  [2014, 19.1],
+  [2015, 15.7],
+  [2016, 17.1],
+  [2017, 17.1],
+  [2018, 15.7],
+  [2019, 16.2],
+  [2020, 20.5],
+  [2021, 25.2],
+  [2022, 21.8],
+  [2023, 23.4],
+  [2024, 28.3],
+  [2025, 39.8],
+]);
+export type Metal = "gold" | "silver";
+export function metalHistory(from: number, to: number, oz: number, metal: Metal) {
+  const g = prices.get(from),
+    s = silverPrices.get(from);
+  if (
+    !g ||
+    !s ||
+    !prices.has(to) ||
+    !silverPrices.has(to) ||
+    from >= to ||
+    !Number.isFinite(oz) ||
+    oz <= 0 ||
+    oz > 1000000
+  )
+    return null;
+  const initial = oz * (metal === "gold" ? g : s);
   const series = Array.from({ length: to - from + 1 }, (_, i) => {
     const year = from + i;
     return {
       year,
-      gold: prices.get(year)! * oz,
-      basket: start * oz * (indexAt(year) / indexAt(from)),
+      gold: initial * (prices.get(year)! / g),
+      silver: initial * (silverPrices.get(year)! / s),
+      basket: initial * (indexAt(year) / indexAt(from)),
     };
   });
   const last = series.at(-1)!;
   return {
     series,
-    nominal: (end / start - 1) * 100,
-    real: (last.gold / last.basket - 1) * 100,
+    nominal: (last[metal] / initial - 1) * 100,
+    real: (last[metal] / last.basket - 1) * 100,
     last,
   };
+}
+export function goldHistory(from: number, to: number, oz: number) {
+  return metalHistory(from, to, oz, "gold");
 }

@@ -30,6 +30,7 @@ import { Route as HistoryYearRouteImport } from './routes/history/year'
 import { Route as MarketsIndexRouteImport } from './routes/markets/index'
 import { Route as MarketsSlugRouteImport } from './routes/markets/$slug'
 import { Route as MarketsGoldPriceHistoryRouteImport } from './routes/markets/gold-price-history'
+import { Route as MarketsSilverPriceHistoryRouteImport } from './routes/markets/silver-price-history'
 import { Route as SoundMoneyIndexRouteImport } from './routes/sound-money/index'
 import { Route as SoundMoneySlugRouteImport } from './routes/sound-money/$slug'
 import { Route as HistoryClusterIndexRouteImport } from './routes/history/$cluster/index'
@@ -143,6 +144,12 @@ const MarketsGoldPriceHistoryRoute = MarketsGoldPriceHistoryRouteImport.update({
   path: '/markets/gold-price-history',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MarketsSilverPriceHistoryRoute =
+  MarketsSilverPriceHistoryRouteImport.update({
+    id: '/markets/silver-price-history',
+    path: '/markets/silver-price-history',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SoundMoneyIndexRoute = SoundMoneyIndexRouteImport.update({
   id: '/sound-money/',
   path: '/sound-money/',
@@ -192,6 +199,7 @@ export interface FileRoutesByFullPath {
   '/history/year': typeof HistoryYearRoute
   '/markets/$slug': typeof MarketsSlugRoute
   '/markets/gold-price-history': typeof MarketsGoldPriceHistoryRoute
+  '/markets/silver-price-history': typeof MarketsSilverPriceHistoryRoute
   '/sound-money/$slug': typeof SoundMoneySlugRoute
   '/blog/': typeof BlogIndexRoute
   '/gold-silver/': typeof GoldSilverIndexRoute
@@ -221,6 +229,7 @@ export interface FileRoutesByTo {
   '/history/year': typeof HistoryYearRoute
   '/markets/$slug': typeof MarketsSlugRoute
   '/markets/gold-price-history': typeof MarketsGoldPriceHistoryRoute
+  '/markets/silver-price-history': typeof MarketsSilverPriceHistoryRoute
   '/sound-money/$slug': typeof SoundMoneySlugRoute
   '/blog': typeof BlogIndexRoute
   '/gold-silver': typeof GoldSilverIndexRoute
@@ -251,6 +260,7 @@ export interface FileRoutesById {
   '/history/year': typeof HistoryYearRoute
   '/markets/$slug': typeof MarketsSlugRoute
   '/markets/gold-price-history': typeof MarketsGoldPriceHistoryRoute
+  '/markets/silver-price-history': typeof MarketsSilverPriceHistoryRoute
   '/sound-money/$slug': typeof SoundMoneySlugRoute
   '/blog/': typeof BlogIndexRoute
   '/gold-silver/': typeof GoldSilverIndexRoute
@@ -282,6 +292,7 @@ export interface FileRouteTypes {
     | '/history/year'
     | '/markets/$slug'
     | '/markets/gold-price-history'
+    | '/markets/silver-price-history'
     | '/sound-money/$slug'
     | '/blog/'
     | '/gold-silver/'
@@ -311,6 +322,7 @@ export interface FileRouteTypes {
     | '/history/year'
     | '/markets/$slug'
     | '/markets/gold-price-history'
+    | '/markets/silver-price-history'
     | '/sound-money/$slug'
     | '/blog'
     | '/gold-silver'
@@ -340,6 +352,7 @@ export interface FileRouteTypes {
     | '/history/year'
     | '/markets/$slug'
     | '/markets/gold-price-history'
+    | '/markets/silver-price-history'
     | '/sound-money/$slug'
     | '/blog/'
     | '/gold-silver/'
@@ -370,6 +383,7 @@ export interface RootRouteChildren {
   HistoryYearRoute: typeof HistoryYearRoute
   MarketsSlugRoute: typeof MarketsSlugRoute
   MarketsGoldPriceHistoryRoute: typeof MarketsGoldPriceHistoryRoute
+  MarketsSilverPriceHistoryRoute: typeof MarketsSilverPriceHistoryRoute
   SoundMoneySlugRoute: typeof SoundMoneySlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   GoldSilverIndexRoute: typeof GoldSilverIndexRoute
@@ -531,6 +545,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MarketsGoldPriceHistoryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/markets/silver-price-history': {
+      id: '/markets/silver-price-history'
+      path: '/markets/silver-price-history'
+      fullPath: '/markets/silver-price-history'
+      preLoaderRoute: typeof MarketsSilverPriceHistoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sound-money/': {
       id: '/sound-money/'
       path: '/sound-money'
@@ -594,6 +615,7 @@ const rootRouteChildren: RootRouteChildren = {
   HistoryYearRoute: HistoryYearRoute,
   MarketsSlugRoute: MarketsSlugRoute,
   MarketsGoldPriceHistoryRoute: MarketsGoldPriceHistoryRoute,
+  MarketsSilverPriceHistoryRoute: MarketsSilverPriceHistoryRoute,
   SoundMoneySlugRoute: SoundMoneySlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   GoldSilverIndexRoute: GoldSilverIndexRoute,

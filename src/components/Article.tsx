@@ -81,9 +81,11 @@ function figurePlacementIndex(
 
 export function ArticleSections({
   sections,
+  startIndex = 0,
   face = "display",
 }: {
   sections: Section[];
+  startIndex?: number;
   face?: ArticleFace;
 }) {
   const nums = face === "sans" ? "tabular-nums" : "";
@@ -100,7 +102,7 @@ export function ArticleSections({
 
         return (
           <section
-            id={"part-"+(i+1)}
+            id={"part-"+(startIndex+i+1)}
             key={block.heading || i}
             className={`mb-10 scroll-mt-24${block.figure?.layout?.startsWith("float-") ? " after:clear-both after:table after:content-['']" : ""}`}
           >

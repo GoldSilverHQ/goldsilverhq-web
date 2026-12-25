@@ -22,3 +22,15 @@ test("reject invalid comparison periods or weights", () => {
   ])
     assert.equal(goldHistory(a, b, c), null);
 });
+import { metalHistory, silverPrices } from "./gold-history.ts";
+test("compare metals at equal initial dollar value with matching annual observations", () => {
+  assert.deepEqual([...silverPrices.keys()], [...prices.keys()]);
+  const a = metalHistory(1980, 2025, 10, "silver")!;
+  assert.equal(a.series[0].gold, 208);
+  assert.equal(a.series[0].silver, 208);
+  assert.ok(Math.abs(a.last.silver - 398) < 1e-8);
+  assert.ok(Math.abs(a.last.gold - (208 * 3442) / 608) < 1e-8);
+  assert.ok(Math.abs(a.real - (((39.8 / 20.8) * 82.4) / 321.9 - 1) * 100) < 1e-8);
+  assert.ok(metalHistory(2000, 2025, 1, "silver")!.real > 0);
+  assert.ok(a.series.every((r) => [r.gold, r.silver, r.basket].every(Number.isFinite)));
+});

@@ -8,9 +8,9 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 export const Route = createFileRoute("/markets/")({
   head: () => ({
     meta: pageShareMeta({
-      title: seoTitle(marketsHub.titleTag),
+      title: seoTitle("Gold & Silver Prices, Inflation Calculators and Reserves"),
       description:
-        "Why the U.S. still books gold at $42.22, how central banks report gold reserves, what the gold–silver ratio measures, and which countries buy and use the most silver.",
+        "Compare gold and silver with US inflation since 1960. Check the gold–silver ratio and see why the US Treasury still values gold at $42.22 an ounce.",
       path: "/markets",
     }),
   }),
@@ -30,6 +30,13 @@ function MarketsHub() {
         >
           <span className="block text-xs text-gold">Calculator · 1960–2025</span>Compare gold prices
           with US inflation →
+        </a>
+        <a
+          className="mt-3 block rounded-xl border border-line bg-surface p-5 hover:border-gold"
+          href="/markets/silver-price-history"
+        >
+          <span className="block text-xs text-gold">Silver calculator · 1960–2025</span>Silver
+          nearly doubled in dollars from 1980 to 2025. What happened to its buying power? →
         </a>
         <div className="mt-8">
           <ArticleSections sections={marketsHubBody} face="sans" />

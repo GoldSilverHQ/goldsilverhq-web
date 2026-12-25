@@ -1,3 +1,4 @@
+import { worldStories, worldPath } from "../content/silver-world.ts";
 import {
   CANONICAL_ORIGIN,
   DEFAULT_OG_IMAGE_PATH,
@@ -27,7 +28,13 @@ export const ROBOTS_TXT = [
 ].join("\n");
 
 export function sitemapXml(
-  paths: readonly string[] = ["/", "/markets/gold-price-history", ...PHASE1_SITEMAP_PATHS],
+  paths: readonly string[] = [
+    "/",
+    "/markets/gold-price-history",
+    "/markets/silver-price-history",
+    ...worldStories.map(worldPath),
+    ...PHASE1_SITEMAP_PATHS,
+  ],
 ): string {
   const urls = paths
     .map((path) => `  <url>\n    <loc>${CANONICAL_ORIGIN}${path}</loc>\n  </url>`)

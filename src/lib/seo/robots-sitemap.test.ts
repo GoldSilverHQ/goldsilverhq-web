@@ -1,3 +1,4 @@
+import { worldStories, worldPath } from "../content/silver-world.ts";
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -120,11 +121,15 @@ describe("phase-1 robots and sitemap", () => {
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     assert.deepEqual(
       locs,
-      ["/", "/markets/gold-price-history", ...PHASE1_SITEMAP_PATHS].map(
-        (path) => `${CANONICAL_ORIGIN}${path}`,
-      ),
+      [
+        "/",
+        "/markets/gold-price-history",
+        "/markets/silver-price-history",
+        ...worldStories.map(worldPath),
+        ...PHASE1_SITEMAP_PATHS,
+      ].map((path) => `${CANONICAL_ORIGIN}${path}`),
     );
-    assert.equal(locs.length, 299);
+    assert.equal(locs.length, 305);
     assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
     assert.match(xml, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
     assert.deepEqual(

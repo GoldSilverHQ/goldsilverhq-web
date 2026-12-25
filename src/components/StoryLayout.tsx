@@ -1,3 +1,4 @@
+import { SilverNav } from "@/components/SilverNav";
 import type { ReactNode } from "react";
 import type { Section } from "@/lib/content/bodies";
 import { ReadingGuide } from "./ReadingGuide";
@@ -46,6 +47,7 @@ export function StoryLayout({
           </details>
         )}
         {children}
+        <SilverNav path={path} />
         <a href="#story" className="mt-7 inline-block text-sm text-gold hover:underline">
           ↑ Back to the article
         </a>

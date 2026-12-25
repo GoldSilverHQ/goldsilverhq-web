@@ -40,7 +40,7 @@ const MORE = {
 function fill(
   title: string,
   summary: string,
-  paragraphs: readonly [string, string],
+  paragraphs: readonly [string, string, ...string[]],
   image: HistoryYearFill["image"],
   master: string,
   more?: HistoryYearFill["more"],
@@ -582,11 +582,12 @@ const BANDS: readonly Band[] = [
     to: 1878,
     build: () =>
       fill(
-        "Bland–Allison",
-        "The Treasury must make limited silver purchases and coin them. This is not free coinage at 16 to 1.",
+        "The Bland–Allison Act and the return of the silver dollar",
+        "Congress brought back the standard silver dollar in 1878. It kept the decision over how much silver to monetize in Washington.",
         [
-          "The Bland–Allison Act of 1878 required the Treasury to purchase a fixed, limited amount of silver each month and to coin it into dollars. The standard silver dollar, dropped in 1873, was struck again under that duty.",
-          "Limited purchases are not free coinage at 16 to 1. Specie payments on greenbacks resume the next year, on 1 January 1879. The dollar is not yet defined as a gold unit in the 1900 statute.",
+          "The Bland–Allison Act directed the Treasury to spend between $2 million and $4 million a month on silver bullion at market prices and coin it into dollars. The dollar range mattered. A fixed appropriation bought more metal when silver fell.",
+          "At a hypothetical $1 per ounce, the minimum purchase was two million ounces. At 80 cents the same outlay bought two and a half million. Both purchases followed the same rule.",
+          "A mine owner still could not bring an unlimited quantity to the Mint and have it coined at the legal ratio. Congress had reopened the market for silver on the Treasury’s terms. In 1890 lawmakers changed the unit in which they set the monthly target.",
         ],
         {
           alt: "Morgan silver dollar of 1878, Carson City.",
@@ -618,11 +619,12 @@ const BANDS: readonly Band[] = [
     to: 1890,
     build: () =>
       fill(
-        "Sherman Silver Purchase Act",
-        "The Treasury must purchase more silver than under Bland–Allison. This is still not free coinage at 16 to 1.",
+        "The Sherman Silver Purchase Act of 1890",
+        "Congress switched from a dollar budget to a monthly target of 4.5 million ounces. The Treasury paid for the silver with new notes.",
         [
-          "The Sherman Silver Purchase Act of 1890 raised the Treasury’s silver purchases above the Bland–Allison amount. Notes issued to pay for that silver could be used to draw gold.",
-          "Holders who doubted the gold line could drain the Treasury’s gold. The Act is not free coinage at 16 to 1. The purchase duty is repealed in the panic year 1893.",
+          "The Sherman Act directed the Treasury to buy up to 4.5 million ounces of silver each month, depending on how much sellers offered within the statutory price ceiling. At a hypothetical 80 cents an ounce a full month cost $3.6 million. At $1 it cost $4.5 million.",
+          "The government paid with Treasury notes. What could the holder demand? Section 2 promised coin and gave the Treasury Secretary discretion to redeem in gold or silver. It also directed the government to maintain parity between the two metals at the legal ratio.",
+          "That left Washington defending the gold value of paper issued to acquire silver. When holders sought gold and the Treasury supplied it, the gold reserve fell. Congress repealed the purchase requirement in 1893.",
         ],
         {
           ...TREASURY_1890,
@@ -697,11 +699,11 @@ const BANDS: readonly Band[] = [
     to: 1896,
     build: () =>
       fill(
-        "Cross of gold",
-        "Bryan’s campaign attacks a gold-only dollar. The Republican ticket defends it. Bryan loses. This page is not a brief for either side.",
+        "Cross of Gold and the fight for free silver",
+        "William Jennings Bryan wanted the Mint open to silver at 16 to 1. What would that have meant for a farmer, a saver and a bullion owner?",
         [
-          "In 1896 William Jennings Bryan ran on free silver. The cross-of-gold speech attacked a gold-only standard. The Republican ticket defended the gold dollar. Bryan lost.",
-          "He did not invent the silver question. The standard silver dollar had been off the list since 1873, and the Sherman duty had been repealed in 1893. The statute that defines the dollar as gold is 1900. This page takes neither side.",
+          "William Jennings Bryan won the Democratic nomination after his Cross of Gold speech in Chicago. In November he lost the presidential election to William McKinley.",
+          "Congress had closed the Mint to free coinage of the standard silver dollar in 1873. It ended the Sherman purchase requirement in 1893. The Gold Standard Act would follow in 1900.",
         ],
         {
           alt: "Portrait of William Jennings Bryan, 1896.",
