@@ -38,3 +38,16 @@ test("period navigation reaches a different entry", () => {
     }
   }
 });
+import { priceStories } from "./price-stories.ts";
+import { indexAt } from "../dashboard/cpi.ts";
+test("each CPI story has a real comparison year and individual text", () => {
+  assert.equal(priceStories.size, 41);
+  for (const [year, p] of priceStories) {
+    assert.ok(p.base < year && indexAt(p.base) && indexAt(year));
+    assert.equal(archiveNotes.has(year), false);
+    assert.equal(getHistoryYear(String(year))?.title, p.title);
+    assert.equal(new Set(p.paragraphs).size, 2);
+  }
+  const modern = HISTORY_YEARS.filter((r) => r.year >= 1913);
+  assert.equal(new Set(modern.map((r) => r.paragraphs.join())).size, modern.length);
+});

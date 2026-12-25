@@ -1,3 +1,4 @@
+import { priceStories } from "@/lib/content/price-stories";
 import { archiveNotes } from "@/lib/content/archive-notes";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArticleSections, Breadcrumb, RelatedLinks, RichText } from "@/components/Article";
@@ -25,7 +26,10 @@ export const Route = createFileRoute("/history/$cluster/")({
           title: seoTitle(`${year.year}: ${year.title}`),
           description: year.summary,
           path: `/history/${year.year}`,
-          imagePath: archiveNotes.has(year.year) ? "/og.jpg" : year.image.ogSrc,
+          imagePath:
+            archiveNotes.has(year.year) || priceStories.has(year.year)
+              ? "/og.jpg"
+              : year.image.ogSrc,
         }),
       };
     }

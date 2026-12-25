@@ -1,3 +1,5 @@
+import { priceStories } from "@/lib/content/price-stories";
+import { calculatorPath, cpiSource } from "@/lib/dashboard/cpi";
 import { archiveNotes } from "@/lib/content/archive-notes";
 import { Link } from "@tanstack/react-router";
 import { ArticleHeroImage, Breadcrumb } from "@/components/Article";
@@ -6,6 +8,8 @@ import { sharedPeriod, adjacentHistoryYears, type HistoryYear } from "@/lib/cont
 export function HistoryYearPage({ year }: { year: HistoryYear }) {
   const period = sharedPeriod(year.year);
   const note = archiveNotes.get(year.year);
+  const price = priceStories.get(year.year);
+  const display = price ?? note;
   const { prev, next } = adjacentHistoryYears(year.year);
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
@@ -34,10 +38,24 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
         <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">{year.year}</p>
         <h1 className="mt-2 font-display text-4xl text-fg sm:text-5xl">{year.title}</h1>
         <p className="mt-3 text-lg text-muted">{year.summary}</p>
-        {note ? (
+        {display ? (
           <div className="my-7 rounded-xl border border-line bg-surface px-6 py-7">
-            <p className="font-display text-4xl text-gold sm:text-6xl">{note.number}</p>
-            <p className="mt-3 text-muted">{note.label}</p>
+            <p className="font-display text-4xl text-gold sm:text-6xl">{display.number}</p>
+            <p className="mt-3 text-muted">{display.label}</p>
+            {price && (
+              <div className="mt-5 border-t border-line pt-4 text-sm">
+                <p>
+                  Purchasing power of $1{" "}
+                  <span className="ml-1 text-gold-soft">{price.percent}</span>
+                </p>
+                <a
+                  className="mt-4 inline-block text-gold hover:underline"
+                  href={calculatorPath + "?from=" + price.base + "&to=" + year.year + "#calculator"}
+                >
+                  Try another amount →
+                </a>
+              </div>
+            )}
           </div>
         ) : (
           <ArticleHeroImage hero={year.image} />
@@ -49,6 +67,33 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
             {paragraph}
           </p>
         ))}
+        {price && (
+          <aside className="mt-6 border-y border-line py-5 text-sm">
+            <h2 className="mb-3 text-xs tracking-widest text-muted uppercase">
+              Sources and method
+            </h2>
+            <p className="mb-3 text-muted">
+              Estimated from annual CPI-U averages rounded to one decimal. The basket represents
+              typical US urban spending.
+            </p>
+            <a className="block text-gold hover:underline" href={cpiSource}>
+              Minneapolis Fed · Annual US price index ↗
+            </a>
+            {price.background && (
+              <a className="mt-2 block text-gold hover:underline" href={price.background}>
+                Federal Reserve History · Historical context ↗
+              </a>
+            )}
+            {year.year === 1966 && (
+              <a
+                className="mt-2 block text-gold hover:underline"
+                href="https://www.usmint.gov/learn/history/timeline"
+              >
+                US Mint · Coinage timeline ↗
+              </a>
+            )}
+          </aside>
+        )}
         {note && (
           <aside className="mt-7 border-y border-line py-5 text-sm">
             <p className="mb-2 text-xs uppercase tracking-widest text-muted">Source</p>
