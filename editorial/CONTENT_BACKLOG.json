@@ -59,18 +59,18 @@
       "id": "silver-silver2011",
       "topic": "Why silver approached $50 in 2011 and how margin hikes affected the market",
       "cluster": "silver",
-      "status": "planned",
-      "owner": null,
-      "target": null,
+      "status": "done",
+      "owner": "codex",
+      "target": "/history/silver/silver-price-crash-2011",
       "use": "website_draft"
     },
     {
       "id": "silver-funds",
       "topic": "History of silver ETFs and the creation and redemption of shares",
       "cluster": "silver",
-      "status": "planned",
-      "owner": null,
-      "target": null,
+      "status": "done",
+      "owner": "codex",
+      "target": "/history/silver/how-silver-etfs-work",
       "use": "website_draft"
     },
     {
@@ -167,27 +167,27 @@
       "id": "silver-comex",
       "topic": "History of COMEX silver futures, contract specifications and delivery",
       "cluster": "silver",
-      "status": "planned",
-      "owner": null,
-      "target": null,
+      "status": "done",
+      "owner": "codex",
+      "target": "/history/silver/comex-silver-futures",
       "use": "website_draft"
     },
     {
       "id": "silver-london-fix",
       "topic": "London Silver Fix and the transition to the LBMA Silver Price benchmark",
       "cluster": "silver",
-      "status": "planned",
-      "owner": null,
-      "target": null,
+      "status": "done",
+      "owner": "codex",
+      "target": "/history/silver/london-silver-fix",
       "use": "website_draft"
     },
     {
       "id": "silver-cases",
       "topic": "Silver price manipulation cases, spoofing and documented enforcement actions",
       "cluster": "silver",
-      "status": "planned",
-      "owner": null,
-      "target": null,
+      "status": "done",
+      "owner": "codex",
+      "target": "/history/silver/silver-price-manipulation",
       "use": "website_draft"
     }
   ]

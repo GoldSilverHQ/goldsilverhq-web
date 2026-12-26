@@ -1,3 +1,4 @@
+import { marketStories, marketPath } from "@/lib/content/silver-markets";
 import { worldStories, worldPath } from "@/lib/content/silver-world";
 import { coins } from "@/lib/content/silver-gallery";
 import { useState } from "react";
@@ -201,6 +202,7 @@ export function SilverPillar() {
           ["silver-certificates", "Redemption"],
           ["ratio-history", "Gold–silver ratio"],
           ["silver-demonetization", "Demonetization"],
+          ["market-guide", "How silver trades"],
           ["silver-library", "Reading list"],
         ].map(([id, t]) => (
           <a key={id} href={"#" + id} className="hover:underline">
@@ -298,6 +300,30 @@ export function SilverPillar() {
       <a href="/history/gold-standard" className="my-6 block text-gold">
         Who could exchange a banknote for gold? Explore the gold standard →
       </a>
+      <section id="market-guide" className="my-12 scroll-mt-24">
+        <h2 className="font-display text-3xl">Who sets the price of silver?</h2>
+        <p className="my-4 max-w-prose leading-relaxed text-muted">
+          Follow an ounce from a London auction to a New York trading desk. See who can demand
+          delivery, who can change the collateral rules and what prosecutors found in the order
+          book.
+        </p>
+        <div className="grid gap-3 md:grid-cols-2">
+          {marketStories.map((s, i) => (
+            <a
+              key={s.id}
+              href={marketPath(s)}
+              className={
+                "rounded-xl border border-line bg-surface p-5 hover:border-gold " +
+                (i === 0 ? "md:col-span-2" : "")
+              }
+            >
+              <span className="text-sm text-gold">{s.period} ↗</span>
+              <h3 className="my-2 font-display text-2xl">{s.title}</h3>
+              <p className="text-sm leading-relaxed text-muted">{s.summary}</p>
+            </a>
+          ))}
+        </div>
+      </section>
       <section id="silver-library" className="scroll-mt-24 border-t border-line pt-9">
         <h2 className="font-display text-3xl">Explore the silver archive</h2>
         <div className="mt-6 grid gap-7 md:grid-cols-2 lg:grid-cols-3">

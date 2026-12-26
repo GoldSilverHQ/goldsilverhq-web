@@ -261,6 +261,11 @@ export function MetalHistoryPage({ metal }: { metal: Metal }) {
         <nav className="mt-7 flex flex-wrap gap-6 text-gold">
           <a href={"/markets/" + other + "-price-history"}>Calculate by ounces of {other} →</a>
           <a href="/history/gold-standard">How the gold standard worked →</a>
+          {silver && (
+            <a href="/history/silver/silver-price-crash-2011">
+              Why silver approached $50 in 2011 →
+            </a>
+          )}
           <a href="/history/silver">Silver as money →</a>
           <a href="/history/silver/silver-thursday">Silver Thursday in 1980 →</a>
           <a href="/markets/gold-silver-ratio#ratio-history">Historical gold–silver ratio →</a>

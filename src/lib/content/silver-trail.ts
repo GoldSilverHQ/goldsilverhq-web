@@ -1,3 +1,4 @@
+import { marketStories, marketPath } from "./silver-markets.ts";
 import { changeStories, changePath } from "./silver-change.ts";
 import { worldStories, worldPath } from "./silver-world.ts";
 import { policySources } from "./silver-policy.ts";
@@ -320,6 +321,18 @@ export const silverArticles = [
     "Hunt brothers Silver Thursday",
     "case study",
     refs.n8,
+  ),
+  ...marketStories.map((s) =>
+    item(
+      s.id,
+      "markets",
+      s.period,
+      s.title,
+      marketPath(s),
+      s.id === "silver2011" ? "silver 2011 margin hikes" : s.question,
+      "market guide",
+      s.sources[0][1],
+    ),
   ),
   item(
     "industry",

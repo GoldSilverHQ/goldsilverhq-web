@@ -1,3 +1,4 @@
+import { marketStories, marketPath } from "../../src/lib/content/silver-markets.ts";
 import { readFileSync, writeFileSync } from "node:fs";
 import { sitemapXml } from "../../src/lib/seo/robots-sitemap.ts";
 import { sharePageForPath } from "../../src/lib/seo/og-cards.ts";
@@ -22,6 +23,7 @@ export const backlogFile = "editorial/CONTENT_BACKLOG.json";
 const custom = new Map([
   [goldPath, { title: goldTitle, summary: goldSummary }],
   ...worldStories.map((w) => [worldPath(w), w]),
+  ...marketStories.map((w) => [marketPath(w), w]),
   ...changeStories.map((w) => [changePath(w), w]),
   ...["gold", "silver"].map((m) => [
     "/markets/" + m + "-price-history",

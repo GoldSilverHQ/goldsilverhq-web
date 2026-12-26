@@ -1,3 +1,5 @@
+import { marketStories, marketPath } from "@/lib/content/silver-markets";
+import { SilverMarkets } from "@/components/SilverMarkets";
 import { changeStories, changePath } from "@/lib/content/silver-change";
 import { SilverChange } from "@/components/SilverChange";
 import { worldStories, worldPath } from "@/lib/content/silver-world";
@@ -15,6 +17,11 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 
 export const Route = createFileRoute("/history/$cluster/$episode")({
   loader: ({ params }) => {
+    const market =
+      params.cluster === "silver"
+        ? marketStories.find((s) => s.slug === params.episode)
+        : undefined;
+    if (market) return { kind: "market" as const, market };
     const change =
       params.cluster === "silver"
         ? changeStories.find((s) => s.slug === params.episode)
@@ -30,10 +37,23 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
     return { kind: "standard" as const, cluster, episode, path, hero: articleHeroForPath(path) };
   },
   head: ({ loaderData, params }) => {
-    if (loaderData?.kind === "world" || loaderData?.kind === "change") {
-      const w = loaderData.kind === "world" ? loaderData.world : loaderData.change;
+    if (
+      loaderData?.kind === "market" ||
+      loaderData?.kind === "world" ||
+      loaderData?.kind === "change"
+    ) {
+      const w =
+        loaderData.kind === "market"
+          ? loaderData.market
+          : loaderData.kind === "world"
+            ? loaderData.world
+            : loaderData.change;
       const path =
-          loaderData.kind === "world" ? worldPath(loaderData.world) : changePath(loaderData.change),
+          loaderData.kind === "market"
+            ? marketPath(loaderData.market)
+            : loaderData.kind === "world"
+              ? worldPath(loaderData.world)
+              : changePath(loaderData.change),
         title = seoTitle(w.title),
         description = w.summary;
       const imagePath = "/og/cards/history-silver.jpg";
@@ -63,6 +83,12 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
 
 function EpisodePage() {
   const data = Route.useLoaderData();
+  if (data.kind === "market")
+    return (
+      <SiteShell>
+        <SilverMarkets story={data.market} />
+      </SiteShell>
+    );
   if (data.kind === "change")
     return (
       <SiteShell>

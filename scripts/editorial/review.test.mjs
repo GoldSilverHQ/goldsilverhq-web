@@ -34,8 +34,8 @@ test("specific destinations before annual pages or loosely related plans", () =>
       "silver certificates federal reserve notes",
       "/history/silver/silver-certificate-vs-federal-reserve-note",
     ],
-    ["2011 margin hikes", "silver-silver2011"],
-    ["silver ETF", "silver-funds"],
+    ["2011 margin hikes", "/history/silver/silver-price-crash-2011"],
+    ["silver ETF", "/history/silver/how-silver-etfs-work"],
   ])
     assert.equal(review(q).target, path, q);
   assert.equal(review("silver").action, "REVIEW");

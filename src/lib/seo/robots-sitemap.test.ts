@@ -1,3 +1,4 @@
+import { marketStories, marketPath } from "../content/silver-markets.ts";
 import { changeStories, changePath } from "../content/silver-change.ts";
 import { worldStories, worldPath } from "../content/silver-world.ts";
 import { describe, it } from "node:test";
@@ -129,10 +130,11 @@ describe("phase-1 robots and sitemap", () => {
         "/history/gold-standard",
         ...worldStories.map(worldPath),
         ...changeStories.map(changePath),
+        ...marketStories.map(marketPath),
         ...PHASE1_SITEMAP_PATHS,
       ].map((path) => `${CANONICAL_ORIGIN}${path}`),
     );
-    assert.equal(locs.length, 308);
+    assert.equal(locs.length, 313);
     assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
     assert.match(xml, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
     assert.deepEqual(
@@ -153,8 +155,10 @@ describe("phase-1 robots and sitemap", () => {
     assert.match(xml, /\/gold-silver\/spotting-fakes/);
     assert.match(xml, /\/gold-silver\/beginner-checklist/);
     assert.match(xml, /\/gold-silver\/buying-online/);
+    const guide = CANONICAL_ORIGIN + "/history/silver/comex-silver-futures";
+    assert.ok(locs.includes(guide));
     assert.doesNotMatch(
-      xml,
+      xml.replace(guide, ""),
       /\/gold-silver\/(?!bars-vs-coins|premium-over-spot|storage|spotting-fakes|beginner-checklist|buying-online)|information-not-advice|comex|physical-by-country|\/maps/,
     );
     assert.ok(!PHASE1_SITEMAP_PATHS.includes("/maps" as (typeof PHASE1_SITEMAP_PATHS)[number]));

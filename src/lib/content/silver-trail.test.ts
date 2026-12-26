@@ -1,3 +1,4 @@
+import { marketStories, marketPath } from "./silver-markets.ts";
 import { changeStories, changePath } from "./silver-change.ts";
 import { worldStories, worldPath } from "./silver-world.ts";
 import { test } from "node:test";
@@ -17,6 +18,7 @@ test("six silver chapters expose distinct reading targets with source records", 
         ...PHASE1_SITEMAP_PATHS,
         ...worldStories.map(worldPath),
         ...changeStories.map(changePath),
+        ...marketStories.map(marketPath),
       ].includes(a.path.split("#")[0]),
       a.path,
     );

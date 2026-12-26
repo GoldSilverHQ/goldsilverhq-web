@@ -1,3 +1,4 @@
+import { marketStories, marketPath } from "../content/silver-markets.ts";
 import { changeStories, changePath } from "../content/silver-change.ts";
 import { worldStories, worldPath } from "../content/silver-world.ts";
 import {
@@ -36,6 +37,7 @@ export function sitemapXml(
     "/history/gold-standard",
     ...worldStories.map(worldPath),
     ...changeStories.map(changePath),
+    ...marketStories.map(marketPath),
     ...PHASE1_SITEMAP_PATHS,
   ],
 ): string {

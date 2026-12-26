@@ -1,0 +1,27 @@
+body {
+  background: #101518;
+  color: #eee9df;
+  font:
+    1.1rem/1.6 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 32rem;
+  padding: 8vh 1.25rem;
+  margin: auto;
+}
+h1 {
+  font:
+    2.5rem/1.1 Georgia,
+    serif;
+}
+a,
+li::marker {
+  color: #e4bb6b;
+}
+li {
+  padding: 0.35rem;
+}
+img {
+  border-radius: 1rem;
+}

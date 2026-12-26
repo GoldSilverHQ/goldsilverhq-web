@@ -145,6 +145,72 @@
       ]
     },
     {
+      "path": "/history/silver/silver-price-crash-2011",
+      "title": "Why silver approached $50 in 2011 and crashed",
+      "summary": "Silver reached a London fix of $48.70 on 28 April. Five CME margin increases put fresh pressure on leveraged buyers just as the rally began to unwind.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "What caused the 2011 silver price crash?",
+      "topics": [
+        "silver 2011 margin hikes",
+        "What caused the 2011 silver price crash?"
+      ]
+    },
+    {
+      "path": "/history/silver/comex-silver-futures",
+      "title": "How COMEX silver futures and delivery work",
+      "summary": "One standard SI contract represents 5,000 troy ounces. At delivery, ownership can change electronically while the same five bars stay on the same vault shelf.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "What changes hands when a silver future goes to delivery?",
+      "topics": [
+        "What changes hands when a silver future goes to delivery?"
+      ]
+    },
+    {
+      "path": "/history/silver/london-silver-fix",
+      "title": "Who sets the silver price in London?",
+      "summary": "London’s silver fixing began in 1897. Its successor is a daily auction starting at noon London time. The resulting price can reach investors who never place an order there.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "How did the London Silver Fix become the LBMA Silver Price?",
+      "topics": [
+        "How did the London Silver Fix become the LBMA Silver Price?"
+      ]
+    },
+    {
+      "path": "/history/silver/how-silver-etfs-work",
+      "title": "Do silver ETFs hold physical silver? Inside SLV",
+      "summary": "The iShares Silver Trust holds bullion. A retail shareholder can sell shares on the exchange, but collecting a bar from the vault requires rights a normal brokerage account does not confer.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "How do silver ETF creation and redemption work?",
+      "topics": [
+        "How do silver ETF creation and redemption work?"
+      ]
+    },
+    {
+      "path": "/history/silver/silver-price-manipulation",
+      "title": "Is the silver price manipulated? Evidence from court",
+      "summary": "Traders used deceptive orders in silver futures. The court record establishes deliberate misconduct. A permanent ceiling on the silver price is a much bigger claim to test.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "What do silver spoofing convictions actually prove?",
+      "topics": [
+        "What do silver spoofing convictions actually prove?"
+      ]
+    },
+    {
       "path": "/history",
       "title": "Sound Money History: From Coinage to 1971",
       "summary": "What happened when money was metal, paper, or both. A documentary path through coinage, banks, crises, and statute—from ancient coinage to the 1971 gold-window close.",
