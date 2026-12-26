@@ -6146,7 +6146,68 @@ const doubleEagle1933: Section[] = [
   },
 ];
 
+const france1945FrancDevaluationGoldRevaluation: Section[] = [
+  {
+    heading: "",
+    paragraphs: [
+      "On 26 December 1945, France made its currency cheaper in dollars and its gold more expensive in francs. The two moves happened together, but they were not the same thing.",
+      "The first move was a devaluation. A notice in the Journal Officiel, France's official gazette, set a new parity of 119.10669 francs to one U.S. dollar and 480 francs to one pound sterling. The official buying rate for the dollar became 118.9 francs, and the selling rate 119.3. The old buying and selling rates had been 49.53 and 49.72 francs. The Federal Reserve Bulletin of August 1946 put the result plainly: a devaluation of the franc of approximately 58 percent.",
+      "In plain terms, one dollar now cost more than twice as many francs. Anyone holding francs could buy fewer dollars, and fewer imported goods priced in dollars, than before.",
+    ],
+  },
+  {
+    heading: "Devaluation and revaluation are different",
+    paragraphs: [
+      "A devaluation lowers what a currency buys abroad. A gold revaluation changes the price at which a central bank records the gold it already owns.",
+      "France did the second through a convention signed on 24 December 1945 between the Bank of France and the government. A law of 26 December 1945 approved it. The Bank's gold was now valued at 134,027.90 francs per kilogram of fine gold. The previous rate, set on 29 February 1940, had been 47,605.45 francs.",
+      "Before the change, the gold reserve stood at 65.2 billion francs. The new rate raised it by 118.2 billion francs, to 183.4 billion. No new gold entered the vault for that increase. The same metal was simply counted at a higher franc price.",
+      "The United States had used the same bookkeeping in 1934, when it lifted its official gold price from $20.67 to $35 an ounce. That episode is told in [How America Collected Gold in 1933, Then Revalued It](/blog/collected-gold-1933-revalued).",
+    ],
+  },
+  {
+    heading: "Where the 118 billion francs went",
+    paragraphs: [
+      "The gain was real on paper and useful to the state. It was also assigned in advance.",
+      "At the same moment, 400 tons of gold moved from the Bank of France to the Exchange Stabilization Fund. At the new price, that gold was worth 53.6 billion francs. That left the Bank with a gold reserve of 129.8 billion francs. A contemporary French statistical chronicle counted the reserve before the change at 1,350 tons, and afterwards at 950 tons.",
+      "The convention of 24 December 1945 set out how the gain would be used. The chronicle gives the split in exact figures:",
+      "53.6 billion francs paid for the 400 tons transferred to the Exchange Stabilization Fund.",
+      "40 billion francs cancelled negotiable Treasury bills on the Bank's books. The Bank had received those bills for gold it handed to the fund under agreements of 29 February 1940 and 20 September 1945.",
+      "10.7 billion francs covered exchange guarantees in financial agreements with other countries. The Federal Reserve Bulletin rounds this item to 11 billion francs. It names the central banks involved: Argentina, Belgium, Denmark, Sweden, Switzerland and Czechoslovakia.",
+      "14 billion francs went to the credit of the Treasury's account at the Bank of France.",
+      "The Federal Reserve Bulletin adds what the fund's gold was for. It was being spent mainly to meet overseas obligations, especially imports from the United States. A further transfer of 35 billion francs of gold to the fund followed under an agreement of 11 April 1946.",
+    ],
+  },
+  {
+    heading: "Who gained and who paid",
+    paragraphs: [
+      "The state gained room to manoeuvre. Cancelling 40 billion francs of Treasury bills wiped out debt the government owed, through those bills, to its own central bank. The Treasury also received 14 billion francs in its account. The Exchange Stabilization Fund received gold it could spend abroad.",
+      "Foreign central banks with guaranteed franc balances were protected from the fall in the franc. Their balances were written up, so the devaluation did not shrink what those balances were worth to them.",
+      "Holders of francs were on the other side. A devaluation of about 58 percent meant their money bought fewer foreign goods. Nothing in the allocation sent the book gain back to savers.",
+      "The state went further than the exchange rate. A law of 25 December 1945 authorized the government to requisition gold, foreign exchange and foreign securities owned by French individuals or corporations. The stated purpose was again to meet overseas payments. In 1946, decrees requisitioned French-owned liquid assets in pounds and dollars, gold deposits held abroad by French nationals, and foreign securities.",
+      "There was one more quiet effect. Writing the gold up in francs made the Bank's reserve look larger, even as 400 tons left it. The National Bank of Belgium noted the result. On 27 December 1945, the gold cover of the note issue was only 23 percent, despite the revaluation.",
+    ],
+  },
+  {
+    heading: "The case for the change",
+    paragraphs: [
+      "The strongest argument for the devaluation is that the old rate no longer matched French prices.",
+      "The National Bank of Belgium set out the background in February 1946. Note circulation had grown from 108.8 billion francs in December 1938 to a peak of 632.9 billion in October 1944. It put a provisional index of regulated wholesale prices at 447 in October 1945, with 1938 equal to 100. It judged that the old rates, 200 francs to the pound and 49.625 francs to the dollar, held back exports. The new parities, it wrote, did not look excessive given French prices and wages.",
+      "That argument explains why the old rate was hard to defend. It does not turn the revaluation into new wealth. A higher franc price for gold did not add one kilogram to the reserve. It gave the state a larger franc figure to spend, cancel debt with, and hand to its exchange fund.",
+      "The new parity also did not settle the franc's value. The French statistical chronicle reported that pound and dollar notes traded on the black market at twice their legal value. By the end of June 1946, it added, some circles already spoke of another devaluation.",
+      "Twenty years later, France was again moving between dollars and gold, this time by turning dollar reserves into American metal. That story is told in [Why France exchanged US dollars for gold in 1965](/blog/france-traded-dollars-for-gold). The wider postwar system behind both episodes is covered in the [Nixon Shock Explained page on Bretton Woods and 1971](/history/20th-century/bretton-woods-nixon-1971).",
+      "What does a central bank's gold figure show when the state can change the price written beside it?",
+    ],
+  },
+  {
+    heading: "Sources",
+    paragraphs: [
+      "Sources: [Federal Reserve Bulletin, August 1946](https://fraser.stlouisfed.org/files/docs/publications/FRB/1940s/frb_081946.pdf); [Federal Reserve Bulletin, August 1946, full text](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/august-1946-21140/fulltext); [Federal Reserve Bulletin, January 1946](https://fraser.stlouisfed.org/files/docs/publications/FRB/1940s/frb_011946.pdf); [National Bank of Belgium Bulletin, February 1946](https://www.nbb.be/doc/ts/publications/economicreview/1946/1946.02.01-BULL.pdf); [Journal de la Société de statistique de Paris, 1946](https://www.numdam.org/item/JSFS_1946__87__274_0.pdf).",
+    ],
+  },
+];
+
 const bodies: Record<string, Section[]> = {
+  "blog/france-1945-franc-devaluation-gold-revaluation": france1945FrancDevaluationGoldRevaluation,
   "blog/peseta-born-as-real-silver": pesetaBornAsRealSilver,
   "blog/collected-gold-1933-revalued": collectedGold1933Revalued,
   "blog/john-law-banque-royale-1720": johnLawBanqueRoyale1720,

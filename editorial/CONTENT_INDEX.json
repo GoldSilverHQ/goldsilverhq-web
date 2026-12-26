@@ -3791,6 +3791,23 @@
       "topics": []
     },
     {
+      "path": "/blog/france-1945-franc-devaluation-gold-revaluation",
+      "title": "How France Devalued the Franc and Revalued Its Gold in December 1945",
+      "summary": "On 26 December 1945 France cut the franc's official value against the dollar by about 58 percent. The same week it wrote up the Bank of France's gold from 65.2 billion to 183.4 billion francs. The 118.2 billion franc book gain went to the state, its exchange fund and foreign central banks, not to the people holding francs.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "How France Devalued the Franc and Revalued Its Gold in December 1945",
+      "topics": [
+        "Devaluation and revaluation are different",
+        "Where the 118 billion francs went",
+        "Who gained and who paid",
+        "The case for the change",
+        "Sources"
+      ]
+    },
+    {
       "path": "/blog/peseta-born-as-real-silver",
       "title": "The Peseta Was Born as Real Silver. It Ended at 166 to the Euro",
       "summary": "On 19 October 1868 Spain made the peseta its money, a fixed weight of silver and gold. More than 130 years later it was locked at 166.386 to one euro.",

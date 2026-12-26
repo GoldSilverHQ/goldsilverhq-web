@@ -19,7 +19,7 @@ const root = join(import.meta.dirname, "../../..");
 describe("branded OG share cards", () => {
   it("resolves metadata for every Phase-1 sitemap URL", () => {
     const pages = phase1SharePages();
-    assert.equal(pages.length, 297);
+    assert.equal(pages.length, 298);
     assert.equal(pages.length, PHASE1_SITEMAP_PATHS.length);
     for (const page of pages) {
       assert.ok(page.cardTitle.length > 3, page.path);
@@ -85,11 +85,12 @@ describe("branded OG share cards", () => {
   it("ships a JPEG under 600 KB for every sitemap card plus the default", () => {
     const files = [
       join(root, "public/og.jpg"),
+      join(root, "public", ogImagePathForRoute("/history/silver/silver-price-manipulation").slice(1)),
       ...PHASE1_SITEMAP_PATHS.map((path) =>
         join(root, "public", ogImagePathForRouteOrDefault(path).replace(/^\//, "")),
       ),
     ];
-    assert.equal(files.length, 298);
+    assert.equal(files.length, 300);
     for (const file of files) {
       assert.ok(existsSync(file), `missing ${file}`);
       const size = statSync(file).size;

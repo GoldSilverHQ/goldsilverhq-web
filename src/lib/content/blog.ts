@@ -49,6 +49,35 @@ export type BlogPost = {
 /** Published catalog. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "france-1945-franc-devaluation-gold-revaluation",
+    title: "How France Devalued the Franc and Revalued Its Gold in December 1945",
+    summary:
+      "On 26 December 1945 France cut the franc's official value against the dollar by about 58 percent. The same week it wrote up the Bank of France's gold from 65.2 billion to 183.4 billion francs. The 118.2 billion franc book gain went to the state, its exchange fund and foreign central banks, not to the people holding francs.",
+    date: "2026-12-26",
+    status: "ready",
+    tags: ["History", "Metals"],
+    paragraphs: [],
+    related: [
+      {
+        title: "How America Collected Gold in 1933, Then Revalued It",
+        href: "/blog/collected-gold-1933-revalued",
+      },
+      {
+        title: "Nixon shock 1971",
+        href: "/history/20th-century/bretton-woods-nixon-1971",
+      },
+      {
+        title: "When France Traded Its Dollars for Gold",
+        href: "/blog/france-traded-dollars-for-gold",
+      },
+    ],
+    relatedArticlePaths: [
+      "/blog/collected-gold-1933-revalued",
+      "/history/20th-century/bretton-woods-nixon-1971",
+      "/blog/france-traded-dollars-for-gold",
+    ],
+  },
+  {
     slug: "peseta-born-as-real-silver",
     title: "The Peseta Was Born as Real Silver. It Ended at 166 to the Euro",
     summary:
@@ -140,8 +169,15 @@ export const blogPosts: BlogPost[] = [
     paragraphs: [],
     related: [
       { title: "Nixon shock 1971", href: "/history/20th-century/bretton-woods-nixon-1971" },
+      {
+        title: "How France Devalued the Franc and Revalued Its Gold in December 1945",
+        href: "/blog/france-1945-franc-devaluation-gold-revaluation",
+      },
     ],
-    relatedArticlePaths: ["/history/20th-century/bretton-woods-nixon-1971"],
+    relatedArticlePaths: [
+      "/history/20th-century/bretton-woods-nixon-1971",
+      "/blog/france-1945-franc-devaluation-gold-revaluation",
+    ],
     xArticleUrl: "https://x.com/i/article/2108101796191236096",
     sourceXId: "2108101796191236096",
   },
