@@ -357,6 +357,16 @@ export const ARTICLE_HEROES: readonly ArticleHero[] = [
   },
   // Blog
   {
+    path: "/blog/france-1945-franc-devaluation-gold-revaluation",
+    src: "/images/blog/france-1945-franc-devaluation-gold-revaluation.svg",
+    ogSrc: "/og/cards/blog-france-1945-franc-devaluation-gold-revaluation.jpg",
+    alt: "A crowd outside the Banque de France, with a French flag above the doorway and a stack of gold bars in the foreground.",
+    caption:
+      "26 December 1945 — France devalues the franc and revalues the Bank of France's gold.",
+    credit:
+      "Title image from the GoldSilverHQ X post on France's 1945 franc devaluation and gold revaluation.",
+  },
+  {
     path: "/blog/peseta-born-as-real-silver",
     src: "/images/blog/peseta-born-as-real-silver.jpg",
     ogSrc: "/og/cards/blog-peseta-born-as-real-silver.jpg",
