@@ -1,3 +1,4 @@
+import { archiveStories, archivePath } from "./silver-archive.ts";
 import { marketStories, marketPath } from "./silver-markets.ts";
 import { changeStories, changePath } from "./silver-change.ts";
 import { worldStories, worldPath } from "./silver-world.ts";
@@ -23,7 +24,7 @@ export const silverEras = [
   {
     id: "origins",
     title: "Before the dollar",
-    period: "Ancient world",
+    period: "Antiquity to the Middle Ages",
     intro:
       "A debt could be measured in silver long before a ruler stamped a face on it. A clay tablet from Kanesh records six minas owed to a merchant, with one third due by the next harvest. The document names the witnesses. The unit of account was a weight.",
     source: refs.p0,
@@ -124,7 +125,21 @@ function changeEntry(id: (typeof changeStories)[number]["id"]) {
     s.sources[0],
   );
 }
+function historic(id: string) {
+  const s = archiveStories.find((a) => a.id === id)!;
+  return item(
+    s.id,
+    s.era,
+    s.period,
+    s.title,
+    archivePath(s),
+    s.question,
+    "historical explanation",
+    s.sources[0][1],
+  );
+}
 export const silverArticles = [
+  historic("shekel"),
   item(
     "weight",
     "origins",
@@ -155,6 +170,8 @@ export const silverArticles = [
     "coin history",
     refs.p3,
   ),
+  historic("penny"),
+  historic("sterling"),
   item(
     "potosi",
     "trade",
@@ -175,6 +192,7 @@ export const silverArticles = [
     "coin history",
     refs.o4,
   ),
+  historic("galleons"),
   item(
     "manila",
     "trade",
@@ -186,6 +204,7 @@ export const silverArticles = [
     refs.n7,
   ),
   international("china-demand"),
+  historic("thaler"),
   item(
     "newton",
     "ratio",
@@ -206,6 +225,7 @@ export const silverArticles = [
     "coin history",
     refs.o4,
   ),
+  historic("recoinage"),
   item(
     "mint",
     "ratio",

@@ -1,3 +1,4 @@
+import { archiveStories, archivePath } from "./silver-archive.ts";
 import { marketStories, marketPath } from "./silver-markets.ts";
 import { changeStories, changePath } from "./silver-change.ts";
 import { worldStories, worldPath } from "./silver-world.ts";
@@ -19,6 +20,7 @@ test("six silver chapters expose distinct reading targets with source records", 
         ...worldStories.map(worldPath),
         ...changeStories.map(changePath),
         ...marketStories.map(marketPath),
+        ...archiveStories.map(archivePath),
       ].includes(a.path.split("#")[0]),
       a.path,
     );
@@ -56,4 +58,29 @@ test("international stories have one trail entry, evidence and a related archive
     assert(PHASE1_SITEMAP_PATHS.includes(story.related.split("#")[0]));
     for (const [, url] of story.sources) assert.equal(new URL(url).protocol, "https:");
   }
+});
+import { oldMoney } from "./silver-archive.ts";
+test("six silver histories have independent sources, related pages and archive links", () => {
+  assert.equal(new Set(archiveStories.map(archivePath)).size, 6);
+  const paths = new Set([
+    ...PHASE1_SITEMAP_PATHS,
+    ...archiveStories.map(archivePath),
+    ...worldStories.map(worldPath),
+  ]);
+  for (const story of archiveStories) {
+    assert.ok(silverArticles.some((a) => a.path === archivePath(story) && a.id === story.id));
+    assert.ok(paths.has(story.further[1]), story.further[1]);
+    assert.ok(new Set(story.sources.map((x) => x[1])).size >= 2);
+    for (const [, url] of story.sources) assert.equal(new URL(url).protocol, "https:");
+  }
+});
+test("sterling carries pennies into shillings and shillings into pounds", () => {
+  assert.deepEqual(oldMoney(239), { pounds: 0, shillings: 19, pence: 11 });
+  assert.deepEqual(oldMoney(240), { pounds: 1, shillings: 0, pence: 0 });
+  for (let i = 0; i <= 720; i++) {
+    const m = oldMoney(i);
+    assert.equal(240 * m.pounds + 12 * m.shillings + m.pence, i);
+    assert.ok(m.shillings < 20 && m.pence < 12);
+  }
+  assert.throws(() => oldMoney(-1));
 });

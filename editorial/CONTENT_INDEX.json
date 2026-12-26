@@ -211,6 +211,84 @@
       ]
     },
     {
+      "path": "/history/silver/ancient-silver-loans-kanesh",
+      "title": "A silver loan before coins existed",
+      "summary": "Two men owed a merchant six minas of silver. A clay tablet from Kanesh tells us what was due at harvest, when interest could begin and who could testify to the deal.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "How did ancient silver loans work at Kanesh?",
+      "topics": [
+        "How did ancient silver loans work at Kanesh?"
+      ]
+    },
+    {
+      "path": "/history/silver/english-silver-penny",
+      "title": "Why an English penny once meant silver",
+      "summary": "For centuries an English buyer could make small change by cutting a silver penny. The halves and quarters gave everyday meaning to the halfpenny and the farthing.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Why were medieval silver pennies cut in half?",
+      "topics": [
+        "Why were medieval silver pennies cut in half?"
+      ]
+    },
+    {
+      "path": "/history/silver/pound-sterling-silver-weight",
+      "title": "How much silver was in a pound sterling?",
+      "summary": "A pound sterling counted 240 old pence. The medieval English mint used a Tower pound of about 350 grams. Those two pounds coincided only at certain times.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Did 240 silver pennies weigh a pound?",
+      "topics": [
+        "Did 240 silver pennies weigh a pound?"
+      ]
+    },
+    {
+      "path": "/history/silver/manila-galleon-silver-trade",
+      "title": "What did the Manila galleons carry?",
+      "summary": "American silver sailed west from Acapulco to Manila. Asian silk, porcelain and other high-value cargo sailed east. Some of the most revealing evidence stayed in Mexico.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Which way did silver travel between Manila and Acapulco?",
+      "topics": [
+        "Which way did silver travel between Manila and Acapulco?"
+      ]
+    },
+    {
+      "path": "/history/silver/maria-theresa-thaler-1780",
+      "title": "Why Maria Theresa thalers still say 1780",
+      "summary": "The Austrian Mint still strikes a silver trade coin with the date of Maria Theresa’s death. The familiar design helped the coin travel far beyond the reach of Austrian law.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Why was the Maria Theresa thaler accepted so far from Austria?",
+      "topics": [
+        "Why was the Maria Theresa thaler accepted so far from Austria?"
+      ]
+    },
+    {
+      "path": "/history/silver/great-recoinage-1816",
+      "title": "Britain’s Great Recoinage of 1816",
+      "summary": "Britain rebuilt its silver currency around a gold standard. The mint struck more shillings from the same weight of silver, then exchanged millions of worn coins in 1817.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Why did Britain make 66 shillings from the silver that once made 62?",
+      "topics": [
+        "Why did Britain make 66 shillings from the silver that once made 62?"
+      ]
+    },
+    {
       "path": "/history",
       "title": "Sound Money History: From Coinage to 1971",
       "summary": "What happened when money was metal, paper, or both. A documentary path through coinage, banks, crises, and statute—from ancient coinage to the 1971 gold-window close.",

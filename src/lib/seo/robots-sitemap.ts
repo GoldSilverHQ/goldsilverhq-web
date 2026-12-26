@@ -1,3 +1,4 @@
+import { archiveStories, archivePath } from "../content/silver-archive.ts";
 import { marketStories, marketPath } from "../content/silver-markets.ts";
 import { changeStories, changePath } from "../content/silver-change.ts";
 import { worldStories, worldPath } from "../content/silver-world.ts";
@@ -38,6 +39,7 @@ export function sitemapXml(
     ...worldStories.map(worldPath),
     ...changeStories.map(changePath),
     ...marketStories.map(marketPath),
+    ...archiveStories.map(archivePath),
     ...PHASE1_SITEMAP_PATHS,
   ],
 ): string {

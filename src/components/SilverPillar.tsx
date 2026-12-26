@@ -1,3 +1,4 @@
+import { archiveStories, archivePath } from "@/lib/content/silver-archive";
 import { marketStories, marketPath } from "@/lib/content/silver-markets";
 import { worldStories, worldPath } from "@/lib/content/silver-world";
 import { coins } from "@/lib/content/silver-gallery";
@@ -195,6 +196,7 @@ export function SilverPillar() {
       >
         {[
           ["silver-timeline", "Timeline"],
+          ["silver-archive", "Money in practice"],
           ["silver-world", "World"],
           ["silver-coins", "Coins"],
           ["silver-map", "World map"],
@@ -211,6 +213,25 @@ export function SilverPillar() {
         ))}
       </nav>
       <SilverTimeline />
+      <section id="silver-archive" className="my-12 scroll-mt-24">
+        <h2 className="font-display text-3xl">How silver worked in everyday life</h2>
+        <p className="my-4 max-w-prose leading-relaxed text-muted">
+          Read a merchant’s loan, count a medieval purse or follow silver across the Pacific. Each
+          record asks who could set the terms of a payment.
+        </p>
+        <div className="grid gap-x-7 sm:grid-cols-2">
+          {archiveStories.map((s) => (
+            <a
+              key={s.slug}
+              className="border-t border-line py-5 hover:text-gold"
+              href={archivePath(s)}
+            >
+              <span className="text-sm text-gold">{s.period} ↗</span>
+              <h3 className="mt-1 font-display text-2xl">{s.title}</h3>
+            </a>
+          ))}
+        </div>
+      </section>
       <section id="silver-world" className="my-10 scroll-mt-24">
         <h2 className="font-display text-3xl">Silver around the world</h2>
         <p className="mt-3 mb-5 text-muted">

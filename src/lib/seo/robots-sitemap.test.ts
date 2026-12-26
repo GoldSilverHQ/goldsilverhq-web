@@ -1,3 +1,4 @@
+import { archiveStories, archivePath } from "../content/silver-archive.ts";
 import { marketStories, marketPath } from "../content/silver-markets.ts";
 import { changeStories, changePath } from "../content/silver-change.ts";
 import { worldStories, worldPath } from "../content/silver-world.ts";
@@ -131,10 +132,11 @@ describe("phase-1 robots and sitemap", () => {
         ...worldStories.map(worldPath),
         ...changeStories.map(changePath),
         ...marketStories.map(marketPath),
+        ...archiveStories.map(archivePath),
         ...PHASE1_SITEMAP_PATHS,
       ].map((path) => `${CANONICAL_ORIGIN}${path}`),
     );
-    assert.equal(locs.length, 313);
+    assert.equal(locs.length, 319);
     assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
     assert.match(xml, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
     assert.deepEqual(
