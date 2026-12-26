@@ -49,6 +49,35 @@ export type BlogPost = {
 /** Published catalog. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "soviet-gold-reserves-1991-collapse",
+    title: "Soviet Gold Reserves Fell to 290 Tons as the USSR Collapsed in 1991",
+    summary:
+      "At the end of 1991 the former Soviet Union's official gold reserve was 290 tons. Industry estimates for the end of 1989 had put it between 2,000 and 2,500 tons. The metal was sold or swapped for foreign exchange. In 1992 Russian consumer prices rose 2,508.8 percent from December to December, but that inflation came mainly from the monetary overhang and price liberalization, not from the missing gold alone.",
+    date: "2026-12-26",
+    status: "ready",
+    tags: ["History", "Metals"],
+    paragraphs: [],
+    related: [
+      {
+        title: "Central-bank gold reserves",
+        href: "/markets/central-bank-gold-reserves",
+      },
+      {
+        title: "Hard money vs fiat",
+        href: "/sound-money/hard-money-vs-fiat",
+      },
+      {
+        title: "Weimar’s mark and what purchasing power means",
+        href: "/blog/weimar-purchasing-power-note",
+      },
+    ],
+    relatedArticlePaths: [
+      "/markets/central-bank-gold-reserves",
+      "/sound-money/hard-money-vs-fiat",
+      "/blog/weimar-purchasing-power-note",
+    ],
+  },
+  {
     slug: "france-1945-franc-devaluation-gold-revaluation",
     title: "How France Devalued the Franc and Revalued Its Gold in December 1945",
     summary:

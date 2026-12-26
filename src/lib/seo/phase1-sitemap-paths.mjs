@@ -83,6 +83,7 @@ export const PHASE1_SITEMAP_PATHS = [
   "/markets/gold-silver-ratio",
   "/markets/physical-silver-demand-by-country",
   "/blog",
+  "/blog/soviet-gold-reserves-1991-collapse",
   "/blog/france-1945-franc-devaluation-gold-revaluation",
   "/blog/peseta-born-as-real-silver",
   "/blog/collected-gold-1933-revalued",

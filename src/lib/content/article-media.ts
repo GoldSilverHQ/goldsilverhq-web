@@ -357,6 +357,16 @@ export const ARTICLE_HEROES: readonly ArticleHero[] = [
   },
   // Blog
   {
+    path: "/blog/soviet-gold-reserves-1991-collapse",
+    src: "/images/blog/soviet-gold-reserves-1991-collapse.svg",
+    ogSrc: "/og/cards/blog-soviet-gold-reserves-1991-collapse.jpg",
+    alt: "George Bush and Mikhail Gorbachev seated at a table in the Kremlin on 31 July 1991, signing the START treaty, with the U.S. flag on the left and the Soviet flag on the right.",
+    caption:
+      "31 July 1991 — George Bush and Mikhail Gorbachev sign the START treaty in the Kremlin, Moscow. The photograph shows the summit, not the gold reserve.",
+    credit:
+      "Public domain, U.S. government photograph by Susan Biddle, National Archives.",
+  },
+  {
     path: "/blog/france-1945-franc-devaluation-gold-revaluation",
     src: "/images/blog/france-1945-franc-devaluation-gold-revaluation.svg",
     ogSrc: "/og/cards/blog-france-1945-franc-devaluation-gold-revaluation.jpg",

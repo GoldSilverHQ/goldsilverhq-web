@@ -2678,7 +2678,7 @@ const centralBankGoldReserves: Section[] = [
   {
     heading: "",
     paragraphs: [
-      "Türkiye’s book has moved in both directions in recent years, so a sale there is one entry in a long two-way record. Russia’s reported sales come after the heavy additions of 2016–2019 noted above.",
+      "Türkiye’s book has moved in both directions in recent years, so a sale there is one entry in a long two-way record. Russia’s reported sales come after the heavy additions of 2016–2019 noted above. What happened to the Soviet gold reserve before the union collapsed is told in [Soviet Gold Reserves Fell to 290 Tons as the USSR Collapsed in 1991](/blog/soviet-gold-reserves-1991-collapse).",
     ],
   },
   {
@@ -6146,6 +6146,69 @@ const doubleEagle1933: Section[] = [
   },
 ];
 
+const sovietGoldReserves1991Collapse: Section[] = [
+  {
+    heading: "",
+    paragraphs: [
+      "At the end of 1991, the former Soviet Union's official gold reserve was 290 tons. Two years earlier, industry estimates had put that reserve somewhere between 2,000 and 2,500 tons.",
+      "Mikhail Gorbachev resigned as Soviet president on 25 December 1991. On 2 January 1992, Russia freed most prices. The drained reserve and the price jump belong to the same collapse. They do not share one cause.",
+    ],
+  },
+  {
+    heading: "The gap between the estimates and the books",
+    paragraphs: [
+      "Before 1991, the Soviet state kept gold production, stocks, and sales secret. Outsiders used estimates.",
+      "An IMF working paper of December 1991, by Gary O'Callaghan, recorded the industry view. Reserves at the end of 1989 were placed at some 2,300 tons. The range, including possible error, was put at 2,000 to 2,500 tons. A large part of the total was likely held outside Gosbank, the state bank.",
+      "In September 1993 the IMF published a later official series in Occasional Paper 105. Table 3 gives year-end reserves of 784.0 tons in 1989, 484.6 tons in 1990, and 290.0 tons in 1991. The 1991 figure is marked as data from the Russian authorities.",
+      "The same table lists exports of 245.5 tons in 1989, 474.6 tons in 1990, and 319.1 tons in 1991. Mine production was 304.0 tons in 1989 and 302.0 tons in 1990.",
+      "On 28 September 1991, the Los Angeles Times reported Grigory Yavlinsky, then deputy chairman of the committee managing the Soviet economy. He said the Soviet Union held only 240 tons in gold reserves, worth about $2.7 billion. He said it had sold 470 tons the previous year, and had pawned 110 tons with little prospect of recovery.",
+      "Other statements differed. The IMF noted a Yavlinsky figure, reported by Reuters on 16 October 1991, of 390 tons in October 1991, of which 150 tons had been swapped. Nikolai Ryzhkov said the reserve was 784 tons at the end of 1989. Alexander Doumnov of Gosbank said the bank had 375 tons in mid-1991. The IMF wrote that it was not clear whether Yavlinsky meant total stocks, or a second reserve outside Gosbank, perhaps at the Finance Ministry.",
+    ],
+  },
+  {
+    heading: "Where the gold went",
+    paragraphs: [
+      "The gold left mainly because the state needed foreign exchange.",
+      "The IMF notes that on 22 February 1991 it was revealed that the Soviet Union had placed 234 tons of gold on the market in 1990 to pay for food imports. Yavlinsky tied the sales to falling oil exports and earlier import orders.",
+      "The Los Angeles Times reported that the Soviet Union had spent all of its $15 billion in foreign currency reserves the previous year. The government was about $4 billion overdrawn at its foreign banks.",
+      "A swap is not the same as a sale. In a swap, gold is pledged against cash, often with a claim to recover it later. Yavlinsky said the 110 tons had been pawned, and that recovery looked unlikely.",
+      "The 1993 IMF paper warned about the books. Reserve data for 1967 to 1991 probably exclude gold that had been swapped. Export data for later years apparently include swaps as well as outright sales.",
+      "A fall in the reserve can mix metal sold, metal pledged, and metal counted by one office but not another. The 290 tons are the official reserve reported by the Russian authorities, not a vault count outsiders could check at the time.",
+    ],
+  },
+  {
+    heading: "What ruble savers met in 1992",
+    paragraphs: [
+      "Gorbachev's resignation ended the union. It did not settle the ruble.",
+      "Effective 2 January 1992, Russia carried out a comprehensive price liberalization. IMF Occasional Paper 104 records the decree signed on 3 December 1991, with implementation postponed to 2 January 1992.",
+      "Rosstat's consumer price index shows the jump. In January 1992 the index stood at 345.3 percent of the previous month, a rise of 245.3 percent. For December 1992 against December 1991, the index stood at 2,608.8, a rise of 2,508.8 percent.",
+      "IMF tables drawn from Goskomstat use other indices. Its hybrid consumer price index rose 245 percent in January 1992 and 2,509 percent within the year. Its national urban index rose 296.0 percent in January and 2,318 percent within the year.",
+      "Household ruble balances lost purchasing power with those prices. IMF staff calculations put real household balances of cash and deposits at 17.7 in December 1992, with 1987 equal to 100. In January 1992 that real index was about 25 to 29, against about 94 to 108 in December 1991. The range depends on how 71.9 billion rubles of deposits, frozen until April 1992, were counted.",
+      "Interest did not repair the loss. Household interest earnings were 93 billion rubles in 1992, no more than 5 percent of the increase in nominal household balances, the IMF said.",
+      "Russia later rebuilt a much larger gold stock. Interfax, citing the Bank of Russia, reported 72.8 million troy ounces on 1 October 2026, about 2,260 tons, valued at $301.6 billion. On 30 November 2026, the bank reported gold at $259.058 billion of international reserves of $687.134 billion, or 37.7 percent.",
+      "Today's reserve books, including Russia's, are set out in [Central-bank gold reserves](/markets/central-bank-gold-reserves). Hard money and state-issued money are compared in [Hard money vs fiat](/sound-money/hard-money-vs-fiat). Another collapse of purchasing power, in Germany in 1923, is set out in [Weimar’s mark and what purchasing power means](/blog/weimar-purchasing-power-note).",
+    ],
+  },
+  {
+    heading: "What the missing gold does not explain",
+    paragraphs: [
+      "The strongest counterargument concerns cause.",
+      "The reserve fell sharply in 1990 and 1991. Consumer prices then exploded in 1992. That timing invites a simple story: the gold vanished, so the ruble failed. The evidence does not support that as the main mechanism.",
+      "The IMF described a widening gap between money incomes and goods, under fixed official prices. Shortages grew, and control over prices slipped. It discussed a larger monetary overhang as one reason the January jump was so large. In December 1991, money amounted to about three-fourths of annualized GDP.",
+      "When most prices were freed, that accumulated money met prices that could finally rise. Fiscal strain and the break-up of central control belong in the same account. Gold sales showed the hard-currency shortage. They did not set ruble prices in 1992.",
+      "The gold numbers themselves were contested. Officials disagreed about totals, swaps, and stocks held outside Gosbank or perhaps at the Finance Ministry. Reserve data probably excluded swapped gold, while later export data apparently included swaps.",
+      "What remains solid is narrower. By the end of 1991 the official reserve was 290 tons. Outside estimates for the end of 1989 had been far higher. In 1992, consumer prices rose 2,508.8 percent from December to December. Missing gold explains a drained reserve. It does not, by itself, explain that loss of purchasing power.",
+      "If a state can sell, swap, or reassign its gold while prices are still controlled, what does the reserve figure tell a saver about the money in hand?",
+    ],
+  },
+  {
+    heading: "Sources",
+    paragraphs: [
+      "Sources: [IMF Working Paper WP/91/120, December 1991](https://www.elibrary.imf.org/view/journals/001/1991/120/article-A001-en.xml); [IMF Occasional Paper 105, September 1993](https://www.elibrary.imf.org/display/book/9781557752819/ch003.xml); [Los Angeles Times, 28 September 1991](https://www.latimes.com/archives/la-xpm-1991-09-28-mn-2830-story.html); [BBC On This Day, 25 December 1991](https://www.bbc.com/onthisday/low/dates/stories/december/25/newsid_2542000/2542749.stm); [IMF Occasional Paper 104, June 1993](https://www.elibrary.imf.org/display/book/9781557752956/ch002.xml); [Rosstat consumer price indices, updated 14 February 2012](https://web.archive.org/web/20121102150434/http://www.gks.ru/free_doc/new_site/prices/potr/2011/I-ipc.htm); [Bank of Russia international reserves, 30 November 2026](https://www.cbr.ru/eng/hd_base/mrrf/mrrf_m/); [Interfax, 20 October 2026](https://interfax.com/newsroom/top-stories/119622/); [Interfax, 7 December 2026](https://interfax.com/newsroom/top-stories/120194/).",
+    ],
+  },
+];
+
 const france1945FrancDevaluationGoldRevaluation: Section[] = [
   {
     heading: "",
@@ -6207,6 +6270,7 @@ const france1945FrancDevaluationGoldRevaluation: Section[] = [
 ];
 
 const bodies: Record<string, Section[]> = {
+  "blog/soviet-gold-reserves-1991-collapse": sovietGoldReserves1991Collapse,
   "blog/france-1945-franc-devaluation-gold-revaluation": france1945FrancDevaluationGoldRevaluation,
   "blog/peseta-born-as-real-silver": pesetaBornAsRealSilver,
   "blog/collected-gold-1933-revalued": collectedGold1933Revalued,
