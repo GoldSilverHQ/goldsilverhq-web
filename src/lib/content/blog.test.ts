@@ -40,8 +40,8 @@ function bodyWordCount(slug: string) {
 
 describe("blog section", () => {
   it("ships ready posts including the 1980 rules note, LTCM, and Newton with tags and source ids", () => {
-    assert.equal(blogPosts.length, 26);
-    assert.equal(listBlogPosts().length, 26);
+    assert.equal(blogPosts.length, 27);
+    assert.equal(listBlogPosts().length, 27);
     const greenspan = getBlogPost("greenspan-1966-print-money");
     assert.ok(greenspan);
     assert.equal(
@@ -157,6 +157,7 @@ describe("blog section", () => {
     assert.deepEqual(
       blogPostSitemapPaths(),
       [
+        "/blog/france-1945-franc-devaluation-gold-revaluation",
         "/blog/peseta-born-as-real-silver",
         "/blog/collected-gold-1933-revalued",
         "/blog/john-law-banque-royale-1720",
@@ -190,8 +191,8 @@ describe("blog section", () => {
   it("filters by tag and exposes the closed tag set", () => {
     assert.deepEqual([...BLOG_TAGS], ["History", "Metals", "Markets", "Ideas"]);
     assert.deepEqual(activeBlogTags(), ["History", "Metals", "Markets", "Ideas"]);
-    assert.equal(listBlogPostsByTag("History").length, 24);
-    assert.equal(listBlogPostsByTag("Metals").length, 18);
+    assert.equal(listBlogPostsByTag("History").length, 25);
+    assert.equal(listBlogPostsByTag("Metals").length, 19);
     assert.equal(listBlogPostsByTag("Markets").length, 6);
     assert.equal(listBlogPostsByTag("Ideas").length, 3);
   });
