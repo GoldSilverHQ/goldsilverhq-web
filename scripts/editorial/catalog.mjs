@@ -1,3 +1,4 @@
+import { chapters } from "../../src/lib/content/silver-evidence.ts";
 import { archiveStories, archivePath } from "../../src/lib/content/silver-archive.ts";
 import { marketStories, marketPath } from "../../src/lib/content/silver-markets.ts";
 import { readFileSync, writeFileSync } from "node:fs";
@@ -88,6 +89,7 @@ function record(path) {
         ...silver.map((a) => a.keyword),
         gold?.title,
         extra?.question,
+        ...(extra?.feature === "investigation" ? chapters.map((c) => c.title) : []),
         ...(body ?? []).map((s) => s.heading),
       ].filter(Boolean),
     ),

@@ -1,3 +1,4 @@
+import { ogImagePathForRoute } from "@/lib/seo/phase1-sitemap-paths.mjs";
 import { archiveStories, archivePath } from "@/lib/content/silver-archive";
 import { marketStories, marketPath } from "@/lib/content/silver-markets";
 import { SilverArchive } from "@/components/SilverArchive";
@@ -68,7 +69,7 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
                 : changePath(loaderData.change),
         title = seoTitle(w.title),
         description = w.summary;
-      const imagePath = "/og/cards/history-silver.jpg";
+      const imagePath = ogImagePathForRoute(path) || "/og/cards/history-silver.jpg";
       return {
         ...readingHead(path, title, description, imagePath),
         meta: pageShareMeta({ title, description, path, imagePath }),

@@ -1,3 +1,4 @@
+import { SilverInvestigation } from "./SilverInvestigation";
 import { useState } from "react";
 import {
   marketStories,
@@ -93,6 +94,7 @@ function MarketFigure({ id }: { id: string }) {
   );
 }
 export function SilverMarkets({ story: s }: { story: MarketStory }) {
+  if (s.feature === "investigation") return <SilverInvestigation />;
   return (
     <article className="mx-auto max-w-3xl px-4 py-12">
       <Breadcrumb

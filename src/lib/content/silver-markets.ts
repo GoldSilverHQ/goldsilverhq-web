@@ -1,17 +1,26 @@
-export type MarketStory = {
+import { records } from "./silver-sources.ts";
+type MarketBase = {
   id: string;
   slug: string;
   period: string;
   title: string;
   question: string;
   summary: string;
-  sections: [string, string, string][];
-  columns: [string, string, string];
-  rows: [string, string, string][];
+
   sources: [string, string][];
   related: [string, string];
   extra: [string, string];
 };
+export type MarketStory = MarketBase &
+  (
+    | { feature: "investigation" }
+    | {
+        feature?: undefined;
+        sections: [string, string, string][];
+        columns: [string, string, string];
+        rows: [string, string, string][];
+      }
+  );
 export const marketPath = (s: MarketStory) => "/history/silver/" + s.slug;
 export const margins = [
   ["4 May", 16200],
@@ -34,10 +43,6 @@ const london: [string, string] = [
 const report: [string, string] = [
   "iShares Silver Trust · 2025 Form 10-K, Items 1, 1A and financial statements",
   "https://www.sec.gov/Archives/edgar/data/1330568/000143774926006059/slv20251231_10k.htm",
-];
-const filing: [string, string] = [
-  "US Department of Justice · Smith and Nowak, sentencing record",
-  "https://www.justice.gov/archives/opa/pr/former-jp-morgan-precious-metals-traders-sentenced-prison",
 ];
 export const marketStories: MarketStory[] = [
   {
@@ -239,49 +244,12 @@ export const marketStories: MarketStory[] = [
     id: "cases",
     slug: "silver-price-manipulation",
     period: "2008–2025",
+    feature: "investigation",
     title: "Is the silver price manipulated? Evidence from court",
     question: "What do silver spoofing convictions actually prove?",
     summary:
-      "Traders used deceptive orders in silver futures. The court record establishes deliberate misconduct. A permanent ceiling on the silver price is a much bigger claim to test.",
-    sections: [
-      [
-        "The order that was meant to disappear",
-        "Imagine a trader wants to buy ten silver contracts. He places a genuine bid, then posts a much larger offer above the market. Other traders see apparent selling pressure. Someone lowers an asking price and the trader gets his purchase. He cancels the large offer. The apparent supply has done its job without selling an ounce.",
-        "Reverse the sides and a seller can create the appearance of demand. This is a simplified illustration. Real orders are cancelled for legitimate reasons every second. The evidence that matters is the trader’s intention when the order went in, the sequence of trades and the pattern across repeated episodes.",
-      ],
-      [
-        "What happened on the JPMorgan desk",
-        "The US Justice Department described tens of thousands of deceptive sequences involving gold, silver, platinum and palladium futures on the JPMorgan precious metals desk. Its account places the conduct between approximately May 2008 and August 2016. The aggregate count covers all four metals.",
-        "Gregg Smith and Michael Nowak were sentenced in 2023. In August 2025 the Seventh Circuit affirmed the judgments on appeal. For anyone told that sophisticated traders could never use the futures order book to deceive other market participants, that record is a powerful answer.",
-      ],
-      [
-        "Where the $920 million went",
-        "JPMorgan’s 2020 deferred prosecution agreement covered precious metals and US Treasury markets. The total included a criminal penalty, disgorgement and compensation. Describing the whole amount as a silver fine would give a critic an easy way to dismiss a much stronger case.",
-        "The government subsequently said the bank had fulfilled its obligations and the court dismissed the corporate case in 2024. The corporate agreement and the convictions of individuals followed different legal paths. A dismissal after compliance does not erase the trading sequences described at trial.",
-      ],
-      [
-        "The question a conviction leaves open",
-        "A trader can extract money by nudging a price for seconds. A durable suppression theory needs an explanation for how the effect survives the order’s cancellation, why it keeps pointing down and who finances the exposure when buyers demand metal. A criminal verdict gives us no reliable dollar figure for where silver would otherwise trade.",
-        "My objection to the comforting version of this story is simpler. The public sees a price with millisecond precision. It takes years of investigation to learn whether the liquidity behind it was genuine. Anyone defending the integrity of that market should welcome better order-level scrutiny, especially when the firms handling customer business can also benefit from short-term price moves.",
-      ],
-    ],
-    columns: ["Claim", "Evidence", "Limit"],
-    rows: [
-      ["Deceptive orders", "Trial record and appeal", "Specific actors and conduct"],
-      ["$920.2 million", "Corporate agreement", "Multiple markets combined"],
-      ["Permanent cap", "Would require sustained directional impact", "Unproven by these cases"],
-    ],
-    sources: [
-      filing,
-      [
-        "Seventh Circuit · United States v. Nowak et al., 20 August 2025",
-        "https://law.justia.com/cases/federal/appellate-courts/ca7/23-2846/23-2846-2025-08-20.html",
-      ],
-      [
-        "DOJ · JPMorgan agreement, payment breakdown and case disposition",
-        "https://www.justice.gov/criminal/criminal-vns/case/jpmorgan-chase-co-deferred-prosecution-agreement",
-      ],
-    ],
+      "Replay two real COMEX silver trades, examine JPMorgan’s $920 million agreement and test what the evidence says about long-term silver price suppression.",
+    sources: Object.values(records),
     related: ["comex", "silver2011"],
     extra: ["The Hunt brothers and Silver Thursday", "/history/silver/silver-thursday"],
   },

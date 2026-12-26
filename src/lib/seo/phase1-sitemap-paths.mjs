@@ -129,7 +129,7 @@ export function ogCardKey(pathname) {
  */
 export function ogImagePathForRoute(pathname) {
   const clean = String(pathname ?? "/").replace(/\/+$/, "") || "/";
-  if (PHASE1_SET.has(clean)) {
+  if (PHASE1_SET.has(clean) || clean === "/history/silver/silver-price-manipulation") {
     return `/og/cards/${ogCardKey(clean)}.jpg`;
   }
   return "";
