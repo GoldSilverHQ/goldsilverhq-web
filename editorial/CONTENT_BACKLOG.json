@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "silver-shekel",
+      "topic": "How a silver loan worked at Kanesh",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-penny",
+      "topic": "Why a penny once meant silver",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-sterling",
+      "topic": "What did a pound sterling weigh?",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-galleons",
+      "topic": "What crossed the Pacific on the Manila galleons?",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-thaler",
+      "topic": "Why the Maria Theresa thaler travelled so far",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-recoinage",
+      "topic": "Britain’s Great Recoinage",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "research_only"
+    },
+    {
+      "id": "silver-silver2011",
+      "topic": "Why silver approached $50 in 2011 and how margin hikes affected the market",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-funds",
+      "topic": "History of silver ETFs and the creation and redemption of shares",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "gold-idea-points",
+      "topic": "How gold points set the cost of shipping bullion",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/20th-century/classical-gold-standard-end",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-restriction",
+      "topic": "Who could collect gold during the Bank Restriction period?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1797",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-charter",
+      "topic": "What did the Bank Charter Act of 1844 actually limit?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1844",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-genoa",
+      "topic": "How the Genoa conference shaped the gold exchange standard",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1922",
+      "use": "website_draft"
+    },
+    {
+      "id": "gold-idea-clauses",
+      "topic": "Who won the Gold Clause Cases?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1935",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-tripartite",
+      "topic": "How the Tripartite Agreement changed official settlements",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1936",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-pool",
+      "topic": "What happened to the London Gold Pool in March 1968?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1968",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-parities",
+      "topic": "Why did new dollar parities survive the gold window?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1972",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-jamaica",
+      "topic": "What did the Jamaica agreements change for gold?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/history/1976",
+      "use": "research_only"
+    },
+    {
+      "id": "gold-idea-books",
+      "topic": "Who owns the gold behind a Federal Reserve gold certificate?",
+      "cluster": "gold",
+      "status": "planned",
+      "owner": null,
+      "target": "/markets/official-gold-book-value",
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-comex",
+      "topic": "History of COMEX silver futures, contract specifications and delivery",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-london-fix",
+      "topic": "London Silver Fix and the transition to the LBMA Silver Price benchmark",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    },
+    {
+      "id": "silver-cases",
+      "topic": "Silver price manipulation cases, spoofing and documented enforcement actions",
+      "cluster": "silver",
+      "status": "planned",
+      "owner": null,
+      "target": null,
+      "use": "website_draft"
+    }
+  ]
+}

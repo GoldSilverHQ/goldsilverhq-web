@@ -1,0 +1,4231 @@
+{
+  "version": 1,
+  "scope": "Current checkout, including changes awaiting release. Verify live URLs separately.",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Gold, silver, and sound money",
+      "summary": "A short gold and silver dashboard: live prices, estimated ounces mined this year, and the map of sound money and history. Media only.",
+      "kind": "overview",
+      "clusters": [
+        "home"
+      ],
+      "intent": "Gold, silver, and sound money",
+      "topics": []
+    },
+    {
+      "path": "/markets/gold-price-history",
+      "title": "Gold price history",
+      "summary": "Annual US dollar prices and purchasing power since 1960. Compare ounces, gold, silver and inflation.",
+      "kind": "calculator",
+      "clusters": [
+        "markets"
+      ],
+      "intent": "Calculate and compare historical values",
+      "topics": []
+    },
+    {
+      "path": "/markets/silver-price-history",
+      "title": "Silver price history",
+      "summary": "Annual US dollar prices and purchasing power since 1960. Compare ounces, gold, silver and inflation.",
+      "kind": "calculator",
+      "clusters": [
+        "markets"
+      ],
+      "intent": "Calculate and compare historical values",
+      "topics": []
+    },
+    {
+      "path": "/history/gold-standard",
+      "title": "How the gold standard worked and why it ended",
+      "summary": "Who could turn a banknote into gold? Follow the changing rules from British sovereigns to 400-ounce bars, Roosevelt’s revaluation and Nixon’s gold window.",
+      "kind": "pillar",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "How the gold standard worked and why it ended",
+      "topics": []
+    },
+    {
+      "path": "/history/silver/why-silver-flowed-to-china",
+      "title": "Why silver flowed to China",
+      "summary": "A tax bill in Ming China gave silver a buyer far inland. Merchants in Manila found a way to connect that buyer to mines across the Pacific.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Who needed silver after the ship left?",
+      "topics": [
+        "Chinese demand for silver",
+        "Who needed silver after the ship left?"
+      ]
+    },
+    {
+      "path": "/history/silver/latin-monetary-union",
+      "title": "The Latin Monetary Union and its two kinds of silver",
+      "summary": "Five one-franc coins weighed as much as one five-franc coin. The larger coin held 1.625 grams more pure silver. The treaty explains why.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Could you see the difference on a scale?",
+      "topics": [
+        "Latin Monetary Union silver",
+        "Could you see the difference on a scale?"
+      ]
+    },
+    {
+      "path": "/history/silver/germany-gold-standard",
+      "title": "How Germany switched from silver to gold",
+      "summary": "Germany defined the mark in gold and limited what a private creditor had to accept in imperial silver. The 1873 law gave government cash offices a different rule.",
+      "kind": "article",
+      "clusters": [
+        "silver",
+        "gold"
+      ],
+      "intent": "Could a creditor refuse 25 marks in imperial silver?",
+      "topics": [
+        "German silver standard",
+        "Germany chooses gold",
+        "Could a creditor refuse 25 marks in imperial silver?"
+      ]
+    },
+    {
+      "path": "/history/silver/india-silver-rupee-1893",
+      "title": "Why India closed its mints to private silver",
+      "summary": "In June 1893 British India ended free silver coinage. The rupee stayed silver, but a bullion owner lost the right to turn metal into rupees on demand.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "What did the mint still accept?",
+      "topics": [
+        "India silver rupee 1893",
+        "What did the mint still accept?"
+      ]
+    },
+    {
+      "path": "/history/silver/mexico-silver-peso-1905",
+      "title": "When Mexico left the silver standard",
+      "summary": "Mexico adopted a gold standard in 1905. The transition rules put a surprising price on an old ten-peso gold coin and changed who could have bullion coined.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "What was an old ten-peso gold piece worth?",
+      "topics": [
+        "Mexico silver standard 1905",
+        "What was an old ten-peso gold piece worth?"
+      ]
+    },
+    {
+      "path": "/history/silver/last-silver-coins-by-country",
+      "title": "When did countries stop using silver coins?",
+      "summary": "Compare six countries by denomination, silver content and date. See why a coin’s last silver issue and its withdrawal can be years apart.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "last circulating silver coins by country",
+      "topics": [
+        "last circulating silver coins by country"
+      ]
+    },
+    {
+      "path": "/history/silver/silver-certificate-vs-federal-reserve-note",
+      "title": "Silver certificate vs. Federal Reserve note",
+      "summary": "Both one-dollar notes could buy the same lunch. Only one carried a silver claim. Follow that claim from silver dollars to bullion and its final day in 1968.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "silver certificate vs Federal Reserve note",
+      "topics": [
+        "silver certificate vs Federal Reserve note"
+      ]
+    },
+    {
+      "path": "/history",
+      "title": "Sound Money History: From Coinage to 1971",
+      "summary": "What happened when money was metal, paper, or both. A documentary path through coinage, banks, crises, and statute—from ancient coinage to the 1971 gold-window close.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Sound Money History: From Coinage to 1971",
+      "topics": []
+    },
+    {
+      "path": "/history/year",
+      "title": "Sound money by year",
+      "summary": "One short page for every year from 1776 through 1980, plus a few earlier hinges. A note and one picture. No forecast.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Sound money by year",
+      "topics": []
+    },
+    {
+      "path": "/history/312",
+      "title": "312: Solidus",
+      "summary": "In the 310s Constantine’s mint settles on a gold solidus of tightly held weight. Silver had already been washed thin.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "312: Solidus",
+      "topics": []
+    },
+    {
+      "path": "/history/1545",
+      "title": "1545: Potosí",
+      "summary": "Cerro Rico starts feeding silver into Atlantic and Pacific trade.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1545: Potosí",
+      "topics": []
+    },
+    {
+      "path": "/history/1609",
+      "title": "1609: Bank of Amsterdam",
+      "summary": "The Wisselbank takes mixed coin and credits a bank guilder merchants can transfer.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1609: Bank of Amsterdam",
+      "topics": []
+    },
+    {
+      "path": "/history/1640",
+      "title": "1640: Mint deposits seized",
+      "summary": "Charles I seizes merchants’ bullion stored in the Tower mint. A royal warehouse is not a safe warehouse.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1640: Mint deposits seized",
+      "topics": []
+    },
+    {
+      "path": "/history/1672",
+      "title": "1672: Stop of the Exchequer",
+      "summary": "Payments stop on much of the royal debt that goldsmith-bankers had treated as a safe asset.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1672: Stop of the Exchequer",
+      "topics": []
+    },
+    {
+      "path": "/history/1694",
+      "title": "1694: Bank of England",
+      "summary": "A war loan and a note issue. Not a copy of Amsterdam’s giro.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1694: Bank of England",
+      "topics": []
+    },
+    {
+      "path": "/history/1716",
+      "title": "1716: Banque Générale",
+      "summary": "Law founds a bank whose notes are payable in coin under stated rules. The Mississippi collapse is 1720.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1716: Banque Générale",
+      "topics": []
+    },
+    {
+      "path": "/history/1720",
+      "title": "1720: Mississippi Bubble",
+      "summary": "John Law’s notes and Mississippi shares break in the same year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1720: Mississippi Bubble",
+      "topics": []
+    },
+    {
+      "path": "/history/1775",
+      "title": "1775: Continental paper authorized",
+      "summary": "Continental currency is first authorized this year. The two-dollar note that promises Spanish milled dollars, or gold or silver, is dated 17 February 1776.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1775: Continental paper authorized",
+      "topics": []
+    },
+    {
+      "path": "/history/1776",
+      "title": "1776: Continental paper",
+      "summary": "Independence, new Continental notes, and a book that still treated gold and silver as money.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1776: Continental paper",
+      "topics": []
+    },
+    {
+      "path": "/history/1777",
+      "title": "1777: A mint on paper",
+      "summary": "A committee wanted the Treasury Board to plan a mint while the war was still underway.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1777: A mint on paper",
+      "topics": []
+    },
+    {
+      "path": "/history/1778",
+      "title": "1778: A French signature behind the war effort",
+      "summary": "The American war effort acquired a formal ally and a channel for support from overseas.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1778: A French signature behind the war effort",
+      "topics": []
+    },
+    {
+      "path": "/history/1779",
+      "title": "1779: Counting dollars in two ways",
+      "summary": "The paper dollar and the silver dollar still shared a name. They no longer bought the same goods.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1779: Counting dollars in two ways",
+      "topics": []
+    },
+    {
+      "path": "/history/1780",
+      "title": "1780: Forty paper dollars for one in silver",
+      "summary": "Congress put a number on the gulf between Continental paper and the Spanish silver dollar.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1780: Forty paper dollars for one in silver",
+      "topics": []
+    },
+    {
+      "path": "/history/1781",
+      "title": "1781: Hamilton puts coinage inside a bank",
+      "summary": "A wartime banking proposal included an unusual power for the proposed institution.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1781: Hamilton puts coinage inside a bank",
+      "topics": []
+    },
+    {
+      "path": "/history/1782",
+      "title": "1782: Who should pay for a mint?",
+      "summary": "Morris wanted the people bringing metal to the mint to cover the cost of coinage.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1782: Who should pay for a mint?",
+      "topics": []
+    },
+    {
+      "path": "/history/1783",
+      "title": "1783: Peace leaves a bill abroad",
+      "summary": "Independence left the United States with debts to creditors across the Atlantic.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1783: Peace leaves a bill abroad",
+      "topics": []
+    },
+    {
+      "path": "/history/1784",
+      "title": "1784: Jefferson starts with a familiar coin",
+      "summary": "Jefferson combined a decimal system with a coin Americans already recognized.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1784: Jefferson starts with a familiar coin",
+      "topics": []
+    },
+    {
+      "path": "/history/1785",
+      "title": "1785: A decimal dollar takes shape",
+      "summary": "A committee of Congress proposed a silver dollar divided by powers of ten.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1785: A decimal dollar takes shape",
+      "topics": []
+    },
+    {
+      "path": "/history/1786",
+      "title": "1786: Planning a national mint",
+      "summary": "The Board of Treasury presented Congress with a plan for turning the dollar from a unit of account into a coin.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1786: Planning a national mint",
+      "topics": []
+    },
+    {
+      "path": "/history/1787",
+      "title": "1787: The Fugio cent contract",
+      "summary": "Congress turned to a private contractor to supply the nation with copper change.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1787: The Fugio cent contract",
+      "topics": []
+    },
+    {
+      "path": "/history/1788",
+      "title": "1788: Who could coin money?",
+      "summary": "Ratification settled where the power to coin money would sit in the new federal system.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1788: Who could coin money?",
+      "topics": []
+    },
+    {
+      "path": "/history/1789",
+      "title": "1789: The Treasury takes shape",
+      "summary": "The new federal government gave the work of receiving, recording and paying public money a permanent home.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1789: The Treasury takes shape",
+      "topics": []
+    },
+    {
+      "path": "/history/1790",
+      "title": "1790: Assignats",
+      "summary": "Revolutionary France recasts land-tied paper as everyday money. A September issue is called a ceiling. It does not hold.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1790: Assignats",
+      "topics": []
+    },
+    {
+      "path": "/history/1791",
+      "title": "1791: Hamilton’s mint report",
+      "summary": "Hamilton’s 1791 report argues for a dollar in gold and silver. The Coinage Act that writes it into law is 1792.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1791: Hamilton’s mint report",
+      "topics": []
+    },
+    {
+      "path": "/history/1792",
+      "title": "1792: Coinage Act",
+      "summary": "Congress writes gold and silver into the dollar at a fixed mint ratio.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1792: Coinage Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1793",
+      "title": "1793: Philadelphia delivers copper cents",
+      "summary": "The new US Mint began supplying everyday change in copper.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1793: Philadelphia delivers copper cents",
+      "topics": []
+    },
+    {
+      "path": "/history/1794",
+      "title": "1794: The first US silver dollar",
+      "summary": "The United States Mint struck its first dollar coins in 1794.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1794: The first US silver dollar",
+      "topics": []
+    },
+    {
+      "path": "/history/1795",
+      "title": "1795: A job at the Mint’s scales",
+      "summary": "In October the Mint hired its first two women to work as adjusters.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1795: A job at the Mint’s scales",
+      "topics": []
+    },
+    {
+      "path": "/history/1796",
+      "title": "1796: Bimetallic dollar in force",
+      "summary": "In 1796 the Coinage Act of 1792 is already law, at a mint ratio of 15 to 1. France is still on the assignats. England has not stopped gold payout.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1796: Bimetallic dollar in force",
+      "topics": []
+    },
+    {
+      "path": "/history/1797",
+      "title": "1797: Bank Restriction",
+      "summary": "The Bank of England stops paying gold for its notes. The pound keeps its name.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1797: Bank Restriction",
+      "topics": []
+    },
+    {
+      "path": "/history/1798",
+      "title": "1798: Bank not paying gold",
+      "summary": "In 1798 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1798: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1799",
+      "title": "1799: Bank not paying gold",
+      "summary": "In 1799 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1799: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1800",
+      "title": "1800: Bank not paying gold",
+      "summary": "In 1800 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1800: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1801",
+      "title": "1801: Bank not paying gold",
+      "summary": "In 1801 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1801: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1802",
+      "title": "1802: Bank not paying gold",
+      "summary": "In 1802 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1802: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1803",
+      "title": "1803: Bank not paying gold",
+      "summary": "In 1803 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1803: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1804",
+      "title": "1804: Bank not paying gold",
+      "summary": "In 1804 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1804: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1805",
+      "title": "1805: Bank not paying gold",
+      "summary": "In 1805 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1805: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1806",
+      "title": "1806: Bank not paying gold",
+      "summary": "In 1806 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1806: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1807",
+      "title": "1807: Bank not paying gold",
+      "summary": "In 1807 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1807: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1808",
+      "title": "1808: Bank not paying gold",
+      "summary": "In 1808 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1808: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1809",
+      "title": "1809: Bank not paying gold",
+      "summary": "In 1809 the Bank of England is still not paying gold for its notes. The stop began in February 1797. The Bullion Report is 1810.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1809: Bank not paying gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1810",
+      "title": "1810: Bullion Report",
+      "summary": "The Bullion Report argues from the gold premium that the paper pound had depreciated. Resumption is not this year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1810: Bullion Report",
+      "topics": []
+    },
+    {
+      "path": "/history/1811",
+      "title": "1811: First Bank ends",
+      "summary": "The charter of the First Bank of the United States runs out in 1811. England is still not paying gold. The Second Bank is 1816.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1811: First Bank ends",
+      "topics": []
+    },
+    {
+      "path": "/history/1812",
+      "title": "1812: Before the war borrowing began",
+      "summary": "On January 1, 1812, outstanding US federal debt stood at $45.21 million, down 5.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1812: Before the war borrowing began",
+      "topics": []
+    },
+    {
+      "path": "/history/1813",
+      "title": "1813: The first wartime increase",
+      "summary": "On January 1, 1813, outstanding US federal debt stood at $55.96 million, up 23.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1813: The first wartime increase",
+      "topics": []
+    },
+    {
+      "path": "/history/1814",
+      "title": "1814: A $25 million jump",
+      "summary": "On January 1, 1814, outstanding US federal debt stood at $81.49 million, up 45.6% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1814: A $25 million jump",
+      "topics": []
+    },
+    {
+      "path": "/history/1815",
+      "title": "1815: Just short of $100 million",
+      "summary": "On January 1, 1815, outstanding US federal debt stood at $99.83 million, up 22.5% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1815: Just short of $100 million",
+      "topics": []
+    },
+    {
+      "path": "/history/1816",
+      "title": "1816: Second Bank chartered",
+      "summary": "Congress charters the Second Bank of the United States for twenty years. It is not a modern central bank.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1816: Second Bank chartered",
+      "topics": []
+    },
+    {
+      "path": "/history/1817",
+      "title": "1817: The balance turns down",
+      "summary": "On January 1, 1817, outstanding US federal debt stood at $123.49 million, down 3.0% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1817: The balance turns down",
+      "topics": []
+    },
+    {
+      "path": "/history/1818",
+      "title": "1818: A $20 million decline",
+      "summary": "On January 1, 1818, outstanding US federal debt stood at $103.47 million, down 16.2% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1818: A $20 million decline",
+      "topics": []
+    },
+    {
+      "path": "/history/1819",
+      "title": "1819: Peel’s Act",
+      "summary": "Peel’s Act sets the path back to convertibility. Full gold payout is 1821, not this year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1819: Peel’s Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1820",
+      "title": "1820: Path back to gold",
+      "summary": "Peel’s Act has set the path. The Bank of England is not yet paying gold in full. That resumption is 1821.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1820: Path back to gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1821",
+      "title": "1821: Gold payout resumes",
+      "summary": "The Bank of England pays gold for its notes again. Restriction ends.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1821: Gold payout resumes",
+      "topics": [
+        "Britain resumes gold payments"
+      ]
+    },
+    {
+      "path": "/history/1822",
+      "title": "1822: An interruption in the paydown",
+      "summary": "On January 1, 1822, outstanding US federal debt stood at $93.55 million, up 4.0% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1822: An interruption in the paydown",
+      "topics": []
+    },
+    {
+      "path": "/history/1823",
+      "title": "1823: Reversing most of the increase",
+      "summary": "On January 1, 1823, outstanding US federal debt stood at $90.88 million, down 2.9% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1823: Reversing most of the increase",
+      "topics": []
+    },
+    {
+      "path": "/history/1824",
+      "title": "1824: The last reading above $90 million",
+      "summary": "On January 1, 1824, outstanding US federal debt stood at $90.27 million, down 0.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1824: The last reading above $90 million",
+      "topics": []
+    },
+    {
+      "path": "/history/1825",
+      "title": "1825: A larger step toward repayment",
+      "summary": "On January 1, 1825, outstanding US federal debt stood at $83.79 million, down 7.2% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1825: A larger step toward repayment",
+      "topics": []
+    },
+    {
+      "path": "/history/1826",
+      "title": "1826: Approaching the 1814 balance",
+      "summary": "On January 1, 1826, outstanding US federal debt stood at $81.05 million, down 3.3% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1826: Approaching the 1814 balance",
+      "topics": []
+    },
+    {
+      "path": "/history/1827",
+      "title": "1827: Below $75 million",
+      "summary": "On January 1, 1827, outstanding US federal debt stood at $73.99 million, down 8.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1827: Below $75 million",
+      "topics": []
+    },
+    {
+      "path": "/history/1828",
+      "title": "1828: A quarter off in four years",
+      "summary": "On January 1, 1828, outstanding US federal debt stood at $67.48 million, down 8.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1828: A quarter off in four years",
+      "topics": []
+    },
+    {
+      "path": "/history/1829",
+      "title": "1829: A faster descent below $60 million",
+      "summary": "On January 1, 1829, outstanding US federal debt stood at $58.42 million, down 13.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1829: A faster descent below $60 million",
+      "topics": []
+    },
+    {
+      "path": "/history/1830",
+      "title": "1830: Back below $50 million",
+      "summary": "On January 1, 1830, outstanding US federal debt stood at $48.57 million, down 16.9% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1830: Back below $50 million",
+      "topics": []
+    },
+    {
+      "path": "/history/1831",
+      "title": "1831: Less than half the 1825 debt",
+      "summary": "On January 1, 1831, outstanding US federal debt stood at $39.12 million, down 19.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1831: Less than half the 1825 debt",
+      "topics": []
+    },
+    {
+      "path": "/history/1832",
+      "title": "1832: Jackson vetoes the Bank",
+      "summary": "The President blocks a new charter for the Second Bank of the United States.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1832: Jackson vetoes the Bank",
+      "topics": []
+    },
+    {
+      "path": "/history/1833",
+      "title": "1833: Deposits leave the Bank",
+      "summary": "The 1832 veto stands. In 1833 and 1834 the Treasury moves federal deposits from the Second Bank to state banks.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1833: Deposits leave the Bank",
+      "topics": []
+    },
+    {
+      "path": "/history/1834",
+      "title": "1834: Mint ratio moves",
+      "summary": "Congress changes the gold content of the eagle. The mint ratio moves from 15 to 1 toward roughly 16 to 1.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1834: Mint ratio moves",
+      "topics": []
+    },
+    {
+      "path": "/history/1835",
+      "title": "1835: New ratio, old charter",
+      "summary": "The 1834 mint ratio is already in force. The Second Bank’s charter runs one more year. The Specie Circular is 1836.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1835: New ratio, old charter",
+      "topics": []
+    },
+    {
+      "path": "/history/1836",
+      "title": "1836: Specie Circular",
+      "summary": "Public land must be paid in gold or silver. The Second Bank’s federal charter expires the same year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1836: Specie Circular",
+      "topics": []
+    },
+    {
+      "path": "/history/1837",
+      "title": "1837: Panic",
+      "summary": "A panic year. Specie payments were suspended in many places. The causes were several, not one slogan.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1837: Panic",
+      "topics": []
+    },
+    {
+      "path": "/history/1838",
+      "title": "1838: A small base magnifies the rebound",
+      "summary": "On January 1, 1838, outstanding US federal debt stood at $3.31 million, up 881.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1838: A small base magnifies the rebound",
+      "topics": []
+    },
+    {
+      "path": "/history/1839",
+      "title": "1839: The return to eight figures",
+      "summary": "On January 1, 1839, outstanding US federal debt stood at $10.43 million, up 215.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1839: The return to eight figures",
+      "topics": []
+    },
+    {
+      "path": "/history/1840",
+      "title": "1840: A brief reversal",
+      "summary": "On January 1, 1840, outstanding US federal debt stood at $3.57 million, down 65.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1840: A brief reversal",
+      "topics": []
+    },
+    {
+      "path": "/history/1841",
+      "title": "1841: A rebound from the 1840 low",
+      "summary": "On January 1, 1841, outstanding US federal debt stood at $5.25 million, up 46.9% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1841: A rebound from the 1840 low",
+      "topics": []
+    },
+    {
+      "path": "/history/1842",
+      "title": "1842: More than doubling in a year",
+      "summary": "On January 1, 1842, outstanding US federal debt stood at $13.59 million, up 158.9% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1842: More than doubling in a year",
+      "topics": []
+    },
+    {
+      "path": "/history/1843",
+      "title": "1843: Two Treasury readings in one year",
+      "summary": "On January 1, 1843, outstanding US federal debt stood at $20.20 million, up 48.6% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1843: Two Treasury readings in one year",
+      "topics": []
+    },
+    {
+      "path": "/history/1844",
+      "title": "1844: The first full July comparison",
+      "summary": "On July 1, 1844, outstanding US federal debt stood at $23.46 million, down 28.3% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1844: The first full July comparison",
+      "topics": []
+    },
+    {
+      "path": "/history/1845",
+      "title": "1845: Two years cut the balance in half",
+      "summary": "On July 1, 1845, outstanding US federal debt stood at $15.93 million, down 32.1% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1845: Two years cut the balance in half",
+      "topics": []
+    },
+    {
+      "path": "/history/1846",
+      "title": "1846: The pause before a surge",
+      "summary": "On July 1, 1846, outstanding US federal debt stood at $15.55 million, down 2.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1846: The pause before a surge",
+      "topics": []
+    },
+    {
+      "path": "/history/1847",
+      "title": "1847: A sharp break with the mid-decade lows",
+      "summary": "On July 1, 1847, outstanding US federal debt stood at $38.83 million, up 149.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1847: A sharp break with the mid-decade lows",
+      "topics": []
+    },
+    {
+      "path": "/history/1848",
+      "title": "1848: A second year of expansion",
+      "summary": "On July 1, 1848, outstanding US federal debt stood at $47.04 million, up 21.2% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1848: A second year of expansion",
+      "topics": []
+    },
+    {
+      "path": "/history/1849",
+      "title": "1849: Two new sizes of gold money",
+      "summary": "On March 3, Congress authorized two gold coins at opposite ends of the US denomination scale.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1849: Two new sizes of gold money",
+      "topics": []
+    },
+    {
+      "path": "/history/1850",
+      "title": "1850: A plateau near $63 million",
+      "summary": "On July 1, 1850, outstanding US federal debt stood at $63.45 million, up 0.6% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1850: A plateau near $63 million",
+      "topics": []
+    },
+    {
+      "path": "/history/1851",
+      "title": "1851: A local peak before six declines",
+      "summary": "On July 1, 1851, outstanding US federal debt stood at $68.30 million, up 7.6% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1851: A local peak before six declines",
+      "topics": []
+    },
+    {
+      "path": "/history/1852",
+      "title": "1852: Congress authorizes a California mint",
+      "summary": "Gold from California had to travel a long way to reach the federal mint in Philadelphia.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1852: Congress authorizes a California mint",
+      "topics": []
+    },
+    {
+      "path": "/history/1853",
+      "title": "1853: New York gets an assay office",
+      "summary": "Congress authorized a federal assay office in New York on March 3.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1853: New York gets an assay office",
+      "topics": []
+    },
+    {
+      "path": "/history/1854",
+      "title": "1854: California gold becomes local coin",
+      "summary": "The new San Francisco Mint brought a federal coining press much closer to the California goldfields.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1854: California gold becomes local coin",
+      "topics": []
+    },
+    {
+      "path": "/history/1855",
+      "title": "1855: Close to half the 1851 balance",
+      "summary": "On July 1, 1855, outstanding US federal debt stood at $35.59 million, down 15.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1855: Close to half the 1851 balance",
+      "topics": []
+    },
+    {
+      "path": "/history/1856",
+      "title": "1856: Below $32 million by a narrow margin",
+      "summary": "On July 1, 1856, outstanding US federal debt stood at $31.97 million, down 10.2% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1856: Below $32 million by a narrow margin",
+      "topics": []
+    },
+    {
+      "path": "/history/1857",
+      "title": "1857: Foreign coins lose legal tender status",
+      "summary": "Congress withdrew the legal tender status of foreign coins in the United States.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1857: Foreign coins lose legal tender status",
+      "topics": []
+    },
+    {
+      "path": "/history/1858",
+      "title": "1858: After the 1857 low",
+      "summary": "On July 1, 1858, outstanding US federal debt stood at $44.91 million, up 56.5% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1858: After the 1857 low",
+      "topics": []
+    },
+    {
+      "path": "/history/1859",
+      "title": "1859: Twice the recent low",
+      "summary": "On July 1, 1859, outstanding US federal debt stood at $58.50 million, up 30.2% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1859: Twice the recent low",
+      "topics": []
+    },
+    {
+      "path": "/history/1860",
+      "title": "1860: The last July reading before the Civil War",
+      "summary": "On July 1, 1860, outstanding US federal debt stood at $64.84 million, up 10.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1860: The last July reading before the Civil War",
+      "topics": []
+    },
+    {
+      "path": "/history/1861",
+      "title": "1861: Specie suspension",
+      "summary": "In December, banks suspend specie payments. Gold still prices customs and foreign exchange. Greenbacks are next February.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1861: Specie suspension",
+      "topics": []
+    },
+    {
+      "path": "/history/1862",
+      "title": "1862: Legal Tender Act",
+      "summary": "Congress authorizes United States Notes. The paper dollar floats below gold.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1862: Legal Tender Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1863",
+      "title": "1863: Greenbacks below gold",
+      "summary": "In 1863 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1863: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1864",
+      "title": "1864: Greenbacks below gold",
+      "summary": "In 1864 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1864: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1865",
+      "title": "1865: Greenbacks below gold",
+      "summary": "In 1865 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1865: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1866",
+      "title": "1866: Greenbacks below gold",
+      "summary": "In 1866 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1866: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1867",
+      "title": "1867: Greenbacks below gold",
+      "summary": "In 1867 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1867: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1868",
+      "title": "1868: Greenbacks below gold",
+      "summary": "In 1868 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1868: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1869",
+      "title": "1869: Greenbacks below gold",
+      "summary": "In 1869 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1869: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1870",
+      "title": "1870: Greenbacks below gold",
+      "summary": "In 1870 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1870: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1871",
+      "title": "1871: Greenbacks below gold",
+      "summary": "In 1871 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1871: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1872",
+      "title": "1872: Greenbacks below gold",
+      "summary": "In 1872 United States Notes are legal tender. The Treasury is not redeeming them in gold on demand. The Act that names a resumption date is still 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1872: Greenbacks below gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1873",
+      "title": "1873: Coinage Act",
+      "summary": "The standard silver dollar is dropped from the coinage list.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1873: Coinage Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1874",
+      "title": "1874: Silver dollar already off the list",
+      "summary": "The standard silver dollar is already off the coinage list. The statute that names a resumption date has not been passed. That Act is 1875.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1874: Silver dollar already off the list",
+      "topics": []
+    },
+    {
+      "path": "/history/1875",
+      "title": "1875: Resumption Act",
+      "summary": "The Specie Payment Resumption Act names 1 January 1879. This is not the day payments resume.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1875: Resumption Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1876",
+      "title": "1876: A decline ahead of resumption",
+      "summary": "On July 1, 1876, outstanding US federal debt stood at $2,180.40 million, down 2.3% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1876: A decline ahead of resumption",
+      "topics": []
+    },
+    {
+      "path": "/history/1877",
+      "title": "1877: A partial reversal before 1879",
+      "summary": "On July 1, 1877, outstanding US federal debt stood at $2,205.30 million, up 1.1% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1877: A partial reversal before 1879",
+      "topics": []
+    },
+    {
+      "path": "/history/1878",
+      "title": "1878: The Bland–Allison Act and the return of the silver dollar",
+      "summary": "Congress brought back the standard silver dollar in 1878. It kept the decision over how much silver to monetize in Washington.",
+      "kind": "year",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Bland Allison Act",
+      "topics": [
+        "Bland Allison Act"
+      ]
+    },
+    {
+      "path": "/history/1879",
+      "title": "1879: Specie resumption",
+      "summary": "On 1 January, United States Notes are again treated as gold at par in practice.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1879: Specie resumption",
+      "topics": [
+        "The US resumes specie payments"
+      ]
+    },
+    {
+      "path": "/history/1880",
+      "title": "1880: A $229 million reduction",
+      "summary": "On July 1, 1880, outstanding US federal debt stood at $2,120.42 million, down 9.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1880: A $229 million reduction",
+      "topics": []
+    },
+    {
+      "path": "/history/1881",
+      "title": "1881: Approaching $2 billion",
+      "summary": "On July 1, 1881, outstanding US federal debt stood at $2,069.01 million, down 2.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1881: Approaching $2 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1882",
+      "title": "1882: Through the $2 billion threshold",
+      "summary": "On July 1, 1882, outstanding US federal debt stood at $1,918.31 million, down 7.3% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1882: Through the $2 billion threshold",
+      "topics": []
+    },
+    {
+      "path": "/history/1883",
+      "title": "1883: A slower pace of reduction",
+      "summary": "On July 1, 1883, outstanding US federal debt stood at $1,884.17 million, down 1.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1883: A slower pace of reduction",
+      "topics": []
+    },
+    {
+      "path": "/history/1884",
+      "title": "1884: Five successive declines",
+      "summary": "On July 1, 1884, outstanding US federal debt stood at $1,830.53 million, down 2.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1884: Five successive declines",
+      "topics": []
+    },
+    {
+      "path": "/history/1885",
+      "title": "1885: A break in the downward run",
+      "summary": "On July 1, 1885, outstanding US federal debt stood at $1,863.96 million, up 1.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1885: A break in the downward run",
+      "topics": []
+    },
+    {
+      "path": "/history/1886",
+      "title": "1886: Below $1.8 billion",
+      "summary": "On July 1, 1886, outstanding US federal debt stood at $1,775.06 million, down 4.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1886: Below $1.8 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1887",
+      "title": "1887: Another nine figures come off the debt",
+      "summary": "On July 1, 1887, outstanding US federal debt stood at $1,657.60 million, down 6.6% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1887: Another nine figures come off the debt",
+      "topics": []
+    },
+    {
+      "path": "/history/1888",
+      "title": "1888: A modest rise after two large declines",
+      "summary": "On July 1, 1888, outstanding US federal debt stood at $1,692.86 million, up 2.1% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1888: A modest rise after two large declines",
+      "topics": []
+    },
+    {
+      "path": "/history/1889",
+      "title": "1889: Ten years after resumption",
+      "summary": "On July 1, 1889, outstanding US federal debt stood at $1,619.05 million, down 4.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1889: Ten years after resumption",
+      "topics": []
+    },
+    {
+      "path": "/history/1890",
+      "title": "1890: The Sherman Silver Purchase Act of 1890",
+      "summary": "Congress switched from a dollar budget to a monthly target of 4.5 million ounces. The Treasury paid for the silver with new notes.",
+      "kind": "year",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Sherman Silver Purchase Act",
+      "topics": [
+        "Sherman Silver Purchase Act"
+      ]
+    },
+    {
+      "path": "/history/1891",
+      "title": "1891: A narrow move below $1.55 billion",
+      "summary": "On July 1, 1891, outstanding US federal debt stood at $1,546.00 million, down 0.4% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1891: A narrow move below $1.55 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1892",
+      "title": "1892: The balance edges back up",
+      "summary": "On July 1, 1892, outstanding US federal debt stood at $1,588.46 million, up 2.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1892: The balance edges back up",
+      "topics": []
+    },
+    {
+      "path": "/history/1893",
+      "title": "1893: Sherman duty repealed",
+      "summary": "A panic year. The Sherman silver-purchase duty is repealed.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1893: Sherman duty repealed",
+      "topics": []
+    },
+    {
+      "path": "/history/1894",
+      "title": "1894: Back above the 1889 balance",
+      "summary": "On July 1, 1894, outstanding US federal debt stood at $1,632.25 million, up 5.6% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1894: Back above the 1889 balance",
+      "topics": []
+    },
+    {
+      "path": "/history/1895",
+      "title": "1895: A second advance after 1893",
+      "summary": "On July 1, 1895, outstanding US federal debt stood at $1,676.12 million, up 2.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1895: A second advance after 1893",
+      "topics": []
+    },
+    {
+      "path": "/history/1896",
+      "title": "1896: Cross of Gold and the fight for free silver",
+      "summary": "William Jennings Bryan wanted the Mint open to silver at 16 to 1. What would that have meant for a farmer, a saver and a bullion owner?",
+      "kind": "year",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Free Silver movement",
+      "topics": [
+        "Free Silver movement"
+      ]
+    },
+    {
+      "path": "/history/1897",
+      "title": "1897: Crossing $1.8 billion again",
+      "summary": "On July 1, 1897, outstanding US federal debt stood at $1,817.67 million, up 2.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1897: Crossing $1.8 billion again",
+      "topics": []
+    },
+    {
+      "path": "/history/1898",
+      "title": "1898: A dip below the threshold",
+      "summary": "On July 1, 1898, outstanding US federal debt stood at $1,796.53 million, down 1.2% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1898: A dip below the threshold",
+      "topics": []
+    },
+    {
+      "path": "/history/1899",
+      "title": "1899: Within $9 million of $2 billion",
+      "summary": "On July 1, 1899, outstanding US federal debt stood at $1,991.93 million, up 10.9% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1899: Within $9 million of $2 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1900",
+      "title": "1900: Gold Standard Act",
+      "summary": "Statute defines the dollar in gold: 25.8 grains, nine-tenths fine.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1900: Gold Standard Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1901",
+      "title": "1901: Little movement after the gold law",
+      "summary": "On July 1, 1901, outstanding US federal debt stood at $2,143.33 million, up 0.3% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1901: Little movement after the gold law",
+      "topics": []
+    },
+    {
+      "path": "/history/1902",
+      "title": "1902: A second small increase",
+      "summary": "On July 1, 1902, outstanding US federal debt stood at $2,158.61 million, up 0.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1902: A second small increase",
+      "topics": []
+    },
+    {
+      "path": "/history/1903",
+      "title": "1903: Back above $2.2 billion",
+      "summary": "On July 1, 1903, outstanding US federal debt stood at $2,202.46 million, up 2.0% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1903: Back above $2.2 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1904",
+      "title": "1904: A larger addition to the balance",
+      "summary": "On July 1, 1904, outstanding US federal debt stood at $2,264.00 million, up 2.8% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1904: A larger addition to the balance",
+      "topics": []
+    },
+    {
+      "path": "/history/1905",
+      "title": "1905: A pause near $2.27 billion",
+      "summary": "On July 1, 1905, outstanding US federal debt stood at $2,274.62 million, up 0.5% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1905: A pause near $2.27 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1906",
+      "title": "1906: The balance passes $2.3 billion",
+      "summary": "On July 1, 1906, outstanding US federal debt stood at $2,337.16 million, up 2.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1906: The balance passes $2.3 billion",
+      "topics": []
+    },
+    {
+      "path": "/history/1907",
+      "title": "1907: Panic of 1907",
+      "summary": "A New York scramble, a private rescue, and no public central bank yet.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1907: Panic of 1907",
+      "topics": []
+    },
+    {
+      "path": "/history/1908",
+      "title": "1908: Aldrich-Vreeland",
+      "summary": "Groups of national banks may issue emergency currency against more than government bonds. The same law funds a monetary commission. The Fed is 1913.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1908: Aldrich-Vreeland",
+      "topics": []
+    },
+    {
+      "path": "/history/1909",
+      "title": "1909: A slowdown after the panic years",
+      "summary": "On July 1, 1909, outstanding US federal debt stood at $2,639.55 million, up 0.5% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1909: A slowdown after the panic years",
+      "topics": []
+    },
+    {
+      "path": "/history/1910",
+      "title": "1910: Two years of small increases",
+      "summary": "On July 1, 1910, outstanding US federal debt stood at $2,652.67 million, up 0.5% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1910: Two years of small increases",
+      "topics": []
+    },
+    {
+      "path": "/history/1911",
+      "title": "1911: A return to nine-figure increases",
+      "summary": "On July 1, 1911, outstanding US federal debt stood at $2,765.60 million, up 4.3% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1911: A return to nine-figure increases",
+      "topics": []
+    },
+    {
+      "path": "/history/1912",
+      "title": "1912: Past the postwar high of 1866",
+      "summary": "On July 1, 1912, outstanding US federal debt stood at $2,868.37 million, up 3.7% from a year earlier.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1912: Past the postwar high of 1866",
+      "topics": []
+    },
+    {
+      "path": "/history/1913",
+      "title": "1913: Federal Reserve Act",
+      "summary": "Wilson signs the act on 23 December. A public central bank, after the 1907 scramble.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1913: Federal Reserve Act",
+      "topics": []
+    },
+    {
+      "path": "/history/1914",
+      "title": "1914: Gold standard breaks",
+      "summary": "War finance stops the peacetime rules: convertibility and gold shipment.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1914: Gold standard breaks",
+      "topics": []
+    },
+    {
+      "path": "/history/1915",
+      "title": "1915: A small change before the wartime surge",
+      "summary": "Two years after the US price series begins, the average basket still cost close to its 1913 price.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1915: A small change before the wartime surge",
+      "topics": []
+    },
+    {
+      "path": "/history/1916",
+      "title": "1916: The wartime rise reaches household budgets",
+      "summary": "While the United States was still neutral, the cost of the average American shopping basket began climbing much faster.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1916: The wartime rise reaches household budgets",
+      "topics": []
+    },
+    {
+      "path": "/history/1917",
+      "title": "1917: The first Liberty Loan reaches savers",
+      "summary": "The Treasury asked ordinary households to lend money to the war effort as the value of a dollar at the counter was falling.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1917: The first Liberty Loan reaches savers",
+      "topics": []
+    },
+    {
+      "path": "/history/1918",
+      "title": "1918: The old machine does not return",
+      "summary": "Fighting ends. What does not return is the pre-1914 gold standard: several centres, private convertibility, and gold that moved when the points were hit.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1918: The old machine does not return",
+      "topics": []
+    },
+    {
+      "path": "/history/1919",
+      "title": "1919: The armistice did not reset prices",
+      "summary": "The first full calendar year after the fighting ended in Europe brought another large increase in US consumer prices.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1919: The armistice did not reset prices",
+      "topics": []
+    },
+    {
+      "path": "/history/1920",
+      "title": "1920: The prewar basket doubles in cost",
+      "summary": "The annual US consumer price index reached 20.0, exactly twice its published value for 1914.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1920: The prewar basket doubles in cost",
+      "topics": []
+    },
+    {
+      "path": "/history/1921",
+      "title": "1921: Deflation changes the terms for borrowers",
+      "summary": "A steep decline in consumer prices made cash more valuable after the wartime price surge.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1921: Deflation changes the terms for borrowers",
+      "topics": []
+    },
+    {
+      "path": "/history/1922",
+      "title": "1922: Genoa",
+      "summary": "Genoa sketches a gold-exchange system: hold currencies that are themselves convertible into gold, instead of holding gold. Not the old machine.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1922: Genoa",
+      "topics": []
+    },
+    {
+      "path": "/history/1923",
+      "title": "1923: Weimar",
+      "summary": "The paper mark stops working. The Rentenmark of November restores a usable unit.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1923: Weimar",
+      "topics": []
+    },
+    {
+      "path": "/history/1924",
+      "title": "1924: Mark stopped, parity not restored",
+      "summary": "The paper mark stopped working in 1923. Britain has not restored the pre-war gold parity. That return is 1925.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1924: Mark stopped, parity not restored",
+      "topics": []
+    },
+    {
+      "path": "/history/1925",
+      "title": "1925: Britain’s return to gold bullion",
+      "summary": "In 1925 sterling returned to its pre-war gold parity. Could a person with a pound note still demand a sovereign?",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1925: Britain’s return to gold bullion",
+      "topics": [
+        "The price of admission at the Bank"
+      ]
+    },
+    {
+      "path": "/history/1926",
+      "title": "1926: After the postwar price peak",
+      "summary": "By 1926 the average US price level had recovered from its 1922 low yet remained below its 1920 peak.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1926: After the postwar price peak",
+      "topics": []
+    },
+    {
+      "path": "/history/1927",
+      "title": "1927: A dollar stretches a little further",
+      "summary": "Consumer prices edged down after several years of gradual recovery from the early twenties slump.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1927: A dollar stretches a little further",
+      "topics": []
+    },
+    {
+      "path": "/history/1928",
+      "title": "1928: Five years of relative price stability",
+      "summary": "The American consumer price index in 1928 stood just one tenth of an index point above its 1923 reading.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1928: Five years of relative price stability",
+      "topics": []
+    },
+    {
+      "path": "/history/1929",
+      "title": "1929: A market crash and a flat consumer index",
+      "summary": "The average CPI reading was 17.2 in both years. The October stock market crash belongs to a different price series.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1929: A market crash and a flat consumer index",
+      "topics": []
+    },
+    {
+      "path": "/history/1930",
+      "title": "1930: Bank runs spread as prices fall",
+      "summary": "When the Caldwell financial network broke down in November, trouble moved from one institution to another through correspondent banks.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1930: Bank runs spread as prices fall",
+      "topics": []
+    },
+    {
+      "path": "/history/1931",
+      "title": "1931: Why Britain left the gold standard in 1931",
+      "summary": "A run on sterling put the Bank of England’s gold reserves under pressure. Parliament removed the obligation to sell gold bars in September 1931.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1931: Why Britain left the gold standard in 1931",
+      "topics": [
+        "Britain ends compulsory bullion sales"
+      ]
+    },
+    {
+      "path": "/history/1932",
+      "title": "1932: Britain already off gold",
+      "summary": "Britain left gold in 1931. The United States has not recalled private monetary gold. That order is 1933.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1932: Britain already off gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1933",
+      "title": "1933: Gold recall",
+      "summary": "Order 6102 calls in most private monetary gold. The official price is reset the next year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1933: Gold recall",
+      "topics": []
+    },
+    {
+      "path": "/history/1934",
+      "title": "1934: The Gold Reserve Act and the $35 ounce",
+      "summary": "The Gold Reserve Act put monetary gold in Treasury hands. The Silver Purchase Act gave Roosevelt power to compel delivery of silver. Who was exempt?",
+      "kind": "year",
+      "clusters": [
+        "silver",
+        "gold"
+      ],
+      "intent": "Silver Purchase Act 1934",
+      "topics": [
+        "Silver Purchase Act 1934",
+        "The Gold Reserve Act and the $35 ounce"
+      ]
+    },
+    {
+      "path": "/history/1935",
+      "title": "1935: Gold Clause Cases",
+      "summary": "The Supreme Court upholds the 1933 resolution that voided gold clauses in contracts.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1935: Gold Clause Cases",
+      "topics": []
+    },
+    {
+      "path": "/history/1936",
+      "title": "1936: A higher reserve requirement for banks",
+      "summary": "As consumer prices recovered from their Depression low, the Federal Reserve began raising the share of deposits banks had to hold in reserve.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1936: A higher reserve requirement for banks",
+      "topics": []
+    },
+    {
+      "path": "/history/1937",
+      "title": "1937: A recession inside the recovery",
+      "summary": "The United States slipped into another recession in 1937 while the consumer price level was still well below its pre-crash average.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1937: A recession inside the recovery",
+      "topics": []
+    },
+    {
+      "path": "/history/1938",
+      "title": "1938: The Treasury releases gold reserves",
+      "summary": "The Treasury reversed its policy of keeping incoming gold from adding to bank reserves. The Fed also reduced reserve requirements.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1938: The Treasury releases gold reserves",
+      "topics": []
+    },
+    {
+      "path": "/history/1939",
+      "title": "1939: Three years bring prices full circle",
+      "summary": "The index returned to 13.9, the same annual reading recorded in 1936.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1939: Three years bring prices full circle",
+      "topics": []
+    },
+    {
+      "path": "/history/1940",
+      "title": "1940: What ten years did to cash",
+      "summary": "The average consumer basket cost less in 1940 than in 1930, despite a recovery from the worst of the Depression.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1940: What ten years did to cash",
+      "topics": []
+    },
+    {
+      "path": "/history/1941",
+      "title": "1941: Before the wartime interest rate peg",
+      "summary": "The cost of living rose in 1941, before the Treasury secured a formal wartime commitment to low short-term borrowing rates.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1941: Before the wartime interest rate peg",
+      "topics": []
+    },
+    {
+      "path": "/history/1942",
+      "title": "1942: Silver goes into the wartime nickel",
+      "summary": "Wartime demand for strategic metals changed the composition of the American five-cent coin.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1942: Silver goes into the wartime nickel",
+      "topics": []
+    },
+    {
+      "path": "/history/1943",
+      "title": "1943: A steel cent saves copper",
+      "summary": "A shortage of copper during the war gave the Lincoln cent a silver-gray appearance.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1943: A steel cent saves copper",
+      "topics": []
+    },
+    {
+      "path": "/history/1944",
+      "title": "1944: Bretton Woods",
+      "summary": "The post-war dollar is defined against gold at $35 for official holders. Citizens do not get that window.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1944: Bretton Woods",
+      "topics": [
+        "The agreement at Bretton Woods"
+      ]
+    },
+    {
+      "path": "/history/1945",
+      "title": "1945: The war ends with a higher price level",
+      "summary": "At the end of World War II, a dollar covered substantially less household spending than it had in 1939.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1945: The war ends with a higher price level",
+      "topics": []
+    },
+    {
+      "path": "/history/1946",
+      "title": "1946: Roosevelt appears on the dime",
+      "summary": "The Mint chose the dime to commemorate Franklin D. Roosevelt’s support for the March of Dimes.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1946: Roosevelt appears on the dime",
+      "topics": []
+    },
+    {
+      "path": "/history/1947",
+      "title": "1947: A sharp postwar jump in living costs",
+      "summary": "As wartime conditions receded, US consumer prices rose rapidly. The average index moved from 19.5 to 22.3 in a single year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1947: A sharp postwar jump in living costs",
+      "topics": []
+    },
+    {
+      "path": "/history/1948",
+      "title": "1948: Slower inflation still lifts the grocery bill",
+      "summary": "The annual rise in consumer prices slowed considerably from the previous year. Households still faced a higher bill.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1948: Slower inflation still lifts the grocery bill",
+      "topics": []
+    },
+    {
+      "path": "/history/1949",
+      "title": "1949: A small reversal after four expensive years",
+      "summary": "The average basket became slightly cheaper in 1949. Only a small fraction of the postwar rise was unwound.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1949: A small reversal after four expensive years",
+      "topics": []
+    },
+    {
+      "path": "/history/1950",
+      "title": "1950: The Korean War and the price of borrowing",
+      "summary": "The outbreak of war in Korea renewed the tension between financing the government and limiting inflation.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1950: The Korean War and the price of borrowing",
+      "topics": []
+    },
+    {
+      "path": "/history/1951",
+      "title": "1951: The Treasury and the Fed part ways",
+      "summary": "The March Treasury–Fed Accord gave the Federal Reserve more room to set monetary policy independently of federal borrowing costs.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1951: The Treasury and the Fed part ways",
+      "topics": []
+    },
+    {
+      "path": "/history/1952",
+      "title": "1952: A household budget after the Accord",
+      "summary": "The Treasury and the Fed had separated debt management from monetary policy in 1951. The dollar’s buying power continued to change.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1952: A household budget after the Accord",
+      "topics": []
+    },
+    {
+      "path": "/history/1953",
+      "title": "1953: A quieter year for consumer prices",
+      "summary": "The annual average index increased by just two tenths of a point in 1953.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1953: A quieter year for consumer prices",
+      "topics": []
+    },
+    {
+      "path": "/history/1954",
+      "title": "1954: Where the early fifties price rise stopped",
+      "summary": "By 1954 a three-year comparison showed a modest increase in living costs. Most of it had occurred during the first year.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1954: Where the early fifties price rise stopped",
+      "topics": []
+    },
+    {
+      "path": "/history/1955",
+      "title": "1955: Coin production stops in San Francisco",
+      "summary": "The San Francisco Mint stopped coining in 1955, a century after California gold had drawn a federal branch west.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1955: Coin production stops in San Francisco",
+      "topics": []
+    },
+    {
+      "path": "/history/1956",
+      "title": "1956: The cost of living turns upward again",
+      "summary": "After a small decline in 1955, the US price index passed its previous high.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1956: The cost of living turns upward again",
+      "topics": []
+    },
+    {
+      "path": "/history/1957",
+      "title": "1957: Three years on a fixed income",
+      "summary": "A spending allowance set in 1954 now had to cover a price index of 28.1 instead of 26.9.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1957: Three years on a fixed income",
+      "topics": []
+    },
+    {
+      "path": "/history/1958",
+      "title": "1958: Ten years after the postwar surge",
+      "summary": "A family comparing its budget with 1948 would have seen a substantial increase despite several quiet years.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1958: Ten years after the postwar surge",
+      "topics": []
+    },
+    {
+      "path": "/history/1959",
+      "title": "1959: A memorial replaces the wheat ears",
+      "summary": "The reverse of the Lincoln cent changed in 1959 to mark the anniversary of the president’s birth.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1959: A memorial replaces the wheat ears",
+      "topics": []
+    },
+    {
+      "path": "/history/1960",
+      "title": "1960: A decade under a fixed official gold price",
+      "summary": "The official dollar price of gold stayed at $35 an ounce through the fifties. American consumer prices followed their own course.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1960: A decade under a fixed official gold price",
+      "topics": []
+    },
+    {
+      "path": "/history/1961",
+      "title": "1961: Eight central banks form the London Gold Pool",
+      "summary": "In November eight central banks began pooling gold to defend the London market price near the official dollar parity.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1961: Eight central banks form the London Gold Pool",
+      "topics": [
+        "Eight central banks defend $35"
+      ]
+    },
+    {
+      "path": "/history/1962",
+      "title": "1962: Currency swaps help defend US gold",
+      "summary": "The Federal Reserve began using reciprocal currency arrangements with foreign central banks to ease pressure on American gold reserves.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1962: Currency swaps help defend US gold",
+      "topics": []
+    },
+    {
+      "path": "/history/1963",
+      "title": "1963: Three years of pressure on the dollar",
+      "summary": "The change in US consumer prices since 1960 was small beside the scale of the international effort to defend gold convertibility.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1963: Three years of pressure on the dollar",
+      "topics": []
+    },
+    {
+      "path": "/history/1964",
+      "title": "1964: The Kennedy half dollar enters production",
+      "summary": "Philadelphia and Denver struck the first Kennedy half dollars for circulation in February.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1964: The Kennedy half dollar enters production",
+      "topics": []
+    },
+    {
+      "path": "/history/1965",
+      "title": "1965: Silver leaves the dime and quarter",
+      "summary": "The Coinage Act changed the metal in three familiar US coins. Only the half dollar kept silver in the new design.",
+      "kind": "year",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "when did US coins stop using silver",
+      "topics": [
+        "when did US coins stop using silver"
+      ]
+    },
+    {
+      "path": "/history/1966",
+      "title": "1966: After the switch to clad coinage",
+      "summary": "Dimes and quarters had begun losing their silver content under the 1965 coinage law. Their face values stayed the same while household prices rose.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1966: After the switch to clad coinage",
+      "topics": []
+    },
+    {
+      "path": "/history/1967",
+      "title": "1967: The dollar six years into the Gold Pool",
+      "summary": "Consumer prices had risen in every year since the London Gold Pool began operating.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1967: The dollar six years into the Gold Pool",
+      "topics": []
+    },
+    {
+      "path": "/history/1968",
+      "title": "1968: Two-tier gold market",
+      "summary": "The London Gold Pool collapses in March. The official price stays for central banks. The free price can move away from $35.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1968: Two-tier gold market",
+      "topics": [
+        "Two markets for one metal"
+      ]
+    },
+    {
+      "path": "/history/1969",
+      "title": "1969: Two prices for gold, one household budget",
+      "summary": "After the London Gold Pool broke down in 1968, private gold prices could move away from the official price.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1969: Two prices for gold, one household budget",
+      "topics": []
+    },
+    {
+      "path": "/history/1970",
+      "title": "1970: The last full year before the gold window closed",
+      "summary": "By 1970 the American consumer basket cost almost a third more than it had at the beginning of the sixties.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1970: The last full year before the gold window closed",
+      "topics": []
+    },
+    {
+      "path": "/history/1971",
+      "title": "1971: Gold window closes",
+      "summary": "15 August: the Nixon shock suspends dollar–gold convertibility for foreign officials.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1971: Gold window closes",
+      "topics": []
+    },
+    {
+      "path": "/history/1972",
+      "title": "1972: Smithsonian pegs",
+      "summary": "The official gold price has moved from $35 to $38. A March statute writes $38 into United States law. Major currencies have not yet floated.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1972: Smithsonian pegs",
+      "topics": []
+    },
+    {
+      "path": "/history/1973",
+      "title": "1973: Currencies float",
+      "summary": "Major currencies float. The official dollar price of gold is $42.22. Private gold holding is still restricted.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1973: Currencies float",
+      "topics": [
+        "Major currencies float"
+      ]
+    },
+    {
+      "path": "/history/1974",
+      "title": "1974: Private gold holding returns",
+      "summary": "Statute again allows Americans to hold gold bullion. Convertibility does not return.",
+      "kind": "year",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "1974: Private gold holding returns",
+      "topics": [
+        "Private ownership returns"
+      ]
+    },
+    {
+      "path": "/history/1975",
+      "title": "1975: A second year of sharply higher costs",
+      "summary": "The average consumer basket crossed an index level of 50 after a steep rise in 1974.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1975: A second year of sharply higher costs",
+      "topics": []
+    },
+    {
+      "path": "/history/1976",
+      "title": "1976: Inflation cools without reversing",
+      "summary": "The rise in average prices slowed again in 1976. A household still needed more dollars to keep its purchasing power intact.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1976: Inflation cools without reversing",
+      "topics": []
+    },
+    {
+      "path": "/history/1977",
+      "title": "1977: The price rise gathers speed again",
+      "summary": "The annual average index passed 60 in 1977, compared with 56.9 the year before.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1977: The price rise gathers speed again",
+      "topics": []
+    },
+    {
+      "path": "/history/1978",
+      "title": "1978: Seven years after Nixon’s announcement",
+      "summary": "A 1971 shopping basket now cost roughly three fifths more in dollar terms.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1978: Seven years after Nixon’s announcement",
+      "topics": []
+    },
+    {
+      "path": "/history/1979",
+      "title": "1979: Volcker changes the Fed’s operating approach",
+      "summary": "In October the Federal Reserve announced a shift toward controlling bank reserves as it tried to curb inflation.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1979: Volcker changes the Fed’s operating approach",
+      "topics": []
+    },
+    {
+      "path": "/history/1980",
+      "title": "1980: Silver Thursday",
+      "summary": "A concentrated silver position, a rule change, a March break. The record, not a lesson in what to hold.",
+      "kind": "year",
+      "clusters": [
+        "history"
+      ],
+      "intent": "1980: Silver Thursday",
+      "topics": []
+    },
+    {
+      "path": "/history/vip",
+      "title": "Notable people",
+      "summary": "Financiers, economists, and the politicians who signed the statutes. One short page each, tied to the longer article already on this site.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Notable people",
+      "topics": []
+    },
+    {
+      "path": "/history/vip/john-law",
+      "title": "John Law",
+      "summary": "Regency France fused his note-issuing bank with Mississippi Company shares. Both broke in 1720.",
+      "kind": "biography",
+      "clusters": [
+        "history"
+      ],
+      "intent": "John Law",
+      "topics": []
+    },
+    {
+      "path": "/history/vip/adam-smith",
+      "title": "Adam Smith",
+      "summary": "In 1776 he still described gold and silver as the money trade had selected, and the Bank of Amsterdam as a bank that took coin and did not lend.",
+      "kind": "biography",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Adam Smith",
+      "topics": []
+    },
+    {
+      "path": "/history/vip/alexander-hamilton",
+      "title": "Alexander Hamilton",
+      "summary": "His 1791 mint report argued for a bimetallic dollar. The Coinage Act of 1792 wrote that into statute.",
+      "kind": "biography",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Alexander Hamilton",
+      "topics": []
+    },
+    {
+      "path": "/history/vip/andrew-jackson",
+      "title": "Andrew Jackson",
+      "summary": "In 1832 he vetoed a new charter for the Second Bank of the United States.",
+      "kind": "biography",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Andrew Jackson",
+      "topics": []
+    },
+    {
+      "path": "/history/vip/woodrow-wilson",
+      "title": "Woodrow Wilson",
+      "summary": "On 23 December 1913 he signed the Federal Reserve Act.",
+      "kind": "biography",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Woodrow Wilson",
+      "topics": []
+    },
+    {
+      "path": "/history/vip/ludwig-von-mises",
+      "title": "Ludwig von Mises",
+      "summary": "He argued that a gold standard restrained the issuer. This page reports the argument. It does not adopt it.",
+      "kind": "biography",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Ludwig von Mises",
+      "topics": []
+    },
+    {
+      "path": "/history/ancient",
+      "title": "Ancient Money and Coinage: Metal First, Stamp Second",
+      "summary": "Markets chose gold and silver for tradeability. Coinage from Lydia through Greece to Rome is metal first, stamp second — not a story that starts in 1971.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Ancient Money and Coinage: Metal First, Stamp Second",
+      "topics": []
+    },
+    {
+      "path": "/history/ancient/why-markets-chose-gold-silver",
+      "title": "Why Markets Chose Gold and Silver: Metal First, Mint Later",
+      "summary": "Traders settled large debts in silver by weight long before anyone struck a coin, because the metal survived what cattle, grain, and shells could not.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "why was silver money",
+      "topics": [
+        "why gold and silver used as money",
+        "properties of gold as money",
+        "why is gold money",
+        "commodity money metals",
+        "why was silver money",
+        "Cattle, grain, shells, copper",
+        "Why cattle and grain lost",
+        "Two metals, two jobs",
+        "Metal first, mint later",
+        "Then the mark"
+      ]
+    },
+    {
+      "path": "/history/ancient/lydia-first-coins",
+      "title": "Lydia and the First Coins: Electrum, Stamp, Verification",
+      "summary": "In Lydia, in the seventh and sixth centuries BCE, a punch on electrum let a buyer trust a king’s mark instead of arguing over every grain at the scale.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "first coins lydia",
+      "topics": [
+        "first coins lydia",
+        "croesus coins",
+        "electrum coins",
+        "invention of coinage",
+        "Where and when",
+        "Electrum, punch, and type",
+        "Croesus and separate gold and silver",
+        "What the stamp changed, and what it did not",
+        "A short timeline",
+        "A cheaper check, not a new metal"
+      ]
+    },
+    {
+      "path": "/history/ancient/greece-silver-trade",
+      "title": "Greece: Laurion Silver and the Attic Owl",
+      "summary": "Laurion, Attic owls, silver as the language of the Mediterranean.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Athenian silver owl",
+      "topics": [
+        "athenian owl tetradrachm",
+        "laurion silver mines",
+        "greek silver coins",
+        "attic tetradrachm",
+        "Athenian silver owl",
+        "City mints, not one empire mint",
+        "Laurion and Athenian fiscal power",
+        "The Attic owl tetradrachm",
+        "Trade, tribute, and what silver did",
+        "A short timeline",
+        "A typed silver language"
+      ]
+    },
+    {
+      "path": "/history/ancient/rome-denarius-aureus",
+      "title": "Rome: Denarius, Aureus, and Slow Debasement",
+      "summary": "By the third century, a coin that still passed as silver could be bronze under a wash. The denarius was thinned over generations. Trust in a large payment moved toward the aureus.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Roman silver denarius",
+      "topics": [
+        "roman denarius debasement",
+        "aureus coin",
+        "roman inflation coinage",
+        "antoninianus",
+        "Roman silver denarius",
+        "A gold coin, a silver wage",
+        "The official rate and the metal",
+        "The silver thinned, then the wash",
+        "Armies that had to be paid now",
+        "A short timeline",
+        "The face and the metal"
+      ]
+    },
+    {
+      "path": "/history/ancient/solidus-continuity",
+      "title": "Constantine’s Solidus: Gold that Kept Its Weight",
+      "summary": "In the early fourth century Constantine’s mints settled on a gold coin of about 4.5 grams, and that weight outlasted the western empire as Byzantium’s nomisma.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "solidus coin",
+      "topics": [
+        "solidus coin",
+        "byzantine nomisma",
+        "constantine solidus",
+        "besant gold",
+        "What Constantine changed",
+        "A known weight of gold",
+        "From Rome to Byzantium: the nomisma",
+        "How long a gold weight can last",
+        "A short timeline",
+        "Where the weight held"
+      ]
+    },
+    {
+      "path": "/history/banks-paper",
+      "title": "Banks and Paper Money: From Warehouse Receipts to Notes",
+      "summary": "Paper money begins as a metal warehouse receipt. This chapter follows that claim-check until bank and state notes are no longer warehouse claims.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Banks and Paper Money: From Warehouse Receipts to Notes",
+      "topics": []
+    },
+    {
+      "path": "/history/banks-paper/warehouses-to-public-banks",
+      "title": "From Warehouses to Public Banks",
+      "summary": "In 1640 Charles I seized merchants’ bullion in the Tower because the Crown needed cash for war, and afterward London settled debts with goldsmith notes while the metal stayed put.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "origin of paper money",
+      "topics": [
+        "origin of paper money",
+        "goldsmith receipts",
+        "warehouse receipt banking",
+        "history of bank notes",
+        "A claim check, not a currency",
+        "Private vaults, civic tables, goldsmiths",
+        "When the receipt starts to move",
+        "Why a public bank",
+        "A short timeline",
+        "Why the handoff matters"
+      ]
+    },
+    {
+      "path": "/history/banks-paper/bank-of-amsterdam",
+      "title": "The Bank of Amsterdam (Wisselbank, 1609)",
+      "summary": "Amsterdam’s Wisselbank (1609) took mixed coin and credited a standard bank guilder merchants could transfer on the city’s books (giro). That bank money usually traded at a premium — the agio — over worn street coin.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "bank of amsterdam",
+      "topics": [
+        "bank of amsterdam",
+        "wisselbank",
+        "amsterdam wisselbank",
+        "bank money guilder",
+        "Why a civic ledger",
+        "How giro money settles",
+        "Florin banco and the agio",
+        "Concealed lending",
+        "A short timeline",
+        "One book the market had to use"
+      ]
+    },
+    {
+      "path": "/history/banks-paper/bank-of-england",
+      "title": "The Bank of England (1694)",
+      "summary": "In February 1797 the Bank stopped paying gold for notes that had begun in 1694 as a war loan of about £1.2 million to the Crown, and the pound kept its name until full gold payout returned in 1821.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "bank of england founding",
+      "topics": [
+        "bank of england founding",
+        "bank of england 1694",
+        "bank restriction 1797",
+        "history of the bank of england",
+        "A charter for a war, 1694",
+        "Notes become London paper",
+        "Restriction, 1797",
+        "Resumption in the 1820s",
+        "A short timeline",
+        "War finance with a note attached"
+      ]
+    },
+    {
+      "path": "/history/banks-paper/john-law",
+      "title": "John Law and the Mississippi Bubble of 1720",
+      "summary": "John Law offered investors a way to swap French government debt for company shares. His bank issued notes that helped fuel demand for those shares. In 1720 confidence in both collapsed.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "Why did a falling share price threaten the bank?",
+      "topics": [
+        "Why did a falling share price threaten the bank?",
+        "john law mississippi bubble",
+        "john law economist",
+        "mississippi company 1720",
+        "john law paper money",
+        "A Scot at the Regent’s table",
+        "Bank notes and company shares",
+        "How the bubble inflated",
+        "The collapse of 1720",
+        "A short timeline",
+        "What the Regency left behind"
+      ]
+    },
+    {
+      "path": "/history/banks-paper/assignats",
+      "title": "French Assignats (1789–1796)",
+      "summary": "Revolutionary France paid with assignats — paper tied to seized church and émigré land — then issued more than land sales could retire. By 1795–96 the unit was dead.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "assignats",
+      "topics": [
+        "assignats",
+        "french assignats",
+        "assignat hyperinflation",
+        "biens nationaux paper money",
+        "Paper against land to be sold",
+        "From bond to currency",
+        "Quantity outran retirement",
+        "War, the Maximum, and a dead unit",
+        "A short timeline",
+        "Land on the advertisement, press in the till"
+      ]
+    },
+    {
+      "path": "/history/america",
+      "title": "America & Gold/Silver Politics: 1792 to 1900",
+      "summary": "Two-metal dollar law, Civil War paper, and the silver fight — from the 1792 mint ratio to the Gold Standard Act of 1900.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "America & Gold/Silver Politics: 1792 to 1900",
+      "topics": []
+    },
+    {
+      "path": "/history/america/early-us-coinage",
+      "title": "Early U.S. coinage / bimetallism",
+      "summary": "On 2 April 1792 Congress fixed gold and silver at fifteen to one, and the world price, not the statute, decided which metal stayed in the till.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "early US coinage",
+      "topics": [
+        "coinage act of 1792",
+        "us bimetallism",
+        "hamilton mint ratio",
+        "early us gold silver coins",
+        "early US coinage",
+        "A mint, and a dollar in two metals",
+        "The Spanish dollar in the background",
+        "Mint ratio versus market ratio",
+        "The 1834 correction",
+        "A short timeline",
+        "The bridge and the till"
+      ]
+    },
+    {
+      "path": "/history/america/jackson-and-the-bank",
+      "title": "Jackson and the Bank",
+      "summary": "Jackson’s 1832 veto refused a new charter for the Second Bank, which held the Treasury’s cash and issued notes decades before any Federal Reserve.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "jackson bank war",
+      "topics": [
+        "jackson bank war",
+        "second bank of the united states",
+        "jackson veto 1832",
+        "pet banks",
+        "The charter of 1816",
+        "The veto of 10 July 1832",
+        "Where the deposits went",
+        "Panic of 1837",
+        "A short timeline",
+        "Privilege, then a scatter of paper"
+      ]
+    },
+    {
+      "path": "/history/america/greenbacks-civil-war",
+      "title": "Greenbacks and the Civil War",
+      "summary": "In February 1862 Congress made greenbacks legal tender for a war the banks had already stopped paying in gold, and New York priced that paper against coin until 1879.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "greenbacks civil war",
+      "topics": [
+        "greenbacks civil war",
+        "united states notes 1862",
+        "legal tender act",
+        "greenback gold premium",
+        "Why the Union issued greenbacks",
+        "Gold premium and the New York gold room",
+        "Legal tender cases and postwar politics",
+        "Resumption Act of 1875",
+        "A short timeline",
+        "War paper, then a dated return"
+      ]
+    },
+    {
+      "path": "/history/america/crime-of-1873",
+      "title": "The Crime of 1873 and the silver question",
+      "summary": "On 12 February 1873 Congress left the standard silver dollar off the Mint’s free-coinage list, and a generation later that omission was called the Crime of 1873.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "crime of 1873",
+      "topics": [
+        "crime of 1873",
+        "coinage act of 1873",
+        "free silver",
+        "william jennings bryan gold",
+        "Why silver was already under pressure",
+        "Crime or clarification?",
+        "Free silver and the 16-to-1 demand",
+        "Bryan, 1896, and the cross of gold",
+        "A short timeline",
+        "After the nickname"
+      ]
+    },
+    {
+      "path": "/history/america/road-back-gold",
+      "title": "The road back toward the gold standard",
+      "summary": "On the morning of 1 January 1879 a greenback could be paid in gold at face again, and the Gold Standard Act of 1900 wrote the dollar as 25.8 grains.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "gold standard act 1900",
+      "topics": [
+        "gold standard act 1900",
+        "specie resumption 1879",
+        "us gold standard 1900",
+        "resumption act 1875",
+        "What Congress made a dollar",
+        "The date Congress named",
+        "Silver bought, gold drained",
+        "The Sound Money Law of 1900",
+        "The door to 1907",
+        "A short timeline",
+        "Gold in the statute, then the handoff"
+      ]
+    },
+    {
+      "path": "/history/20th-century",
+      "title": "20th Century Gold: Fed, Weimar, Nixon 1971",
+      "summary": "From the Panic of 1907 and the Fed, through Weimar hyperinflation, to the Nixon shock that closed the gold window.",
+      "kind": "overview",
+      "clusters": [
+        "history"
+      ],
+      "intent": "20th Century Gold: Fed, Weimar, Nixon 1971",
+      "topics": []
+    },
+    {
+      "path": "/history/20th-century/panic-1907-fed",
+      "title": "Panic of 1907 and the Birth of the Fed",
+      "summary": "On 22 October 1907 the Knickerbocker Trust ran out of cash on Fifth Avenue, and Congress created the Federal Reserve in 1913 because no public bank had been there to lend.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "panic of 1907",
+      "topics": [
+        "panic of 1907",
+        "panic of 1907 federal reserve",
+        "knickerbocker crisis",
+        "why was the federal reserve created",
+        "How the run began",
+        "Why the trusts were the weak point",
+        "A private last resort",
+        "A short timeline, 1907–1913",
+        "What Congress built afterward",
+        "A lender built for the wrong year"
+      ]
+    },
+    {
+      "path": "/history/20th-century/classical-gold-standard-end",
+      "title": "Classical Gold Standard and Its End in 1914",
+      "summary": "In the first days of August 1914 the peacetime gold window closed across Europe, and convertibility, gold shipment, and London settlement did not return with the peace.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "classical gold standard",
+      "topics": [
+        "classical gold standard",
+        "gold standard world war 1",
+        "end of the gold standard 1914",
+        "gold points",
+        "gold exchange standard genoa",
+        "currency and bank notes act 1914",
+        "War breaks the classical system",
+        "The peacetime promise",
+        "Gold points and London settlement",
+        "The real constraint",
+        "Why 1914 ended it",
+        "A short timeline",
+        "What came after was not a pause"
+      ]
+    },
+    {
+      "path": "/history/20th-century/weimar-1923",
+      "title": "Weimar hyperinflation and the Rentenmark of 1923",
+      "summary": "In 1923 Germany financed mounting costs, including support for striking Ruhr workers, with newly issued money. The mark fell so fast that wages lost value between payday and shopping.",
+      "kind": "article",
+      "clusters": [
+        "history"
+      ],
+      "intent": "How many paper marks bought one Rentenmark?",
+      "topics": [
+        "How many paper marks bought one Rentenmark?",
+        "weimar hyperinflation",
+        "weimar inflation 1923",
+        "german hyperinflation 1923",
+        "what caused weimar hyperinflation",
+        "rentenmark",
+        "War finance without a stop",
+        "A short timeline, 1914–1923",
+        "The Ruhr and the final spiral",
+        "How far the dollar rate ran",
+        "Who lost, and who did not",
+        "How the Rentenmark stopped it",
+        "Printing was the channel, not the whole cause"
+      ]
+    },
+    {
+      "path": "/history/20th-century/1933-gold-recall",
+      "title": "The 1933 gold recall: Who had to surrender gold?",
+      "summary": "In April 1933, Roosevelt ordered Americans to hand over most gold coin, bullion and gold certificates. The government paid in dollars. It also reserved the power to decide how much gold those dollars would buy.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "Was every gold coin illegal?",
+      "topics": [
+        "Was every gold coin illegal?",
+        "executive order 6102",
+        "1933 gold recall",
+        "gold confiscation 1933",
+        "gold reserve act 1934",
+        "roosevelt gold",
+        "Who had to deliver gold under Order 6102?",
+        "Delivery at the old mint price",
+        "The bank holiday and the power to call gold",
+        "Gold clauses, then the Gold Reserve Act",
+        "A short timeline",
+        "The stated rationale",
+        "A call on private American gold",
+        "After 1933"
+      ]
+    },
+    {
+      "path": "/history/20th-century/bretton-woods-nixon-1971",
+      "title": "Nixon Shock Explained: Why the Gold Window Closed in 1971",
+      "summary": "Foreign dollar claims had outgrown America’s gold at $35 an ounce. On August 15, 1971, Nixon shut the gold window. He called it temporary. It never reopened.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "Who got to change the terms?",
+      "topics": [
+        "Who got to change the terms?",
+        "nixon shock 1971",
+        "nixon end gold standard",
+        "closing the gold window",
+        "bretton woods collapse",
+        "when did the us leave the gold standard",
+        "Nixon suspends official convertibility",
+        "The gold window",
+        "How Bretton Woods worked",
+        "Why the window came under pressure",
+        "A short timeline",
+        "Camp David and the Sunday speech",
+        "What the temporary close became"
+      ]
+    },
+    {
+      "path": "/history/silver",
+      "title": "Silver as Money: Coins, Purchase Acts and Certificates",
+      "summary": "How did silver go from global currency to a metal Americans could no longer claim for a dollar? Follow the coins, the purchase laws and the redemption deadlines.",
+      "kind": "pillar",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "silver dollar redemption",
+      "topics": [
+        "silver dollar redemption",
+        "when did silver certificate redemption end"
+      ]
+    },
+    {
+      "path": "/history/silver/potosi",
+      "title": "Potosí: The Silver Mountain and Global Flow",
+      "summary": "From the 1540s Cerro Rico poured silver into Spanish fleets and, by the Manila galleon, into Chinese payments.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Potosi silver history",
+      "topics": [
+        "potosi silver",
+        "cerro rico potosi",
+        "spanish silver mountain",
+        "manila galleon silver",
+        "Potosi silver history",
+        "Discovery and the colonial machine",
+        "Why the silver moved",
+        "The Manila galleon and Asian demand",
+        "What the flood changed, and what it did not",
+        "A short timeline",
+        "Flow, not romance"
+      ]
+    },
+    {
+      "path": "/history/silver/piece-of-eight",
+      "title": "Piece of Eight: The Spanish Dollar as Global Silver",
+      "summary": "For more than two centuries merchants priced cargo in the Spanish eight-real piece, and the young United States named its dollar after a coin Americans already carried.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Spanish piece of eight",
+      "topics": [
+        "piece of eight",
+        "spanish dollar",
+        "eight reales",
+        "first global currency",
+        "what was the piece of eight",
+        "Spanish piece of eight",
+        "Eight reales, one recognisable weight",
+        "From American mints to world ports",
+        "Why one silver coin travelled",
+        "The United States inherits the habit",
+        "A short timeline",
+        "One coin, several later fights"
+      ]
+    },
+    {
+      "path": "/history/silver/bimetallism",
+      "title": "Bimetallism: Mint Ratio vs Market Ratio",
+      "summary": "A mint can be told to coin gold and silver at one legal ratio, and the market can still price the two metals differently the next week.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "bimetallism explained",
+      "topics": [
+        "bimetallism",
+        "gold silver ratio history",
+        "latin monetary union",
+        "bimetallic standard",
+        "bimetallism explained",
+        "Mint ratio versus market ratio",
+        "Gresham’s pattern at the mint",
+        "Europe’s gold turn and the Latin Monetary Union",
+        "America’s version of the same problem",
+        "A short timeline",
+        "Law versus the scale"
+      ]
+    },
+    {
+      "path": "/history/silver/silver-thursday",
+      "title": "Silver Thursday 1980: Hunt Squeeze and the Break",
+      "summary": "On 27 March 1980 silver futures broke after the Hunts’ concentrated position met higher margins and limits on new longs.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Hunt brothers Silver Thursday",
+      "topics": [
+        "silver thursday",
+        "hunt brothers silver",
+        "silver squeeze 1980",
+        "nelson bunker hunt silver",
+        "Hunt brothers Silver Thursday",
+        "Who held what",
+        "The January 1980 run",
+        "What changed at the exchange",
+        "27 March 1980 and the aftermath",
+        "A short timeline",
+        "What the record holds"
+      ]
+    },
+    {
+      "path": "/history/silver/monetary-and-industry",
+      "title": "Silver: Monetary Memory and Industrial Demand",
+      "summary": "Silver stayed money in memory — coins, bars, a hedge named with gold — while photography, electronics, and solar paste pulled ounces into factories.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "industrial uses of silver",
+      "topics": [
+        "silver industrial demand",
+        "silver monetary metal",
+        "silver photography electronics",
+        "why silver is industrial",
+        "industrial uses of silver",
+        "Monetary memory",
+        "Photography’s long century",
+        "Electronics, then photovoltaics",
+        "Which series the headline means",
+        "A short timeline",
+        "Two jobs, two series"
+      ]
+    },
+    {
+      "path": "/sound-money",
+      "title": "Sound money: Who gets to change the rules?",
+      "summary": "You deposit gold at a bank. Can Washington decide whether you ever get it back? Americans found out in 1933.",
+      "kind": "overview",
+      "clusters": [
+        "sound-money"
+      ],
+      "intent": "Who pocketed the rise in the official gold price?",
+      "topics": [
+        "Who pocketed the rise in the official gold price?"
+      ]
+    },
+    {
+      "path": "/sound-money/what-is-sound-money",
+      "title": "What is sound money? The saver’s test",
+      "summary": "Sound money should hold its purchasing power over time. For us, the first test is simple. How hard is it for the people who issue the money to dilute the savings of everyone who holds it?",
+      "kind": "article",
+      "clusters": [
+        "sound-money"
+      ],
+      "intent": "What can a gold coin actually guarantee?",
+      "topics": [
+        "What can a gold coin actually guarantee?",
+        "what is sound money",
+        "sound money meaning",
+        "hard money definition",
+        "sound money vs fiat",
+        "Who can add to the stock",
+        "Where the phrase comes from",
+        "When the window closes",
+        "Metal, paper, and a vault you cannot touch",
+        "Rushes, clipping, and a stock that still grows",
+        "1923, 1933, 1971"
+      ]
+    },
+    {
+      "path": "/sound-money/hard-money-vs-fiat",
+      "title": "Hard money vs fiat: What 2% inflation costs you",
+      "summary": "The Fed aims for 2% inflation over the longer run. Give it exactly 2% every year for 35 years and a $100 bill buys about $50 worth of today’s goods. That’s success by the Fed’s own yardstick.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "How does a dollar lose half its purchasing power?",
+      "topics": [
+        "How does a dollar lose half its purchasing power?",
+        "hard money vs fiat",
+        "what is fiat money",
+        "what is hard money",
+        "fiat currency meaning",
+        "Hard money and fiat currency",
+        "Costly to produce",
+        "Let it be done",
+        "What actually circulated",
+        "Where the line blurs",
+        "How each one fails",
+        "The next unit"
+      ]
+    },
+    {
+      "path": "/sound-money/inflation-purchasing-power",
+      "title": "Inflation and Purchasing Power: Prices as Surface",
+      "summary": "Prices are the surface. A rise of 50% in a month is the extreme, not the ordinary case.",
+      "kind": "calculator",
+      "clusters": [
+        "sound-money"
+      ],
+      "intent": "Calculate and compare historical values",
+      "topics": [
+        "inflation and purchasing power",
+        "what is inflation",
+        "purchasing power of money",
+        "inflation vs hyperinflation",
+        "The unit, not the index",
+        "Three reasons a price moves",
+        "What the unit buys",
+        "Hyperinflation is a case",
+        "After the shortage passes",
+        "The slow case and the fast one"
+      ]
+    },
+    {
+      "path": "/sound-money/backed-money",
+      "title": "What backs the dollar? Ask what you can redeem it for",
+      "summary": "A central bank can own gold while you have no claim on a single ounce. Before you call a currency gold-backed, ask who can walk up to the counter and demand the metal.",
+      "kind": "article",
+      "clusters": [
+        "sound-money"
+      ],
+      "intent": "What does the Fed owe you for a $100 bill?",
+      "topics": [
+        "What does the Fed owe you for a $100 bill?",
+        "what does backed by gold mean",
+        "gold backed currency",
+        "redeemable currency",
+        "gold reserves vs convertibility",
+        "A contract, or a slogan",
+        "Bonds, dollars, and a mortgage",
+        "The window",
+        "Reserves without a public claim",
+        "Why the vault still matters",
+        "What the word used to mean"
+      ]
+    },
+    {
+      "path": "/gold-silver",
+      "title": "Gold & Silver in Practice",
+      "summary": "Bars versus coins, premiums, storage, fakes at a high level, and a first-ounces checklist.",
+      "kind": "overview",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "Gold & Silver in Practice",
+      "topics": []
+    },
+    {
+      "path": "/gold-silver/bars-vs-coins",
+      "title": "Gold bars vs coins",
+      "summary": "Bars usually cost less per ounce. Coins cost more and are easier to recognise.",
+      "kind": "article",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "gold bars vs coins",
+      "topics": [
+        "gold bars vs coins",
+        "gold coins vs bars",
+        "should I buy gold bars or coins",
+        "Weight is not the object",
+        "Minting, casting, pouring",
+        "The gap is a price of form",
+        "Recognition and resale friction"
+      ]
+    },
+    {
+      "path": "/gold-silver/premium-over-spot",
+      "title": "Premium over spot",
+      "summary": "Spot is a reference price. The premium is the price of form, brand, mint, and liquidity.",
+      "kind": "article",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "gold premium over spot",
+      "topics": [
+        "gold premium over spot",
+        "why is gold more than spot",
+        "bullion premium",
+        "gold bid ask",
+        "Screen ounce, object in hand",
+        "Why the gap exists",
+        "Form and size",
+        "The object, not a second price of the metal"
+      ]
+    },
+    {
+      "path": "/gold-silver/storage",
+      "title": "Storing gold and silver",
+      "summary": "Home, an allocated vault, or an unallocated claim — different facts about access, cost, and counterparty.",
+      "kind": "article",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "storing gold",
+      "topics": [
+        "storing gold",
+        "allocated gold storage",
+        "home storage gold",
+        "unallocated gold",
+        "Access, cost, and counterparty",
+        "Home",
+        "Allocated and unallocated",
+        "Documentation and segregation",
+        "The object and the place"
+      ]
+    },
+    {
+      "path": "/gold-silver/spotting-fakes",
+      "title": "Spotting fake gold and silver",
+      "summary": "Weight, dimensions, and a counterparty you can still find next year. A filter for the obvious copy.",
+      "kind": "article",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "how to spot fake gold",
+      "topics": [
+        "how to spot fake gold",
+        "fake gold coins",
+        "counterfeit bullion",
+        "weigh gold coin",
+        "A filter, not a laboratory",
+        "Counterparty before gadgets",
+        "Weight, dimensions, edge, reed, stamp",
+        "A price far below the field",
+        "When a professional is needed",
+        "Kitchen tests"
+      ]
+    },
+    {
+      "path": "/gold-silver/beginner-checklist",
+      "title": "Beginner checklist: first ounces",
+      "summary": "First ounces are four decisions: form, counterparty, storage location, and documentation.",
+      "kind": "article",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "how to buy gold for beginners",
+      "topics": [
+        "how to buy gold for beginners",
+        "first gold coins",
+        "buying physical gold checklist",
+        "how to start buying silver",
+        "The quote is the last number",
+        "Form and size before the screen",
+        "Ask, bid, and the gap",
+        "The place, before the van",
+        "A reason to stop"
+      ]
+    },
+    {
+      "path": "/gold-silver/buying-online",
+      "title": "Buying gold and silver online",
+      "summary": "A screen quote still has to become a parcel: the dealer, a price locked at the order, payment, shipping, and an invoice. A parcel that does not arrive, or arrives light, is part of that logistics.",
+      "kind": "article",
+      "clusters": [
+        "gold-silver"
+      ],
+      "intent": "buying gold online",
+      "topics": [
+        "buying gold online",
+        "buy silver online safely",
+        "online bullion dealer",
+        "gold shipping insurance",
+        "Who the dealer is",
+        "Whether the payment is final",
+        "The price is locked at the order",
+        "Shipping, insurance, and the empty box",
+        "When a parcel does not arrive, or arrives light",
+        "What the invoice names",
+        "“We store it for you”",
+        "A quote far below the field"
+      ]
+    },
+    {
+      "path": "/markets",
+      "title": "Gold & Silver Markets: Book Value, Reserves, Ratio",
+      "summary": "Official book value, central-bank gold, the gold–silver ratio, and physical silver demand by country.",
+      "kind": "overview",
+      "clusters": [
+        "markets"
+      ],
+      "intent": "Gold & Silver Markets: Book Value, Reserves, Ratio",
+      "topics": []
+    },
+    {
+      "path": "/markets/official-gold-book-value",
+      "title": "U.S. Official Gold Book Value: Still $42.22 an Ounce",
+      "summary": "Statutory book versus spot. The Treasury still carries official gold at $42.22 an ounce — a leftover par, not a market quote.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "official gold book value 42.22",
+      "topics": [
+        "official gold book value 42.22",
+        "us gold official price 42.22",
+        "treasury gold book value",
+        "statutory gold price vs spot",
+        "Why the US books gold at $42.22",
+        "Book versus spot",
+        "How the official price got to $42.22",
+        "Market price as a multiple of the official price",
+        "What the book number is for",
+        "Two ledgers, one stock",
+        "What the official gold stock is worth next to the federal debt"
+      ]
+    },
+    {
+      "path": "/markets/central-bank-gold-reserves",
+      "title": "Central-Bank Gold Reserves — Holdings, Shares, and Buys",
+      "summary": "How much gold central banks hold, what share of reserves that metal makes up, how the stock compares with GDP, where the bars sit, and who has bought or sold — including China’s published stock since 2000, Poland’s climb to 648 tonnes, Finance Canada’s printed Gold: 0, and the 1999–2002 UK auctions known as Brown’s Bottom.",
+      "kind": "article",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "central bank gold reserves",
+      "topics": [
+        "central bank gold reserves",
+        "official gold holdings",
+        "imf gold reserves",
+        "china gold reserves",
+        "poland central bank gold",
+        "canada gold reserves",
+        "What central bank reserves measure",
+        "How gold gets onto the reserve books",
+        "Gold as a share of FX and gold reserves",
+        "Official gold relative to GDP",
+        "Where the bars sit",
+        "Where the U.S. official gold sits",
+        "Recent official purchases",
+        "Reported net buyers, YTD through August 2026",
+        "Reported net official sellers, YTD through July 2026",
+        "The Washington Agreement on Gold, 26 September 1999",
+        "Switzerland drops its gold parity and sells 1,300 tonnes (2000–2005)",
+        "Brown’s Bottom: the UK gold sales of 1999–2002",
+        "China: reported holdings since 2000",
+        "Treasuries and gold on China’s reserve book, 2026",
+        "Poland: from 103 tonnes to 648",
+        "Canada: Gold: 0 on the official book"
+      ]
+    },
+    {
+      "path": "/markets/gold-silver-ratio",
+      "title": "Gold–Silver Ratio: Definition, Dated Prints, 2011 History",
+      "summary": "Gold price divided by silver price at a dated print. A snapshot, not a fair-value claim. Mine output and London vault stocks are different quotients. What a 30:1 tape meant in April 2011 is market history, not a price target.",
+      "kind": "calculator",
+      "clusters": [
+        "markets"
+      ],
+      "intent": "Calculate and compare historical values",
+      "topics": [
+        "gold silver ratio",
+        "gold to silver ratio",
+        "gsr 1980",
+        "gold silver ratio 2011",
+        "What the ratio measures",
+        "Mining ratio vs market ratio",
+        "London vault holdings — a custody inventory",
+        "What the ratio does not tell you",
+        "1980 and 2011 as anchors",
+        "What a 30:1 ratio meant in 2011",
+        "Year-average snapshots from the same series",
+        "Reading a ratio you see quoted"
+      ]
+    },
+    {
+      "path": "/markets/physical-silver-demand-by-country",
+      "title": "Who Buys Silver Bars — and Where Factories Use the Rest",
+      "summary": "In 2024 the United States still led bar-and-coin buying, with India close behind. Factory use, jewelry workshops, coin mints, and scrap tell different country stories. The World Silver Survey prints those lists separately; mixing them is how the ranking gets confused.",
+      "kind": "article",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "silver demand by country",
+      "topics": [
+        "physical silver demand by country",
+        "silver investment demand by country",
+        "silver bars and coins by country",
+        "world silver survey physical investment",
+        "silver coins and medals fabrication",
+        "industrial silver demand by country",
+        "silver jewelry fabrication by country",
+        "silver recycling by source",
+        "silver demand by country",
+        "What the bar-and-coin ranking counts",
+        "What the bar-and-coin ranking leaves out",
+        "2024 country snapshots",
+        "How the named countries differ",
+        "Where the coins were struck (2025)",
+        "Where factories used silver (2025)",
+        "Where those factory ounces went",
+        "Where jewelry was made (2025)",
+        "Where recycled silver comes from (2025)",
+        "World mine output: flat for a decade",
+        "The different world totals"
+      ]
+    },
+    {
+      "path": "/blog",
+      "title": "Blog",
+      "summary": "Notes from GoldSilverHQ on sound money, metals history, and markets.",
+      "kind": "overview",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "Blog",
+      "topics": []
+    },
+    {
+      "path": "/blog/peseta-born-as-real-silver",
+      "title": "The Peseta Was Born as Real Silver. It Ended at 166 to the Euro",
+      "summary": "On 19 October 1868 Spain made the peseta its money, a fixed weight of silver and gold. More than 130 years later it was locked at 166.386 to one euro.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "The Peseta Was Born as Real Silver. It Ended at 166 to the Euro",
+      "topics": [
+        "A professor inherits the treasury",
+        "Why the queen's face had to leave the coins",
+        "The same weight as a French franc",
+        "What the decree fixed",
+        "An old name on a new coin",
+        "Fifteen and a half to one",
+        "Paper fills the gap",
+        "The duro outlasts the gold link",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2112258595009994752"
+    },
+    {
+      "path": "/blog/collected-gold-1933-revalued",
+      "title": "How America Collected Gold in 1933, Then Revalued It",
+      "summary": "In the spring of 1933 a $20 gold certificate still paid gold coin on demand. Ten months later the Treasury held that gold, and an ounce was $35.",
+      "kind": "blog",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "How America Collected Gold in 1933, Then Revalued It",
+      "topics": [
+        "Collection first, revaluation second",
+        "A banking panic, then a holiday",
+        "The April order",
+        "Narrow exceptions",
+        "The dollar pushed down in stages",
+        "Title moves to the Treasury",
+        "A lighter dollar",
+        "One hundred ounces",
+        "A profit without a new ounce",
+        "Where the windfall went",
+        "The direction reversed",
+        "Three decades at $35",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2111435694715338752"
+    },
+    {
+      "path": "/blog/john-law-banque-royale-1720",
+      "title": "The Scottish Gambler Who Tried to Replace France's Gold With Paper",
+      "summary": "On 10 October 1720 the Banque Royale's notes were set to stop being money on 1 November. John Law's paper had promised silver, and the bank could not pay.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "The Scottish Gambler Who Tried to Replace France's Gold With Paper",
+      "topics": [
+        "A goldsmith's son, and an idea about paper",
+        "A crown short of coin",
+        "Payable in silver coin",
+        "The Mississippi Company",
+        "The notes that bought the shares",
+        "A limit on gold and silver",
+        "Half the face value, then a retreat",
+        "The bank stops paying",
+        "Out of Paris",
+        "The paper that was left",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2108961807880867840"
+    },
+    {
+      "path": "/blog/1933-double-eagle",
+      "title": "The $20 Gold Coin America Melted, Then Hunted for Decades",
+      "summary": "On 9 October 1934 the Smithsonian took two 1933 double eagles. The Mint had struck 445,500 of them. Nearly all the rest were melted, then hunted.",
+      "kind": "blog",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "The $20 Gold Coin America Melted, Then Hunted for Decades",
+      "topics": [
+        "The double eagle that barely escaped the Mint",
+        "Struck, then locked in the vault",
+        "The order to melt",
+        "The ones that had already left",
+        "The coin that left for Egypt",
+        "Cairo, a hotel suite, then an auction room",
+        "Eleven more, then a table in Pittsburgh",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2108617063258308608"
+    },
+    {
+      "path": "/blog/france-traded-dollars-for-gold",
+      "title": "Why France exchanged US dollars for gold in 1965",
+      "summary": "France wanted fewer dollars in its reserves. In March 1965, the US Treasury outlined $232 million in gold sales to Paris. Washington had to deliver metal.",
+      "kind": "blog",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "How much gold was Washington prepared to hand over?",
+      "topics": [
+        "How much gold was Washington prepared to hand over?",
+        "France asks for metal",
+        "Which country's stamp",
+        "A deficit without tears",
+        "The January program",
+        "Vide-Gousset",
+        "The cruiser that stayed home",
+        "Leaving the London Gold Pool",
+        "The summer the dollars piled up",
+        "The Sunday broadcast",
+        "A line in a monthly release",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2108101796191236096"
+    },
+    {
+      "path": "/blog/idaho-city-1862-gold-dust",
+      "title": "The Idaho Boomtown That Ran on Gold Dust — How a Gold Camp Grew Bigger Than Portland in a Year",
+      "summary": "On 7 October 1862 miners laid out Bannock City in the Boise Basin. Within a year it was larger than Portland, and gold dust on a brass scale paid the bills.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "The Idaho Boomtown That Ran on Gold Dust — How a Gold Camp Grew Bigger Than Portland in a Year",
+      "topics": [
+        "The gravel, two months earlier",
+        "A week of prospecting, then a town",
+        "Winter, flour sacks, and rockers",
+        "Idaho City, and a larger town than Portland",
+        "Gold dust, not greenbacks",
+        "Blow on the pan",
+        "The same counter, a generation later",
+        "Less than the mint's price for pure gold",
+        "Bogus dust",
+        "Ditches, a nozzle, and fires after dark",
+        "An assay office in Boise",
+        "The easy gold, and the first winter",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2107770779764961280"
+    },
+    {
+      "path": "/blog/coinage-act-1792-section-19",
+      "title": "When Cheating on Silver Coins Could Get You Hanged. And How Coins Lost Their Silver Anyway",
+      "summary": "In the spring of 1792, Congress made debasing the coins a hanging offense for Mint officers. In 1965, Congress took the silver out of the dime and the quarter.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "When Cheating on Silver Coins Could Get You Hanged. And How Coins Lost Their Silver Anyway",
+      "topics": [
+        "Back almost eighteen centuries",
+        "A coin that was the metal",
+        "Less metal, same face",
+        "The antoninianus",
+        "One batch at a time",
+        "A fixed weight, and a penalty",
+        "Section 19",
+        "The small brick mint",
+        "Ninety percent, for a long time",
+        "23 July 1965",
+        "No one was charged",
+        "Same face, less silver",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2107766694064111616"
+    },
+    {
+      "path": "/blog/gold-futures-same-day-1974",
+      "title": "How Gold Futures Opened the Same Day Americans Got Their Gold Back",
+      "summary": "On 31 December 1974 an American could take a gold bar home again. The same day, a 100-ounce gold futures contract opened on COMEX in New York.",
+      "kind": "blog",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "How Gold Futures Opened the Same Day Americans Got Their Gold Back",
+      "topics": [
+        "Gold futures start trading",
+        "A promise for 100 ounces",
+        "A bank crisis, then every bank shut",
+        "Executive Order 6102",
+        "A card for the day the ban ended",
+        "Thirty-five dollars, and the gap",
+        "A line with no source",
+        "Old certificates, then the gold window",
+        "A warning on the day Ford was sworn in",
+        "End on time, and sell",
+        "Two million ounces, and a cable",
+        "What London's dealers expected",
+        "Four exchanges, and one published count",
+        "The January auction",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2107386819281084416"
+    },
+    {
+      "path": "/blog/edward-vi-1551-silver",
+      "title": "How a Teenage King Put Real Silver Back in England's Money",
+      "summary": "On 5 October 1551 the Tower indenture restored silver to about 92 parts in 100. Edward VI was thirteen. The base shilling was already down to sixpence.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "How a Teenage King Put Real Silver Back in England's Money",
+      "topics": [
+        "A boy king, and his father's coins",
+        "Palaces, two wars, and an empty fortune",
+        "Sterling, then the first cut",
+        "Three quarters, then half, then a third",
+        "Old Coppernose",
+        "The debasement outlived Henry",
+        "A pretty little shilling",
+        "Good coins in chests",
+        "Nine pence, then six",
+        "A commission, then an indenture",
+        "Eleven ounces, and nearly pure gold",
+        "The first silver crown",
+        "What the indenture left standing",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2107028037153804288"
+    },
+    {
+      "path": "/blog/foreign-silver-legal-tender-1857",
+      "title": "When America Stopped Taking Foreign Silver as Money",
+      "summary": "On 21 February 1857 Congress ended legal tender for foreign silver. Spanish and Mexican dollars, pieces of eight, no longer had to be taken as money.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "When America Stopped Taking Foreign Silver as Money",
+      "topics": [
+        "The dollar, named in Spanish silver",
+        "A coin that was already old",
+        "The first American dollar, sized on the Spanish one",
+        "A weight written down in 1792",
+        "Foreign coin, written in as money",
+        "Still on the books in 1843",
+        "21 February 1857",
+        "What the offices could still take",
+        "Two years at the old names, in cents",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2106666104315695104"
+    },
+    {
+      "path": "/blog/philadelphia-mint-1792",
+      "title": "How America Started Minting Its Own Coins",
+      "summary": "On 2 April 1792 Congress put a mint in Philadelphia and fixed the silver dollar by weight. The first United States dollars left that press in 1794.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "How America Started Minting Its Own Coins",
+      "topics": [
+        "A weight, not a name",
+        "An astronomer, not a politician",
+        "A brick house on Seventh Street",
+        "Copper first",
+        "The man who cut the steel",
+        "Liberty, unbound",
+        "A press one size too small",
+        "One of them is in the Smithsonian",
+        "Who stayed, and who left",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2106665525073854464"
+    },
+    {
+      "path": "/blog/government-only-money-printer-1877",
+      "title": "The Day the Government Became America's Only Money Printer",
+      "summary": "On 1 October 1877 the Bureau of Engraving and Printing took all United States Notes and National Bank Notes. Private presses no longer shared the work.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "The Day the Government Became America's Only Money Printer",
+      "topics": [
+        "One office, not a finish shop",
+        "Two kinds of paper, one printing question",
+        "The margins of a shared year",
+        "The Bureau took the work in pieces",
+        "Sherman, Hayes, and the day the calendar locked",
+        "The plate, the press, and the statute",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2105579156780052480"
+    },
+    {
+      "path": "/blog/us-gold-booked-at-42-22",
+      "title": "Why the U.S. Still Books Its Gold at $42.22 an Ounce",
+      "summary": "The U.S. Treasury still books gold certificates at $42.22 a fine troy ounce — the 1973 statutory rate, not the market price of the same metal.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "Why the U.S. Still Books Its Gold at $42.22 an Ounce",
+      "topics": [
+        "A certificate, not a ticket",
+        "The rate Congress wrote in 1973",
+        "The same ounces, two prices",
+        "Eleven billion, or about $1.15 trillion",
+        "Debt on the other side",
+        "About $153,400 of debt per ounce",
+        "Not a storefront sticker",
+        "The figures in order",
+        "Close"
+      ],
+      "sourceXId": "2105592919012810752"
+    },
+    {
+      "path": "/blog/australia-1813-holey-dollar",
+      "title": "When Australia Punched Holes in Spanish Silver Dollars",
+      "summary": "On 30 September 1813 New South Wales made the holey dollar and the dump legal tender, punching Spanish silver dollars so the coins would stay.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "When Australia Punched Holes in Spanish Silver Dollars",
+      "topics": [
+        "Spoil the export shape",
+        "Counted, sealed, still not street money",
+        "One punch, two coins",
+        "The day the law called them money",
+        "Both lives in the silver",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2105337579369627661"
+    },
+    {
+      "path": "/blog/greenspan-1966-print-money",
+      "title": "How Alan Greenspan Went from His 1966 Gold Essay to “We Can Always Print Money”",
+      "summary": "In July 1966 Greenspan wrote that gold and economic freedom are inseparable. On 7 August 2011 he said the United States can always print money to pay.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "How Alan Greenspan Went from His 1966 Gold Essay to “We Can Always Print Money”",
+      "topics": [
+        "Print money, zero default",
+        "A private essay in 1966",
+        "The brake is metal",
+        "The essay's stark word",
+        "The system under his feet",
+        "A chair in a post-gold system",
+        "The job, the system, the question",
+        "Inflation is a different question",
+        "Three frames",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2105187582904500224"
+    },
+    {
+      "path": "/blog/mises-inflation-as-policy",
+      "title": "Ludwig von Mises and the Policy Behind Inflation",
+      "summary": "Born 29 September 1881, Mises treated inflation as policy: more money and thinner purchasing power, not a storm, a plague, or an act of God.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "Ludwig von Mises and the Policy Behind Inflation",
+      "topics": [
+        "Two books at the center",
+        "Cheap credit, then the bust",
+        "Inflation as a policy",
+        "When control becomes compulsion",
+        "Prices as the method of calculation",
+        "The spine of the note",
+        "Close"
+      ],
+      "sourceXId": "2104952749670481920"
+    },
+    {
+      "path": "/blog/spanish-silver-first-global-money",
+      "title": "How Spanish Silver Became the World's First Global Money",
+      "summary": "In 1545 Cerro Rico filled Potosí with silver. The piece of eight carried it worldwide — and the U.S. dollar took its name and weight from that Spanish coin.",
+      "kind": "blog",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "Spanish silver global trade",
+      "topics": [
+        "Spanish silver global trade",
+        "A city above the tree line",
+        "The mita and the mercury",
+        "From bars to the piece of eight",
+        "Atlantic fleets and Pacific galleons",
+        "China as the great buyer",
+        "The American colonies and the dollar",
+        "What \"first global money\" means here",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2104667282366402560"
+    },
+    {
+      "path": "/blog/sweden-1931-left-gold",
+      "title": "The Night Sweden Left Gold and Aimed at Prices Instead",
+      "summary": "Late on 27 September 1931 Sweden ended the krona’s gold convertibility. Hamrin named domestic purchasing power, not a new gold parity, as the guide.",
+      "kind": "blog",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "The Night Sweden Left Gold and Aimed at Prices Instead",
+      "topics": [
+        "Sweden chooses a different target",
+        "What the gold duty had been",
+        "Eight days after Britain",
+        "The draft from the night before",
+        "From one sentence to guidelines",
+        "Who holds the instruments",
+        "What happened to the krona",
+        "A later target, a different design",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2104261329636712450"
+    },
+    {
+      "path": "/blog/interest-costs-vs-us-gold",
+      "title": "When One Year of Interest Costs More Than All of America's Gold",
+      "summary": "U.S. gross interest reached $1.267T in eleven months of FY2026 — roughly the market value of the Treasury’s reported 261.5 million ounces of gold.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "When One Year of Interest Costs More Than All of America's Gold",
+      "topics": [
+        "How higher yields become a bigger bill",
+        "Put the gold next to it",
+        "What gold price would cover the debt?",
+        "The last time Washington repriced its gold",
+        "What moves, and what does not",
+        "The figures in order",
+        "Close"
+      ],
+      "sourceXId": "2103742623928156160"
+    },
+    {
+      "path": "/blog/september-1971-official-gold-price",
+      "title": "How a September Meeting in 1971 Led to Raising the Official Gold Price",
+      "summary": "On 26 September 1971 the Group of Ten met under Connally and signed no gold deal. December’s Smithsonian accord later raised the official price from $35 to $38.",
+      "kind": "blog",
+      "clusters": [
+        "gold"
+      ],
+      "intent": "How a September Meeting in 1971 Led to Raising the Official Gold Price",
+      "topics": [
+        "Why the official gold price survived",
+        "What the room was asked to settle",
+        "The promise the meeting inherited",
+        "What 15 August had already changed",
+        "Connally in the chair",
+        "A political problem, and a clean float",
+        "What December signed",
+        "What the new price did not restore",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2103888968727060480"
+    },
+    {
+      "path": "/blog/china-1934-silver-appeal",
+      "title": "The Day China Asked America to Stop Buying Silver",
+      "summary": "On 24 September 1934 H. H. Kung cabled Hull: U.S. silver buying was draining China and risking panic. Hull answered on 2 October. China left silver in 1935.",
+      "kind": "blog",
+      "clusters": [
+        "silver"
+      ],
+      "intent": "China silver crisis 1934",
+      "topics": [
+        "China silver crisis 1934",
+        "When silver is the money",
+        "What the Act ordered",
+        "What the cable measured",
+        "Two asks",
+        "Hull’s answer on 2 October",
+        "What those weeks did not finish",
+        "November 1935",
+        "The dates in order",
+        "Close"
+      ],
+      "sourceXId": "2103038843947466754"
+    },
+    {
+      "path": "/blog/when-exchanges-change-the-silver-rules",
+      "title": "When Exchanges Change the Silver Rules",
+      "summary": "In January 1980 COMEX switched silver futures to liquidation-only trading. The screen still printed a price. The paper claim behind it had already changed.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "When Exchanges Change the Silver Rules",
+      "topics": [
+        "What liquidation-only closed",
+        "What January had already tightened",
+        "A high-forties print, then a reversal",
+        "Motives, boards, and what courts left standing",
+        "Metal that gets used up",
+        "Two claims under one headline",
+        "Close"
+      ],
+      "sourceXId": "2103033593492537345"
+    },
+    {
+      "path": "/blog/ltcm-1998-consortium",
+      "title": "The Day Banks Put Up $3.6 Billion to Stop a Hedge Fund Collapse",
+      "summary": "On 23 September 1998 fourteen firms put about $3.6 billion into LTCM after New York Fed talks — private capital, Fed facilitation, no public check.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "The Day Banks Put Up $3.6 Billion to Stop a Hedge Fund Collapse",
+      "topics": [
+        "A fund built on borrowed certainty",
+        "August 1998 breaks the math",
+        "The New York Fed’s room — introductions, not a check",
+        "Bailout, fire prevention, or both",
+        "An older American rhyme",
+        "What leverage does when correlations fail",
+        "Fiat credit and the stop that is not metal",
+        "Close"
+      ],
+      "sourceXId": "2102821638521688064"
+    },
+    {
+      "path": "/blog/newton-1717-guinea",
+      "title": "Newton’s 1717 Report: Why the Guinea Fell to 21 Shillings",
+      "summary": "A full-weight silver coin fetched more abroad than at home. In 1717 Isaac Newton urged a cut in the guinea’s value. Sixpence came off gold. Silver kept leaving.",
+      "kind": "blog",
+      "clusters": [
+        "silver",
+        "gold"
+      ],
+      "intent": "How large was the cut?",
+      "topics": [
+        "How large was the cut?",
+        "Newton guinea 1717",
+        "Newton prices the guinea",
+        "Two metals, one wrong price",
+        "England against Europe — and against Asia",
+        "What a guinea was worth on Newton’s map",
+        "The question behind the numbers",
+        "The December cut — and what it did not finish",
+        "The Mint, the Bank, and the silver already in motion",
+        "Official prices against market ratios",
+        "What the rhyme is — and is not",
+        "Close"
+      ],
+      "sourceXId": "2102003835015155712"
+    },
+    {
+      "path": "/blog/gold-silver-ratio-what-it-counts",
+      "title": "What the gold–silver ratio is counting",
+      "summary": "Two printed prices, one quotient on a named date — not a mint law, and not a signal to trade. A short note beside the Markets fact page.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "What the gold–silver ratio is counting",
+      "topics": []
+    },
+    {
+      "path": "/blog/weimar-purchasing-power-note",
+      "title": "Weimar’s mark and what purchasing power means",
+      "summary": "A short note linking the 1923 collapse to the Sound Money vocabulary of purchasing power — dated history on one side, definitions on the other.",
+      "kind": "blog",
+      "clusters": [
+        "blog"
+      ],
+      "intent": "Weimar’s mark and what purchasing power means",
+      "topics": []
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { changeStories, changePath } from "./silver-change.ts";
 import { worldStories, worldPath } from "./silver-world.ts";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -12,7 +13,11 @@ test("six silver chapters expose distinct reading targets with source records", 
   for (const era of silverEras) assert.ok(silverArticles.some((a) => a.era === era.id));
   for (const a of silverArticles) {
     assert.ok(
-      [...PHASE1_SITEMAP_PATHS, ...worldStories.map(worldPath)].includes(a.path.split("#")[0]),
+      [
+        ...PHASE1_SITEMAP_PATHS,
+        ...worldStories.map(worldPath),
+        ...changeStories.map(changePath),
+      ].includes(a.path.split("#")[0]),
       a.path,
     );
     assert.ok(silverEras.some((e) => e.id === a.era));

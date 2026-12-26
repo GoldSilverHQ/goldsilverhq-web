@@ -200,6 +200,7 @@ export function SilverPillar() {
           ["silver-laws", "Purchase laws"],
           ["silver-certificates", "Redemption"],
           ["ratio-history", "Gold–silver ratio"],
+          ["silver-demonetization", "Demonetization"],
           ["silver-library", "Reading list"],
         ].map(([id, t]) => (
           <a key={id} href={"#" + id} className="hover:underline">
@@ -294,6 +295,9 @@ export function SilverPillar() {
           </a>
         </aside>
       </div>
+      <a href="/history/gold-standard" className="my-6 block text-gold">
+        Who could exchange a banknote for gold? Explore the gold standard →
+      </a>
       <section id="silver-library" className="scroll-mt-24 border-t border-line pt-9">
         <h2 className="font-display text-3xl">Explore the silver archive</h2>
         <div className="mt-6 grid gap-7 md:grid-cols-2 lg:grid-cols-3">

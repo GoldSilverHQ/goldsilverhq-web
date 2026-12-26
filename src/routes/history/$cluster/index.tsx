@@ -1,3 +1,5 @@
+import { GoldPillar } from "@/components/GoldPillar";
+import { goldPath, goldTitle, goldSummary, goldArticles } from "@/lib/content/gold-trail";
 import { SilverPillar } from "@/components/SilverPillar";
 import { silverArticles, silverPath } from "@/lib/content/silver-trail";
 import { priceStories } from "@/lib/content/price-stories";
@@ -15,6 +17,7 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 
 export const Route = createFileRoute("/history/$cluster/")({
   loader: ({ params }) => {
+    if (params.cluster === "gold-standard") return { kind: "gold" as const };
     const year = getHistoryYear(params.cluster);
     if (year) return { kind: "year" as const, year };
     const target = legacyYears.get(params.cluster);
@@ -39,41 +42,49 @@ export const Route = createFileRoute("/history/$cluster/")({
         }),
       };
     }
+    const gold = loaderData?.kind === "gold";
     const title = seoTitle(
-      loaderData?.cluster?.seo?.titleTag ?? loaderData?.cluster?.title ?? "History",
+      gold
+        ? goldTitle
+        : (loaderData?.cluster?.seo?.titleTag ?? loaderData?.cluster?.title ?? "History"),
     );
-    const description = loaderData?.cluster?.summary ?? "";
+    const description = gold ? goldSummary : (loaderData?.cluster?.summary ?? "");
     const silver = params.cluster === "silver";
     return {
       links: [{ rel: "canonical", href: CANONICAL_ORIGIN + "/history/" + params.cluster }],
-      scripts: silver
-        ? [
-            {
-              type: "application/ld+json",
-              children: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "CollectionPage",
-                name: "The rise and fall of silver as money",
-                description,
-                url: CANONICAL_ORIGIN + silverPath,
-                mainEntity: {
-                  "@type": "ItemList",
-                  itemListElement: silverArticles.map((a, i) => ({
-                    "@type": "ListItem",
-                    position: i + 1,
-                    name: a.title,
-                    url: CANONICAL_ORIGIN + a.path,
-                  })),
-                },
-              }).replace(/</g, "\\u003c"),
-            },
-          ]
-        : [],
+      scripts:
+        silver || gold
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "CollectionPage",
+                  name: gold ? goldTitle : "The rise and fall of silver as money",
+                  description,
+                  url: CANONICAL_ORIGIN + (gold ? goldPath : silverPath),
+                  mainEntity: {
+                    "@type": "ItemList",
+                    itemListElement: (gold ? goldArticles : silverArticles).map((a, i) => ({
+                      "@type": "ListItem",
+                      position: i + 1,
+                      name: a.title,
+                      url: CANONICAL_ORIGIN + a.path,
+                    })),
+                  },
+                }).replace(/</g, "\\u003c"),
+              },
+            ]
+          : [],
       meta: pageShareMeta({
         title,
         description,
         path: `/history/${params.cluster}`,
-        imagePath: silver ? "/og/cards/history-silver-potosi.jpg" : undefined,
+        imagePath: gold
+          ? "/og/cards/history-20th-century-1933-gold-recall.jpg"
+          : silver
+            ? "/og/cards/history-silver-potosi.jpg"
+            : undefined,
       }),
     };
   },
@@ -89,6 +100,12 @@ function ClusterOrYearPage() {
       </SiteShell>
     );
   }
+  if (data.kind === "gold")
+    return (
+      <SiteShell>
+        <GoldPillar />
+      </SiteShell>
+    );
   const cluster = data.cluster;
   if (cluster.slug === "silver")
     return (

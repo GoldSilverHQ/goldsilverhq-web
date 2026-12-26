@@ -35,13 +35,22 @@ function HistoryHub() {
           From the first stamped coins to Silver Thursday. Choose a date to explore how money
           changed hands.
         </p>
-        <a
-          className="my-6 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface px-5 py-4 hover:border-gold"
-          href="/history/silver"
-        >
-          <span className="font-display text-xl">The rise and fall of silver as money</span>
-          <span className="text-sm text-gold">Explore the timeline and world map →</span>
-        </a>
+        <div className="my-6 grid gap-3 md:grid-cols-2">
+          <a
+            href="/history/gold-standard"
+            className="flex flex-col items-start justify-between gap-2 rounded-xl border border-line bg-surface px-5 py-4 hover:border-gold"
+          >
+            <span className="font-display text-xl">The rise and fall of the gold standard</span>
+            <span className="text-sm text-gold">Who could redeem paper for gold? →</span>
+          </a>
+          <a
+            className="flex flex-col items-start flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface px-5 py-4 hover:border-gold"
+            href="/history/silver"
+          >
+            <span className="font-display text-xl">The rise and fall of silver as money</span>
+            <span className="text-sm text-gold">Explore the timeline and world map →</span>
+          </a>
+        </div>
         <HistoryTimeline />
         <a
           className="mb-6 inline-block rounded-full border border-line px-5 py-3 text-sm text-gold hover:bg-surface"

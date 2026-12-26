@@ -1,3 +1,4 @@
+import { changeStories, changePath } from "./silver-change.ts";
 import { worldStories, worldPath } from "./silver-world.ts";
 import { policySources } from "./silver-policy.ts";
 import { silverLaws, silverSteps } from "./silver-record.ts";
@@ -57,7 +58,7 @@ export const silverEras = [
   {
     id: "redemption",
     title: "The last claim on metal",
-    period: "1964–1968",
+    period: "1946–1975",
     intro:
       "Picture two dollars on a counter. One is four old silver quarters. The other is a silver certificate. Washington could set a deadline on the paper promise. The silver in the quarters was already in your hand.",
     source: silverSteps[0].source,
@@ -107,6 +108,19 @@ function international(id: (typeof worldStories)[number]["id"]) {
     s.keyword,
     "case study",
     s.sources[0][1],
+  );
+}
+function changeEntry(id: (typeof changeStories)[number]["id"]) {
+  const s = changeStories.find((s) => s.id === id)!;
+  return item(
+    s.id,
+    "redemption",
+    s.period,
+    s.title,
+    changePath(s),
+    s.keyword,
+    "comparison",
+    s.sources[0],
   );
 }
 export const silverArticles = [
@@ -265,6 +279,7 @@ export const silverArticles = [
     "case study",
     refs.n4,
   ),
+  changeEntry("last"),
   item(
     "bullion",
     "redemption",
@@ -285,6 +300,7 @@ export const silverArticles = [
     "coin history",
     silverSteps[1].source,
   ),
+  changeEntry("notes"),
   item(
     "expiry",
     "redemption",

@@ -1,3 +1,4 @@
+import { GoldNav } from "@/components/GoldNav";
 import { calculatorPath } from "@/lib/dashboard/cpi";
 import { PurchasingPower } from "@/components/PurchasingPower";
 import { createFileRoute, notFound } from "@tanstack/react-router";
@@ -97,6 +98,7 @@ function IdeaPage() {
         <ReadingGuide path={path} />
         <div className="mt-10">
           <EpisodeBody episode={page} clusterSlug="sound-money" />
+          <GoldNav path={path} />
         </div>
       </div>
     </SiteShell>

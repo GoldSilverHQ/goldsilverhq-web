@@ -1,3 +1,4 @@
+import { GoldNav } from "@/components/GoldNav";
 import { Breadcrumb } from "./Article";
 import { SilverNav } from "./SilverNav";
 import { coins } from "@/lib/content/silver-gallery";
@@ -69,6 +70,7 @@ export function SilverWorld({ story: s }: { story: WorldStory }) {
             {s.relatedTitle} →
           </a>
           <SilverNav path={worldPath(s)} />
+          <GoldNav path={worldPath(s)} />
         </div>
         <nav
           className="self-start rounded-xl border border-line p-5 lg:sticky lg:top-24 lg:mt-8"

@@ -1,3 +1,4 @@
+import { GoldNav } from "@/components/GoldNav";
 import { SilverNav } from "@/components/SilverNav";
 import { RatioCalculator } from "@/components/RatioCalculator";
 import { createFileRoute, notFound } from "@tanstack/react-router";
@@ -72,6 +73,7 @@ function MarketPage() {
         <div className="mt-10">
           <EpisodeBody episode={page} clusterSlug="markets" />
           <SilverNav path={path} />
+          <GoldNav path={path} />
         </div>
       </div>
     </SiteShell>

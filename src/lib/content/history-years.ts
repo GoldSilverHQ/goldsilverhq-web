@@ -415,12 +415,12 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
       credit: "CC0.",
     },
     {
-      title: "Sterling’s pre-war parity",
-      summary:
-        "Britain restores gold convertibility at the pre-war sterling–dollar rate. The 1913 world does not come back.",
+      title: "Britain’s return to gold bullion",
+      summary: "In 1925 sterling returned to its pre-war gold parity. Could a person with a pound note still demand a sovereign?",
       paragraphs: [
-        "In 1925 Britain returned to gold at the pre-war parity. The number was the old one. The machine was not: several centres, private convertibility, and gold that moved when the points were hit did not return with it.",
-        "The wartime end of the classical standard names this return, and the exit six years later. Reusing the pre-war rate is not the same system on pause.",
+        "Section 1 of the Gold Standard Act gave two answers to two different customers. The first arrived with banknotes and asked for gold coin. The Bank of England could turn that customer away. The second wanted to buy a bar of bullion at the Bank’s head office during business hours. Given payment in legal tender for the full bar, the Bank had to sell.",
+        "The size of that bar put a price on access. The law specified approximately 400 fine troy ounces, while quoting the price per ounce of standard gold. A fine ounce measures pure metal. An ounce at the British coinage standard included alloy. Mixing up those weights makes a bar look cheaper than it was.",
+        "The statute left the bullion counter open to any person with enough cash. A small saver had to find someone else willing to trade. The Bank could keep gold on its books and still decline to give that saver even one sovereign."
       ],
       more: {
         href: "/history/20th-century/classical-gold-standard-end",
@@ -436,11 +436,12 @@ const EXPLICIT_YEARS: readonly HistoryYear[] = [
       credit: "Public domain.",
     },
     {
-      title: "Britain leaves gold",
-      summary: "Six years after the 1925 return, sterling leaves the gold parity.",
+      title: "Why Britain left the gold standard in 1931",
+      summary: "A run on sterling put the Bank of England’s gold reserves under pressure. Parliament removed the obligation to sell gold bars in September 1931.",
       paragraphs: [
-        "In 1931 Britain left gold. The 1925 restoration had reused the pre-war parity. It had not rebuilt the pre-1914 order. The exit is the other half of that interwar pair.",
-        "Other interwar “gold standards” were pegs, exchange controls, and official gold — a familiar name on a different architecture.",
+        "A fixed price gives the holder of a currency a choice when confidence breaks. Sell the currency to somebody else, or take it to the institution promising gold. In Britain the second option required enough cash for a whole bar. A relatively small number of large buyers could put the Bank of England’s reserves under pressure.",
+        "Read the 1931 amendment beside the 1925 Act. Parliament suspended the subsection that required the Bank to sell bullion. It explicitly kept the preceding subsection in force. That earlier provision had already relieved the Bank of its duty to pay out gold coin for notes.",
+        "The distinction mattered to anyone who thought the old coin standard might return when the bullion arrangement ended. A small note holder still could not insist on a sovereign. The large holder had just lost the right to insist on a bar. The Bank gained room to protect its reserves by withdrawing the very promise that made them accessible."
       ],
       more: {
         href: "/history/20th-century/classical-gold-standard-end",

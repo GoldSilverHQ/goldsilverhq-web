@@ -1,3 +1,5 @@
+import { changeStories, changePath } from "@/lib/content/silver-change";
+import { SilverChange } from "@/components/SilverChange";
 import { worldStories, worldPath } from "@/lib/content/silver-world";
 import { SilverWorld } from "@/components/SilverWorld";
 import { StoryLayout } from "@/components/StoryLayout";
@@ -13,6 +15,11 @@ import { pageShareMeta } from "@/lib/seo/share-meta";
 
 export const Route = createFileRoute("/history/$cluster/$episode")({
   loader: ({ params }) => {
+    const change =
+      params.cluster === "silver"
+        ? changeStories.find((s) => s.slug === params.episode)
+        : undefined;
+    if (change) return { kind: "change" as const, change };
     const world =
       params.cluster === "silver" ? worldStories.find((w) => w.slug === params.episode) : undefined;
     if (world) return { kind: "world" as const, world };
@@ -23,9 +30,10 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
     return { kind: "standard" as const, cluster, episode, path, hero: articleHeroForPath(path) };
   },
   head: ({ loaderData, params }) => {
-    if (loaderData?.kind === "world") {
-      const w = loaderData.world;
-      const path = worldPath(w),
+    if (loaderData?.kind === "world" || loaderData?.kind === "change") {
+      const w = loaderData.kind === "world" ? loaderData.world : loaderData.change;
+      const path =
+          loaderData.kind === "world" ? worldPath(loaderData.world) : changePath(loaderData.change),
         title = seoTitle(w.title),
         description = w.summary;
       const imagePath = "/og/cards/history-silver.jpg";
@@ -55,6 +63,12 @@ export const Route = createFileRoute("/history/$cluster/$episode")({
 
 function EpisodePage() {
   const data = Route.useLoaderData();
+  if (data.kind === "change")
+    return (
+      <SiteShell>
+        <SilverChange story={data.change} />
+      </SiteShell>
+    );
   if (data.kind === "world")
     return (
       <SiteShell>

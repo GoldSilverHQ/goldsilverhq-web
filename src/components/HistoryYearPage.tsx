@@ -1,3 +1,6 @@
+import { BullionPrice } from "./BullionPrice";
+import { goldSources } from "@/lib/content/gold-trail";
+import { GoldNav } from "@/components/GoldNav";
 import { worldStories, worldPath } from "@/lib/content/silver-world";
 import { FreeSilver, SilverPurchase } from "./SilverPolicy";
 import { SilverNav } from "@/components/SilverNav";
@@ -113,6 +116,22 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
             Compare the 1878 and 1890 laws at different silver prices →
           </a>
         )}
+        {[1963, 1967, 1968].includes(year.year) && (
+          <a
+            className="mt-4 block text-gold"
+            href="/history/silver/silver-certificate-vs-federal-reserve-note#redemption-dates"
+          >
+            Compare the two paper dollars at the redemption counter →
+          </a>
+        )}
+        {[1964, 1965, 1971].includes(year.year) && (
+          <a
+            className="mt-4 block text-gold"
+            href="/history/silver/last-silver-coins-by-country#half-dollar-weight"
+          >
+            Compare the silver weight of Kennedy half dollars →
+          </a>
+        )}
         {[1964, 1965, 1968].includes(year.year) && (
           <a className="mt-4 block text-gold" href="/history/silver#silver-certificates">
             When did a silver certificate stop buying silver at the Treasury? →
@@ -143,6 +162,19 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
           >
             White House statement on Proclamation 2072 ↗
           </a>
+        )}
+        {year.year === 1925 && <BullionPrice />}
+        {year.year === 1931 && (
+          <div className="mt-5">
+            <a className="block text-gold" href="/history/1925#bullion-price">
+              Calculate what a bar cost under the 1925 rule →
+            </a>
+            {(["exit", "sterling"] as const).map((k) => (
+              <a key={k} className="mt-3 block text-sm text-gold" href={goldSources[k][1]}>
+                {goldSources[k][0]} ↗
+              </a>
+            ))}
+          </div>
         )}
         {year.year === 1896 && <FreeSilver />}
         {year.year === 1934 && <SilverPurchase />}
@@ -220,6 +252,7 @@ export function HistoryYearPage({ year }: { year: HistoryYear }) {
         ) : null}
       </div>
       <SilverNav path={"/history/" + year.year} />
+      <GoldNav path={"/history/" + year.year} />
       <nav className="mt-12 flex flex-wrap gap-4 text-sm" aria-label="Other years">
         {prev ? (
           <Link

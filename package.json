@@ -24,7 +24,13 @@
     "x-blog:verify-live": "node scripts/x-blog-mirror/verify-live.mjs",
     "x-blog:download-inline": "node scripts/x-blog-mirror/download-inline.mjs",
     "og:from-hero": "node scripts/og-from-hero.mjs",
-    "og:portrait": "node --experimental-strip-types scripts/og-portrait-cards.mjs"
+    "og:portrait": "node --experimental-strip-types scripts/og-portrait-cards.mjs",
+    "editorial:index": "node --experimental-strip-types scripts/editorial/cli.mjs index",
+    "editorial:check": "node --experimental-strip-types scripts/editorial/cli.mjs check",
+    "editorial:query": "node --experimental-strip-types scripts/editorial/cli.mjs query",
+    "editorial:scan": "node --experimental-strip-types scripts/editorial/cli.mjs scan",
+    "editorial:drafts": "node --experimental-strip-types scripts/editorial/cli.mjs drafts",
+    "editorial:test": "node --experimental-strip-types --test scripts/editorial/*.test.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.4",

@@ -16,3 +16,16 @@ screenshots
 .node_modules.lock
 public/__grok/
 .tmp-og-cards/
+
+# Private planning, local QA and agent inputs
+.editorial-private/
+data/*-editorial.*
+data/*-web-briefs.json
+data/x-articles-pending.json
+scripts/*-editorial.*
+/topical-map.md
+/offline.mjs
+/localcheck.mjs
+/dated.mjs
+/*qa*.mjs
+/yfcheck.mjs

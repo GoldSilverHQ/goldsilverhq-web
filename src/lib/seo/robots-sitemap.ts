@@ -1,3 +1,4 @@
+import { changeStories, changePath } from "../content/silver-change.ts";
 import { worldStories, worldPath } from "../content/silver-world.ts";
 import {
   CANONICAL_ORIGIN,
@@ -32,7 +33,9 @@ export function sitemapXml(
     "/",
     "/markets/gold-price-history",
     "/markets/silver-price-history",
+    "/history/gold-standard",
     ...worldStories.map(worldPath),
+    ...changeStories.map(changePath),
     ...PHASE1_SITEMAP_PATHS,
   ],
 ): string {

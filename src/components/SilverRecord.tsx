@@ -65,14 +65,78 @@ export function SilverRecord() {
           Why silver advocates wanted free coinage →
         </a>
       </section>
+      <section id="silver-demonetization" className="my-12 scroll-mt-24">
+        <h2 className="font-display text-3xl">
+          What did silver demonetization actually take away?
+        </h2>
+        <p className="my-4 max-w-prose leading-relaxed">
+          Put a bar, a coin and a certificate on the table. Three people own silver or a claim on
+          it. The law could change the position of each owner separately.
+        </p>
+        {[
+          [
+            "Bullion owner",
+            "India · 1893",
+            "Could I turn my silver into new rupees?",
+            "Private owners lost free access to the mint. Existing rupees still passed from hand to hand.",
+            "/history/silver/india-silver-rupee-1893",
+          ],
+          [
+            "Coin holder",
+            "Switzerland · 1971",
+            "Could I still pay with the old coin?",
+            "The silver pieces were formally withdrawn. Their owners still held the metal.",
+            "/history/silver/last-silver-coins-by-country#country-guide",
+          ],
+          [
+            "Note holder",
+            "United States · 1968",
+            "Could I still demand silver?",
+            "The deadline ended the claim to bullion. The certificate retained its dollar face value.",
+            "/history/silver/silver-certificate-vs-federal-reserve-note#redemption-dates",
+          ],
+        ].map(([label, date, q, answer, url]) => (
+          <details key={label} className="border-t border-line py-4">
+            <summary className="cursor-pointer text-gold">
+              {label} · {q}
+            </summary>
+            <p className="my-3 max-w-prose leading-relaxed">{answer}</p>
+            <a className="text-sm underline" href={url}>
+              {date} · Read the case →
+            </a>
+          </details>
+        ))}
+      </section>
       <section className="mt-10 scroll-mt-24" id="silver-certificates">
         <h2 className="font-display text-3xl">
           When did the US stop redeeming silver certificates?
         </h2>
         <p className="my-4 max-w-prose text-lg">
-          The deadline was June 24, 1968. The end of silver dollars at the redemption counter and
-          the disappearance of silver from everyday change came earlier.
+          June 24, 1968 was the last day to claim bullion. The Mint had already removed silver from
+          new dimes and quarters. The half dollar still contained it.
         </p>
+        <div className="my-5 grid gap-3 sm:grid-cols-2">
+          <a
+            className="rounded-xl border border-line bg-surface p-5 hover:border-gold"
+            href="/history/silver/last-silver-coins-by-country"
+          >
+            <span className="text-xs tracking-widest text-gold uppercase">
+              Coins · Six countries
+            </span>
+            <span className="mt-2 block font-display text-xl">
+              When did silver leave your change? →
+            </span>
+          </a>
+          <a
+            className="rounded-xl border border-line bg-surface p-5 hover:border-gold"
+            href="/history/silver/silver-certificate-vs-federal-reserve-note"
+          >
+            <span className="text-xs tracking-widest text-gold uppercase">Notes · Five dates</span>
+            <span className="mt-2 block font-display text-xl">
+              Which dollar could you trade for metal? →
+            </span>
+          </a>
+        </div>
         {silverSteps.map((s) => (
           <div
             key={s.year}
